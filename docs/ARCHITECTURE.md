@@ -44,8 +44,10 @@ and expert checks in `docs/RELEASE.md` are done.
 - **Consent (CON-1 to CON-3).** Three separate consents, all off by default.
   `consent_record` is append-only: a change is a new row. Each row stores the
   text version and the SHA-256 of the exact text shown in the user's language.
-  Granting is only possible for the current text version; withdrawing always
-  works. `hasConsent()` is the server-side guard for future health endpoints
+  Granting is only possible for the current text version, or for an older one
+  whose words in that language are the same (`canGrantWith` in `parla_shared`:
+  an app build from before a version that only added languages). The row keeps
+  the version the person saw. Withdrawing always works. `hasConsent()` is the server-side guard for future health endpoints
   (CON-2).
 - **Audit log (AUD-1, AUD-3).** Profile creation and every consent decision
   write an `audit_log` row with ids only.

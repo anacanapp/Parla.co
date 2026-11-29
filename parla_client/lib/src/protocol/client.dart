@@ -556,8 +556,10 @@ class EndpointConsent extends _isc.EndpointRef {
   /// Records a decision for [consentType] about the text [textVersion] that
   /// the user saw in [language].
   ///
-  /// Granting is only possible for the current text version. Withdrawing is
-  /// always possible.
+  /// Granting is only possible for the current text version, or for an older
+  /// one whose words in [language] are the same (an app build from before a
+  /// version that only added languages). The record keeps the version the
+  /// person saw. Withdrawing is always possible.
   _ida.Future<_iflgmsvc.ConsentState> decide({
     required _ibhb6xek.ConsentType consentType,
     required bool granted,
