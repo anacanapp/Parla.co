@@ -34,6 +34,28 @@ void main() {
     expect(healthVersionsCoveringNutrition, contains(v));
   });
 
+  test('an older version can be granted only where its words are current', () {
+    final draft5 = consentTextByVersion(
+      ConsentKind.health,
+      'health-2026-11-draft5',
+    )!;
+    final draft4 = consentTextByVersion(
+      ConsentKind.health,
+      'health-2026-11-draft4',
+    )!;
+    for (final language in supportedLanguages) {
+      expect(canGrantWith(draft5, language), isTrue, reason: language);
+      expect(canGrantWith(draft4, language), isFalse, reason: language);
+    }
+    // draft5 has no Georgian text, so it cannot stand for the current one.
+    expect(canGrantWith(draft5, 'ka'), isFalse);
+    for (final kind in ConsentKind.values) {
+      for (final language in interfaceLanguages) {
+        expect(canGrantWith(currentConsentText(kind), language), isTrue);
+      }
+    }
+  });
+
   test('an older text falls back to the closest language', () {
     final old = consentTextByVersion(
       ConsentKind.health,

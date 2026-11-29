@@ -35,8 +35,10 @@ class ConsentEndpoint extends Endpoint {
   /// Records a decision for [consentType] about the text [textVersion] that
   /// the user saw in [language].
   ///
-  /// Granting is only possible for the current text version. Withdrawing is
-  /// always possible.
+  /// Granting is only possible for the current text version, or for an older
+  /// one whose words in [language] are the same (an app build from before a
+  /// version that only added languages). The record keeps the version the
+  /// person saw. Withdrawing is always possible.
   Future<ConsentState> decide(
     Session session, {
     required ConsentType consentType,
@@ -52,7 +54,7 @@ class ConsentEndpoint extends Endpoint {
     if (text == null) {
       throw ParlaException(code: ConsentErrors.unknownVersion);
     }
-    if (granted && text.version != currentConsentText(kind).version) {
+    if (granted && !canGrantWith(text, language)) {
       throw ParlaException(code: ConsentErrors.outdatedVersion);
     }
     final hash = text.hashFor(language);

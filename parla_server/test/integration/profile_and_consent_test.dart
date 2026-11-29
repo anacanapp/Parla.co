@@ -259,6 +259,47 @@ void main() {
       );
     });
 
+    test(
+      'an older app build can grant a version with the same words',
+      () async {
+        // health-2026-11-draft6 only added languages: an app build from
+        // before it shows draft5, whose az text is the current one.
+        final session = _as(sessionBuilder, alice);
+        final state = await endpoints.consent.decide(
+          session,
+          consentType: ConsentType.health,
+          granted: true,
+          textVersion: 'health-2026-11-draft5',
+          language: 'az',
+          source: 'app',
+        );
+        expect(state.granted, isTrue);
+        final record = (await ConsentRecord.db.find(
+          sessionBuilder.build(),
+        )).single;
+        expect(record.textVersion, 'health-2026-11-draft5');
+        expect(
+          record.textHash,
+          currentConsentText(ConsentKind.health).hashFor('az'),
+        );
+      },
+    );
+
+    test('a version with different words is refused', () async {
+      await expectLater(
+        endpoints.consent.decide(
+          _as(sessionBuilder, alice),
+          consentType: ConsentType.health,
+          granted: true,
+          textVersion: 'health-2026-11-draft4',
+          language: 'az',
+          source: 'app',
+        ),
+        throwsA(_parlaError(ConsentErrors.outdatedVersion)),
+      );
+      expect(await ConsentRecord.db.count(sessionBuilder.build()), 0);
+    });
+
     test('an unknown text version is refused', () async {
       await expectLater(
         endpoints.consent.decide(

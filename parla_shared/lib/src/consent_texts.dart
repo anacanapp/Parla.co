@@ -395,3 +395,15 @@ ConsentText? consentTextByVersion(ConsentKind kind, String version) {
   }
   return null;
 }
+
+/// Whether a consent can still be granted with [text] shown in [language]:
+/// it is the current version, or an older one whose wording in [language]
+/// is word for word the current one. An app build from before a new version
+/// shows the older text; when only other languages were added, the person
+/// read exactly what the current version says.
+bool canGrantWith(ConsentText text, String language) {
+  final current = currentConsentText(text.kind);
+  if (text.version == current.version) return true;
+  final shown = text.hashFor(language);
+  return shown != null && shown == current.hashFor(language);
+}
