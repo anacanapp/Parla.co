@@ -28,5 +28,28 @@ Future<void> initializeClient() async {
   client = Client(await serverUrl)
     ..connectivityMonitor = FlutterConnectivityMonitor()
     ..authSessionManager = FlutterAuthSessionManager();
-  unawaited(client.auth.initialize());
+  // Read the saved session before the first screen decides where to go:
+  // without it, a slow Keychain read made a signed-in user look signed out
+  // and sent them through the welcome, age, country and consent screens on
+  // every launch. Checking the session with the server can take a while,
+  // so that part stays in the background (it signs out if the server no
+  // longer accepts the session).
+  try {
+    await client.auth.restore();
+  } on Object {
+    // An unreadable store must not stop the app from opening; the user
+    // signs in again.
+  }
+  unawaited(_validateSession());
+}
+
+Future<void> _validateSession() async {
+  try {
+    await client.auth.validateAuthentication(
+      timeout: const Duration(seconds: 2),
+    );
+  } on Object {
+    // Offline or a slow server: keep the saved session and try again on the
+    // next call.
+  }
 }
