@@ -670,6 +670,12 @@ abstract class AppLocalizations {
   /// **'You can choose several'**
   String get quizMultipleHint;
 
+  /// No description provided for @quizMaxHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose up to {count}'**
+  String quizMaxHint(int count);
+
   /// No description provided for @quizNext.
   ///
   /// In en, this message translates to:
@@ -741,6 +747,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'I understand'**
   String get redFlagOk;
+
+  /// No description provided for @redFlagSwelling.
+  ///
+  /// In en, this message translates to:
+  /// **'If breathing gets difficult or the swelling grows quickly, call emergency services right away.'**
+  String get redFlagSwelling;
 
   /// No description provided for @resultTitle.
   ///
@@ -885,6 +897,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Start the quiz'**
   String get homeQuizStart;
+
+  /// No description provided for @homeQuizNewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'4 new questions in the quiz'**
+  String get homeQuizNewTitle;
+
+  /// No description provided for @homeQuizNewBody.
+  ///
+  /// In en, this message translates to:
+  /// **'About flushing, marks and how your skin reacts to the sun. It takes a minute and fine-tunes your routine.'**
+  String get homeQuizNewBody;
+
+  /// No description provided for @homeQuizNewStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer'**
+  String get homeQuizNewStart;
+
+  /// No description provided for @homeQuizNewLater.
+  ///
+  /// In en, this message translates to:
+  /// **'Later'**
+  String get homeQuizNewLater;
 
   /// No description provided for @error_consent_health_required.
   ///

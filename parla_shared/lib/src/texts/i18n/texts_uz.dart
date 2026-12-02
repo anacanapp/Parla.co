@@ -21,6 +21,8 @@ const textsUz = <String, String>{
   'AHA. Ölü hüceyrələri yumşaq şəkildə təmizləyir, dərini parlaq göstərir. Günəşə həssaslığı artıra bilər — SPF vacibdir.':
       'AHA. Oʻlik hujayralarni yumshoq tozalaydi, terini yorqin koʻrsatadi. Quyoshga sezuvchanlikni oshirishi mumkin — SPF muhim.',
   'Addımlı jak': 'Qadamli jek',
+  'Adətindən çox tökülmə (darağda, yastıqda)':
+      'Odatdagidan koʻp toʻkilish (taroqda, yostiqda)',
   'Adətən qığıldan alınan yüngül nəmləndirici və həlledici.':
       'Odatda makkajoʻxoridan olinadigan yengil namlovchi va erituvchi.',
   'Aktiv addımları bu məqsədlərə görə əlavə edirik.':
@@ -35,6 +37,8 @@ const textsUz = <String, String>{
       'Aloe vera sharbati; terini namlaydi va salqinlatadi.',
   'Alçaq hamla': 'Past hamla',
   'Alın hamarlama': 'Peshonani silliqlash',
+  'Alın, burun, çənə parlayır, yanaqlar normal və ya quru':
+      'Peshona, burun va iyak yaltiraydi; yonoqlar normal yoki quruq',
   'Alını qırışdırmayın.': 'Peshonani burishtirmang.',
   'Antioksidant': 'Antioksidant',
   'Antioksidant serum günəşdən qoruyucunu əvəz etmir, onu tamamlayır.':
@@ -63,6 +67,9 @@ const textsUz = <String, String>{
   'Arxası üstə, qollar yuxarı, dizlər 90°. Belini yerə sıxaraq əks qol və ayağı yavaşca uzat, qaytar.':
       'Chalqancha, qoʻllar yuqorida, tizzalar 90°. Belingni yerga bosib, qarama-qarshi qoʻl va oyoqni sekin choʻz, qaytar.',
   'Aslan üzü': 'Sher yuzi',
+  'Atopik dermatit (ekzema)': 'Atopik dermatit (ekzema)',
+  'Atopik dermatitdə güclü turşular və skrablar bariyeri zəiflədə bilər.':
+      'Atopik dermatitda kuchli kislotalar va skrablar teri toʻsigʻini zaiflashtirishi mumkin.',
   'Avobenzon — əsas UVA filtrlərindən biri.':
       'Avobenzon — asosiy UVA filtrlaridan biri.',
   'Axilles vətərində zədə varsa, həkimlə məsləhətləş.':
@@ -91,6 +98,7 @@ const textsUz = <String, String>{
       'Oyoqlaring yelka kengligida, tizzalaring barmoqlar bilan bir yoʻnalishda, orqang tekis boʻlsin. Dumbani stulga oʻtirgandek orqaga olib bor, tovonlardan itarib koʻtaril.',
   'Ayaqlarını geniş qoy, barmaqlar bir az çölə baxsın. Kürəyini düz saxlayaraq çömbəl və qalx.':
       'Oyoqlaringni keng qoʻy, barmoqlar biroz tashqariga qarasin. Orqangni tekis tutib choʻnqay va koʻtaril.',
+  'Az yanır, asan qaralır': 'Kam kuyadi, oson qorayadi',
   'Azelain turşusu': 'Azelain kislotasi',
   'Açıq qalan bütün dəriyə (boyun, qollar, əllərin üstü) çıxmazdan 15 dəqiqə əvvəl sürt; 2 saatdan bir və üzdükdən sonra təzələ.':
       'Ochiq qolgan barcha teriga (boʻyin, qoʻllar, kaftlarning usti) chiqishdan 15 daqiqa oldin surt; har 2 soatda va suzgandan keyin yangila.',
@@ -98,13 +106,12 @@ const textsUz = <String, String>{
       'Oq non va guruch oʻrniga haftada bir necha marta butun don, bulgʻur yoki grechka tanla.',
   'Ağac duruşu': 'Daraxt holati',
   'Ağrı olarsa dayandırın.': 'Ogʻriq boʻlsa, toʻxtating.',
-  'Ağrılı və ya sürətlə yayılan səpgi':
-      'Ogʻriqli yoki tez tarqalayotgan toshma',
+  'Ağrılı, qabarcıqlı və ya sürətlə yayılan səpgi, xüsusən qızdırma ilə':
+      'Ogʻriqli, pufakchali yoki tez tarqaladigan toshma, ayniqsa isitma bilan',
   'Ağzı havayla doldurun. Havanı yavaşca sağ yanağa, sol yanağa, üst dodağın üstünə və alt dodağın altına ötürün.':
       'Ogʻizni havoga toʻldiring. Havoni sekin oʻng yonoqqa, chap yonoqqa, ustki lab ustiga va pastki lab ostiga oʻtkazing.',
   'Ağız ətrafı xətləri': 'Ogʻiz atrofidagi chiziqlar',
-  'Ağızdan izotretinoin qəbul edirəm':
-      'Ichish uchun izotretinoin qabul qilyapman',
+  'Ağızdan izotretinoin': 'Ichish uchun izotretinoin',
   'Aşağı baxan it': 'Pastga qaragan it',
   'B3 vitamininin bir forması. Dəri baryerini dəstəkləyir, yağ ifrazını və tonun bərabərliyini yaxşılaşdırmağa kömək edir.':
       'B3 vitaminining bir shakli. Teri toʻsigʻini qoʻllab-quvvatlaydi, yogʻ ajralishi va rang tekisligini yaxshilashga yordam beradi.',
@@ -129,7 +136,8 @@ const textsUz = <String, String>{
   'Barmaq ucunda qalxma': 'Oyoq uchida koʻtarilish',
   'Baryer lipidlərini bir-birinə bağlayan seramid növü.':
       'Toʻsiq lipidlarini bir-biriga bogʻlaydigan seramid turi.',
-  'Baş dərin necədir?': 'Bosh tering qanday?',
+  'Batıq tüklər üçün epilyasiyadan 2 gün sonra yumşaq pilinq; tükləri dartıb çıxarma.':
+      'Ichga oʻsgan tuklar uchun epilyatsiyadan 2 kun keyin yumshoq piling; tuklarni tortib chiqarma.',
   'Baş dərisi masajı': 'Bosh terisi massaji',
   'Baş dərisində köpükləndir və etiketdə yazıldığı kimi 5 dəqiqə saxla, sonra yaxala.':
       'Bosh terisida koʻpirtir va yorliqda yozilganidek 5 daqiqa ushlab tur, keyin chay.',
@@ -208,6 +216,8 @@ const textsUz = <String, String>{
       'Bu qadam ixtiyoriy; tartibing qisqa boʻlishini istasang, oʻtkazib yuborishing mumkin.',
   'Bu dövrdə bəzi tərkiblər (məs. retinoidlər) tövsiyə olunmur. Cavabın yalnız rutini qurmaq üçün istifadə olunur və istənilən vaxt onu silə bilərsən.':
       'Bu davrda baʼzi tarkibiy qismlar (mas. retinoidlar) tavsiya etilmaydi. Javobing faqat tartibni tuzish uchun ishlatiladi va uni istalgan vaqtda oʻchirishing mumkin.',
+  'Bu hallarda bəzi tərkiblər dərini qıcıqlandıra bilər, ona görə rutinini daha yumşaq qururuq. Müalicəni yalnız həkimin təyin edir.':
+      'Bunday holatlarda baʼzi tarkibiy moddalar terini taʼsirlantirishi mumkin, shuning uchun tartibingni yumshoqroq tuzamiz. Davolashni faqat shifokoring belgilaydi.',
   'Bud arxası dartma': 'Son orqasini choʻzish',
   'Bud önü dartma': 'Son oldini choʻzish',
   'Bud-çanaq oynağında əməliyyat keçirmisənsə, yalnız həkim icazəsi ilə et.':
@@ -222,7 +232,7 @@ const textsUz = <String, String>{
       'Jingalak sochga chayilmaydigan konditsioner.',
   'Böyük molekullu AHA; dəriyə yavaş keçir, adətən daha az qıcıqlandırır.':
       'Katta molekulali AHA; teriga sekin oʻtadi, odatda kamroq taʼsirlantiradi.',
-  'Bədən dərin necədir?': 'Tana teringiz qanday?',
+  'Bütün üz parlayır': 'Butun yuz yaltiraydi',
   'Bədən kremi': 'Tana kremi',
   'Bədən rutinini buna görə qururuq.':
       'Tana parvarishi tartibini shunga qarab tuzamiz.',
@@ -231,10 +241,14 @@ const textsUz = <String, String>{
   'Bədən üçün təxminən bir ovuc dolusu lazımdır.':
       'Tana uchun taxminan bir hovuch kerak.',
   'Bədəndə səni nə narahat edir?': 'Tanangda seni nima bezovta qiladi?',
+  'Bəli, adətən': 'Ha, odatda',
+  'Bərpaedici krem və duşdan sonra 3 dəqiqə ərzində bədən kremi. Müalicəni həkimin təyin edir.':
+      'Toʻsiqni tiklovchi krem va dushdan keyin 3 daqiqa ichida tana kremi. Davolashni shifokoring belgilaydi.',
   'Bəzi araşdırmalar aşağı qlikemik qidalanmanın (tam taxıl, paxlalı, tərəvəz) səpgiləri azaltmağa kömək edə biləcəyini göstərir.':
       'Baʼzi tadqiqotlar past glikemik ovqatlanish (butun don, dukkaklilar, sabzavotlar) toshmalarni kamaytirishga yordam berishi mumkinligini koʻrsatadi.',
   'Bəzi araşdırmalarda inək südü (yağlı, az yağlı və yağsız) səpgilərlə əlaqələndirilib. Qatıq və pendir üçün belə əlaqə tapılmayıb; dəyişiklikləri həkimlə müzakirə et.':
       'Baʼzi tadqiqotlarda sigir suti (yogʻli, kam yogʻli va yogʻsiz) toshmalar bilan bogʻlangan. Qatiq va pishloq uchun bunday bogʻliqlik topilmagan; oʻzgarishlarni shifokor bilan muhokama qil.',
+  'Bəzi məhsullarda': 'Baʼzi mahsulotlarda',
   'Bəzən': 'Baʼzan',
   'C vitamini ilə zəngin qidalar (bibər, kivi, sitrus) dərinin kollagen istehsalında rol oynayır.':
       'C vitaminiga boy oziq-ovqatlar (qalampir, kivi, sitrus mevalar) terining kollagen ishlab chiqarishida rol oʻynaydi.',
@@ -248,11 +262,13 @@ const textsUz = <String, String>{
   'Daban çatları qanayırsa və ya şəkərli diabetin varsa, həkimə müraciət et.':
       'Tovon yoriqlari qonasa yoki qandli diabeting boʻlsa, shifokorga murojaat qil.',
   'Dalğalı': 'Toʻlqinsimon',
+  'Dartılır, bəzən qabıq verir': 'Tortishadi, baʼzan poʻst tashlaydi',
   'Dağ duruşu': 'Togʻ holati',
   'Dağa dırmanma': 'Togʻga tirmashish',
   'Dead bug': 'Dead bug',
   'Demək istəmirəm': 'Aytishni istamayman',
   'Demək olar ki, heç vaxt': 'Deyarli hech qachon',
+  'Demək olar ki, yanmır': 'Deyarli kuymaydi',
   'Denaturat spirti. Məhsulu yüngül və tez quruyan edir; quru və həssas dəridə quruluq yarada bilər.':
       'Denaturatlangan spirt. Mahsulotni yengil va tez quriydigan qiladi; quruq va sezgir terida quruqlik keltirib chiqarishi mumkin.',
   'Dik oturun, başı yavaşca geri əyib tavana baxın. Dodaqları öpüş kimi irəli uzadın, sonra başı yavaşca düzəldin.':
@@ -308,6 +324,8 @@ const textsUz = <String, String>{
       'Lablarni yalash ularni yanada quritadi.',
   'Duzu azaltmaq üçün yeməklərə göyərti, limon, sarımsaq və ziravalarla dad ver. Gündə 5 qramdan az duz tövsiyə olunur.':
       'Tuzni kamaytirish uchun ovqatga koʻkat, limon, sarimsoq va ziravorlar bilan taʼm ber. Kuniga 5 grammdan kam tuz tavsiya etiladi.',
+  'Duşdan sonra krem sürtməsən, bədən dərin necə olur?':
+      'Dushdan keyin krem surtmasang, tana tering qanday boʻladi?',
   'Dörd ayaq üstündən ombanı yuxarı və geri qaldır, bədən tərs V olsun. Dizlər yüngül bükülü ola bilər, dabanlar yerə doğru uzansın. Əlləri yerə bərabər bas.':
       'Toʻrt oyoqlab turgan holatdan dumbani yuqoriga va orqaga koʻtar, tana teskari V shaklida boʻlsin. Tizzalar biroz bukilgan boʻlishi mumkin, tovonlar yerga tomon choʻzilsin. Qoʻllarni yerga teng bos.',
   'Dörd ayaq üstə dur. Bükülü ayağı tavana doğru qaldır, ombanı sıx. Belini əymə.':
@@ -341,12 +359,20 @@ const textsUz = <String, String>{
   'Dəri qulluğu, nəmlik saxlayıcı': 'Teri parvarishi, namlikni saqlovchi',
   'Dəri qulluğu, sakitləşdirici': 'Teri parvarishi, tinchlantiruvchi',
   'Dəri və saç qulluğu': 'Teri va soch parvarishi',
+  'Dəri üçün başqa həb: antibiotik və ya hormonal':
+      'Teri uchun boshqa tabletka: antibiotik yoki gormonal',
+  'Dəri üçün həb qəbul edərkən güclü aktivləri sonraya saxlayırıq. Bəzi antibiotiklər dərini günəşə həssas edir: SPF-i unutma.':
+      'Teri uchun tabletka ichayotganingda kuchli faol moddalarni keyinga qoldiramiz. Baʼzi antibiotiklar terini quyoshga sezgir qiladi: SPF-ni unutma.',
   'Dəridə təbii olaraq olan maddə; suyu saxlayaraq dərini dolu və nəmli göstərir.':
       'Terida tabiiy ravishda mavjud modda; suvni ushlab, terini toʻliq va namlangan koʻrsatadi.',
   'Dərin hələ bir az nəmkən noxud boyda kremi üzünə və boynuna yay.':
       'Teri hali biroz nam paytida noʻxatdek kremni yuz va boʻyningga yoy.',
   'Dərin nəfəs alın. Nəfəs verərkən ağzı geniş açın, dili çənəyə doğru çıxarın, gözləri geniş açıb yuxarı baxın.':
       'Chuqur nafas oling. Nafas chiqarayotganda ogʻizni keng oching, tilni iyakka tomon chiqaring, koʻzlarni katta ochib yuqoriga qarang.',
+  'Dərin tez yanır: geniş spektrli SPF 50 seç və çöldə hər 2 saatdan bir təzələ.':
+      'Tering tez kuyadi: keng spektrli SPF 50 tanla va tashqarida har 2 soatda yangila.',
+  'Dərin, ağrılı, çapıq qoyan sızanaqlar':
+      'Chuqur, ogʻriqli, chandiq qoldiradigan husnbuzarlar',
   'Dərini dartmayın.': 'Terini tortmang.',
   'Dərini rahatladır və yumşaq saxlayır.':
       'Terini tinchlantiradi va yumshoq saqlaydi.',
@@ -354,7 +380,8 @@ const textsUz = <String, String>{
       'Terini sochiq bilan bosib quriting va dastlabki 3 daqiqa ichida, teri hali nam paytida krem yoki malham surting.',
   'Dərinin təbii nəmləndirici faktorunun bir hissəsi.':
       'Terining tabiiy namlovchi omilining bir qismi.',
-  'Dəriyə sürtülən reseptli dərman': 'Teriga suriladigan retseptli dori',
+  'Dəriyə sürtülən reseptli krem və ya gel (retinoid, antibiotik, hormonlu krem)':
+      'Teriga surtiladigan retseptli krem yoki gel (retinoid, antibiotik, gormonli krem)',
   'Dəsmalla sıxılmış nəm saça az miqdar çək, baş dərisindən uzaq tut.':
       'Sochiq bilan siqilgan nam sochga ozgina surt, bosh terisidan uzoq tut.',
   'E vitamini. Məhsuldakı yağların xarab olmasının qarşısını alır və dərini yumşaldır.':
@@ -371,6 +398,8 @@ const textsUz = <String, String>{
   'Emulqator, yumşaldıcı': 'Emulgator, yumshatuvchi',
   'Emulsiya sabitləşdirici, yumşaldıcı':
       'Emulsiya barqarorlashtiruvchi, yumshatuvchi',
+  'Epilyasiyadan sonra batıq tüklər':
+      'Epilyatsiyadan keyin ichga oʻsgan tuklar',
   'Ev işləri üçün içi pambıqlı rezin əlcək rahatdır.':
       'Uy ishlari uchun ichi paxtali rezina qoʻlqop qulay.',
   'Fen və ya ütüdən əvvəl bütün uzunluğa bərabər səp. Aşağı və orta temperatur seç; ütünü yalnız quru saçda istifadə et.':
@@ -379,7 +408,6 @@ const textsUz = <String, String>{
       'Fen, dazmol yoki jingalak qisqichni qanchalik tez-tez ishlatasan?',
   'Fermentasiya ilə alınan təbii qatılaşdırıcı; gel və serumlara tekstura verir.':
       'Fermentatsiya orqali olinadigan tabiiy quyuqlashtiruvchi; gel va zardoblarga tekstura beradi.',
-  'Forması və ya rəngi dəyişən xal': 'Shakli yoki rangi oʻzgarayotgan xol',
   'Fərqi yoxdur': 'Farqi yoʻq',
   'Gecə saç qulluğu': 'Tungi soch parvarishi',
   'Geniş addımla yana çıx, həmin dizi büküb ombanı geri apar, digər ayaq düz qalsın. Mərkəzə qayıt.':
@@ -404,8 +432,8 @@ const textsUz = <String, String>{
       'Kuniga 100 marta tarash foydali emas — bu afsona, soch uchlarini ajratib yuboradi.',
   'Gündə 50–100 tel tökülməsi normaldır. Tökülmə 3 aydan çox davam edirsə və ya keçəl sahə görürsənsə, dermatoloqa müraciət et. Bloq: hair-shedding-normal.':
       'Kuniga 50–100 tola toʻkilishi normal holat. Toʻkilish 3 oydan ortiq davom etsa yoki kal joy koʻrsang, dermatologga murojaat qil. Blog: hair-shedding-normal.',
-  'Gündə çöldə nə qədər vaxt keçirirsən?':
-      'Kuniga tashqarida qancha vaqt oʻtkazasan?',
+  'Gündə birbaşa günəş altında nə qədər vaxt keçirirsən (yol, gəzinti, idman)?':
+      'Kuniga qancha vaqt toʻgʻridan-toʻgʻri quyosh ostida boʻlasan (yoʻl, sayr, sport)?',
   'Gündə ən azı 5 porsiya (təxminən 400 q) meyvə və tərəvəz yemək tövsiyə olunur.':
       'Kuniga kamida 5 porsiya (taxminan 400 g) meva va sabzavot isteʼmol qilish tavsiya etiladi.',
   'Günəşdən qoruyucu SPF 30+': 'Quyoshdan himoya SPF 30+',
@@ -448,6 +476,8 @@ const textsUz = <String, String>{
   'Hava ötürmə': 'Havo oʻtkazish',
   'Hazırda hamiləsən, uşağı əmizdirirsən və ya hamiləlik planlaşdırırsan?':
       'Hozir homiladormisan, bola emizyapsanmi yoki homiladorlikni rejalashtiryapsanmi?',
+  'Hazırda həkimin təyin etdiyi bu dərmanlardan istifadə edirsən?':
+      'Hozir shifokor buyurgan shu dorilardan birortasini ishlatyapsanmi?',
   'Heyvan mənşəli tərkib olmasın. INCI siyahısı bəzi maddələrin mənşəyini göstərmir, ona görə bu yoxlama təxminidir.':
       'Hayvon manbali tarkibiy qismlar boʻlmasin. INCI roʻyxati baʼzi moddalarning kelib chiqishini koʻrsatmaydi, shuning uchun bu tekshiruv taxminiy.',
   'Heç biri': 'Hech biri',
@@ -459,8 +489,10 @@ const textsUz = <String, String>{
   'Həftədə 1–2 dəfə': 'Haftada 1–2 marta',
   'Həftədə 3 dəfə və daha çox': 'Haftada 3 marta va undan koʻp',
   'Həftədə bir': 'Haftada bir marta',
-  'Həkimin təyin etdiyi dəri dərmanı istifadə edirsən?':
-      'Shifokor buyurgan teri dorisini ishlatyapsanmi?',
+  'Həkim sənə bunlardan hər hansı birinin diaqnozunu qoyub?':
+      'Shifokor senga bulardan birortasi boʻyicha tashxis qoʻyganmi?',
+  'Həkim və ya allergiya testi kosmetikada hansı maddəyə allergiyanı təsdiqləyib?':
+      'Shifokor yoki allergiya testi kosmetikadagi qaysi moddaga allergiyangni tasdiqlagan?',
   'Həlledici': 'Erituvchi',
   'Həlledici, antimikrob': 'Erituvchi, antimikrob',
   'Həlledici, nəmlik saxlayıcı': 'Erituvchi, namlikni saqlovchi',
@@ -502,15 +534,18 @@ const textsUz = <String, String>{
   'Konkisürən addımı': 'Konkichi qadami',
   'Konservant': 'Konservant',
   'Konservant, ətirləyici': 'Konservant, xushboʻylantiruvchi',
-  'Konservantlar': 'Konservantlar',
+  'Konservantlar (metilizotiazolinon və s.)':
+      'Konservantlar (metilizotiazolinon va boshq.)',
   'Konservantların təsirini artırır və dərini yumşaq saxlayır.':
       'Konservantlar taʼsirini kuchaytiradi va terini yumshoq saqlaydi.',
   'Kontakt allergiya ilə daha tez-tez əlaqələndirilən konservantları işarələyir. Konservantlar məhsulun təhlükəsiz qalması üçün lazımdır; allergiyan varsa, bu seçim sənin üçündür.':
       'Kontakt allergiya bilan koʻproq bogʻlanadigan konservantlarni belgilaydi. Konservantlar mahsulot xavfsiz qolishi uchun kerak; allergiyang boʻlsa, bu tanlov sen uchun.',
   'Kontakt allergiya ilə tez-tez əlaqələndirilən konservant. AB-də yalnız yaxalanan məhsullarda aşağı həddə icazə verilir.':
       'Kontakt allergiya bilan tez-tez bogʻlanadigan konservant. YeI-da faqat chayib tashlanadigan mahsulotlarda past chegarada ruxsat etilgan.',
-  'Kosmetikaya qarşı məlum allergiya və ya həssaslığın var?':
-      'Kosmetikaga maʼlum allergiyang yoki sezuvchanliging bormi?',
+  'Kosmetika sürtəndə dərin ilk dəqiqələrdə göynəyir, yanır, qaşınır və ya qızarır?':
+      'Kosmetika surtganingda tering dastlabki daqiqalarda achishadimi, kuyadimi, qichishadimi yoki qizaradimi?',
+  'Kosmetikadan sonra üzün, göz qapaqlarının və ya dodaqların şişməsi':
+      'Mahsulotdan keyin yuz, qovoqlar yoki lablarning shishishi',
   'Kremdən əvvəl 2–3 damcı sürt. Səhər və ya axşam istifadə edə bilərsən.':
       'Kremdan oldin 2–3 tomchi surt. Ertalab yoki kechqurun ishlatishing mumkin.',
   'Kremi qatılaşdırır və sabit saxlayır.':
@@ -551,11 +586,15 @@ const textsUz = <String, String>{
       'Kletchatkali oziq-ovqatlar (sabzavot, dukkaklilar, butun don) hazm va ichak salomatligi uchun muhim.',
   'Limon turşusu. Adətən az miqdarda, məhsulun pH-ını dəriyə uyğun etmək üçün.':
       'Limon kislotasi. Odatda oz miqdorda, mahsulot pH-ini teriga moslashtirish uchun.',
+  'Ləkə qalmağa meyilli dəriyə gündəlik SPF və yumşaq aktivlər seçirik.':
+      'Dogʻ qolishiga moyil teri uchun har kuni SPF va yumshoq faol moddalarni tanlaymiz.',
   'Ləkələr üçün səhər C vitamini, axşam azelain turşusu. SPF hər gün.':
       'Dogʻlar uchun ertalab C vitamini, kechqurun azelain kislotasi. SPF har kuni.',
   'Ləkələr, qeyri-bərabər ton': 'Dogʻlar, notekis rang',
   'Ləkələrin görünüşünü azaltmaq üçün işlədilən maddə. AB-də üz kremlərində icazə verilən hədd var.':
       'Dogʻlar koʻrinishini kamaytirish uchun ishlatiladigan modda. YeI-da yuz kremlari uchun ruxsat etilgan chegara bor.',
+  'Ləkəyə meyilli dəri üçün azelain turşusu və niasinamid. Sızanağı sıxma: ləkə daha uzun qalır. SPF hər səhər.':
+      'Dogʻga moyil teri uchun azelain kislotasi va niatsinamid. Husnbuzarni siqma: dogʻ uzoqroq qoladi. Har ertalab SPF.',
   'Makiyaj və su keçirməyən SPF üçün iki mərhələli təmizləmə.':
       'Makiyaj va suvga chidamli SPF uchun ikki bosqichli tozalash.',
   'Makiyaj və ya suya davamlı SPF istifadə edirsən?':
@@ -581,7 +620,7 @@ const textsUz = <String, String>{
       'Mavsumiy meva va sabzavot tanla: qishda feyxoa, anor, sitrus mevalar va karam; yozda pomidor va rezavorlar.',
   'Mümkün olduqca saçını təbii qurut; isti alətləri həftədə bir dəfədən çox işlətməməyə çalış.':
       'Iloji boricha sochingni tabiiy quritgin; issiq asboblarni haftada bir martadan koʻp ishlatmaslikka harakat qil.',
-  'Müntəzəm': 'Muntazam',
+  'Müntəzəm (3 aydan çox)': 'Muntazam (3 oydan ortiq)',
   'Məhsula qoxu verən qarışıq; tərkibi adətən açıqlanmır. Həssas dəridə qıcıqlanmanın ən çox rast gəlinən səbəblərindəndir.':
       'Mahsulotga hid beradigan aralashma; tarkibi odatda oshkor qilinmaydi. Sezgir terida taʼsirlanishning eng koʻp uchraydigan sabablaridan biri.',
   'Məhsulun tez çəkilməsinə kömək edən yüngül yağ. Səpgiyə meylli dəridə bəzi insanlar ondan qaçınır.':
@@ -601,7 +640,6 @@ const textsUz = <String, String>{
   'Niasinamid yağ ifrazını balanslaşdırmağa kömək edir.':
       'Niatsinamid yogʻ ajralishini muvozanatlashga yordam beradi.',
   'Normal': 'Normal',
-  'Normal, rahat': 'Normal, qulay',
   'Nəfəs alarkən qolları yanlardan yuxarı qaldır, nəfəs verərkən endir. Hərəkəti nəfəslə birləşdir, çiyinləri qulaqlardan uzaq saxla.':
       'Nafas olayotganda qoʻllarni yonlardan yuqoriga koʻtar, nafas chiqarayotganda tushir. Harakatni nafas bilan uygʻunlashtir, yelkalarni quloqlardan uzoq tut.',
   'Nəfəsini saxlama; yüksək qan təzyiqin varsa, qısa müddət et.':
@@ -632,12 +670,16 @@ const textsUz = <String, String>{
       'Kaftingda 1–2 tomchi yogʻni isitib, faqat uchlarga surt.',
   'PHA. Çox yumşaq pilinq edən və nəmləndirən turşu; həssas dəridə daha yaxşı qarşılanır.':
       'PHA. Juda yumshoq piling qiladigan va namlaydigan kislota; sezgir teri uni yaxshiroq qabul qiladi.',
+  'PPD allergiyası: saç boyası seçməzdən əvvəl həkiminlə danış və tərkibdə p-fenilendiamin (PPD) olub-olmadığını yoxla.':
+      'PPD allergiyasi: soch boʻyogʻini tanlashdan oldin shifokoring bilan gaplash va tarkibida p-fenilendiamin (PPD) bor-yoʻqligini tekshir.',
   'Parabensiz': 'Parabensiz',
   'Parlaqlıq yoxdur': 'Yorqinlik yoʻq',
   'Parlaqlıq üçün həftəlik maska.': 'Yorqinlik uchun haftalik niqob.',
   'Peptid — amin turşularının qısa zənciri. Dərinin elastik görünməsi üçün kremlərə əlavə edilir.':
       'Peptid — aminokislotalarning qisqa zanjiri. Teri elastik koʻrinishi uchun kremlarga qoʻshiladi.',
   'Pilinq 2 həftədə bir.': 'Piling 2 haftada bir marta.',
+  'Pilinq yumşaq və 2 həftədə bir: güclü pilinq də ləkə qoya bilər.':
+      'Piling yumshoq va 2 haftada bir marta boʻlsin: kuchli piling ham dogʻ qoldirishi mumkin.',
   'Pilləkənə çıxma': 'Zinapoyaga chiqish',
   'Pişik-inək': 'Mushuk-sigir',
   'Planka': 'Planka',
@@ -645,12 +687,18 @@ const textsUz = <String, String>{
       'Planka holati, qoʻllar yelka ostida. Tirsaklarni biroz orqaga bukib tush, tanani tekis tutib koʻtaril.',
   'Planka vəziyyətində bədənini düz xəttdə saxla. Dirsəklərini bədənə təxminən 45° tutaraq sinəni endir və qaldır.':
       'Planka holatida tanangni toʻgʻri chiziqda tut. Tirsaklaringni tanaga taxminan 45° burchakda tutib, koʻkrakni tushir va koʻtar.',
+  'Psoriaz': 'Psoriaz',
+  'Psoriazda dərini sürtmə və skrablama. Yumşaq təmizləyici və qalın krem əsasdır; rutinini həkiminlə razılaşdır.':
+      'Psoriazda terini ishqalama va skrab qilma. Yumshoq tozalovchi va quyuq krem asosiy; tartibingni shifokoring bilan kelishib ol.',
   'Qabarma': 'Hurpayish',
   'Qabarma üçün kondisioner və uclara yağ.':
       'Hurpayish uchun konditsioner va uchlarga yogʻ.',
+  'Qara nöqtələr üçün axşam salisil turşusu (BHA), həftədə 2–3 dəfə.':
+      'Qora nuqtalar uchun kechqurun salitsil kislotasi (BHA), haftasiga 2–3 marta.',
+  'Qara nöqtələr, tıxanmış məsamələr':
+      'Qora nuqtalar, tiqilib qolgan teshikchalar',
   'Qarnı üstə uzan, əllər çiyinlərin altında. Nəfəs alarkən sinəni bir az qaldır, dirsəklər bükülü və bədənə yaxın qalsın. Belini sıxma, nəfəs verərkən en.':
       'Qorin bilan yot, qoʻllar yelkalar ostida. Nafas olayotganda koʻkrakni biroz koʻtar, tirsaklar bukilgan va tanaga yaqin qolsin. Belingni siqma, nafas chiqarayotganda tush.',
-  'Qarışıq (alın, burun, çənə yağlı)': 'Aralash (peshona, burun, iyak yogʻli)',
   'Qasıq və ya diz ağrısında hərəkətin amplitudunu azalt.':
       'Chov yoki tizza ogʻrigʻida harakat amplitudasini kamaytir.',
   'Qatılaşdırıcı': 'Quyuqlashtiruvchi',
@@ -658,6 +706,7 @@ const textsUz = <String, String>{
   'Qatıq, ayran və kefir kimi fermentləşmiş qidalar bağırsaq florası üçün faydalı bakteriyalar verir.':
       'Qatiq, ayron va kefir kabi achitilgan oziq-ovqatlar ichak florasi uchun foydali bakteriyalar beradi.',
   'Qaş qaldırma': 'Qoshni koʻtarish',
+  'Qaşınır, qızarır': 'Qichishadi, qizaradi',
   'Qidalarda da istifadə olunan konservant; adətən kalium sorbatla birlikdə gəlir.':
       'Oziq-ovqatlarda ham ishlatiladigan konservant; odatda kaliy sorbat bilan birga keladi.',
   'Qollarda/budlarda kobud düyünlər': 'Qoʻl/sonlarda dagʻal doʻmboqchalar',
@@ -696,9 +745,11 @@ const textsUz = <String, String>{
   'Qızartı üçün yumşaq seçim.': 'Qizarish uchun yumshoq tanlov.',
   'Qışda daha qatı krem, yayda daha yüngül gel seçə bilərsən.':
       'Qishda quyuqroq krem, yozda yengilroq gel tanlashing mumkin.',
-  'Qəfil, güclü saç tökülməsi': 'Toʻsatdan, kuchli soch toʻkilishi',
+  'Qəfil, dəstə-dəstə və ya başda dairəvi keçəl yer qoyan saç tökülməsi':
+      'Toʻsatdan, tutam-tutam yoki boshda dumaloq kal joy qoldiradigan soch toʻkilishi',
   'Qəlyanaltı üçün çips və peçenye əvəzinə bir ovuc qoz-fındıq, meyvə və ya xiyarlı qatıq seç.':
       'Tamaddi uchun chips va pechenye oʻrniga bir hovuch yongʻoq, meva yoki bodringli qatiq tanla.',
+  'Rahatdır, nə dartılır, nə parlayır': 'Qulay: na tortishadi, na yaltiraydi',
   'Rahatladıcı ritualdır; saç tökülməsi davam edirsə, həkimə müraciət et.':
       'Bu tinchlantiruvchi marosim; soch toʻkilishi davom etsa, shifokorga murojaat qil.',
   'Reseptli dərmanla eyni təsirli aktivləri təkrarlamırıq.':
@@ -713,15 +764,20 @@ const textsUz = <String, String>{
   'Retinoidi həftədə 1–2 axşam və “sendviç” üsulu ilə.':
       'Retinoid haftada 1–2 kechqurun va “sendvich” usuli bilan.',
   'Retinoidsiz': 'Retinoidsiz',
-  'Retinol və ya turşulu məhsullar istifadə etmisən?':
-      'Retinol yoki kislotali mahsulotlar ishlatganmisan?',
+  'Retinol, retinal, AHA/BHA turşuları və ya C vitamini serumu istifadə etmisən?':
+      'Retinol, retinal, AHA/BHA kislotalari yoki C vitamini zardobini ishlatganmisan?',
   'Retinolun daha zəif törəməsi. Hamiləlikdə digər retinoidlər kimi qaçınılır.':
       'Retinolning kuchsizroq hosilasi. Homiladorlikda boshqa retinoidlar kabi undan qochiladi.',
   'Romaniya dartması': 'Rumincha tortish',
+  'Rozasea': 'Rozatsea',
+  'Rozaseada turşular, retinoid və güclü C vitamini qızartını artıra bilər. Rutinini dermatoloqunla razılaşdır.':
+      'Rozatseada kislotalar, retinoidlar va kuchli C vitamini qizarishni kuchaytirishi mumkin. Tartibingni dermatologing bilan kelishib ol.',
   'Rutinin son addımı. Üz və boyun üçün təxminən iki barmaq uzunluğunda krem sürt; çöldə 2 saatdan bir təzələ.':
       'Tartibning oxirgi qadami. Yuz va boʻyin uchun taxminan ikki barmoq uzunligida krem surt; tashqarida har 2 soatda yangila.',
   'Rutinə nə qədər vaxt ayıra bilərsən?': 'Tartibga qancha vaqt ajrata olasan?',
   'Rəngləyici': 'Rang beruvchi',
+  'SPF tövsiyəsini və xatırlatmaları buna görə tənzimləyirik.':
+      'SPF boʻyicha tavsiya va eslatmalarni shunga qarab sozlaymiz.',
   'SPF-i təzələmək üçün xatırlatmaları buna görə qururuq.':
       'SPF-ni yangilash eslatmalarini shunga qarab sozlaymiz.',
   'Sabit C vitamini törəməsi; dəridə C vitaminə çevrilir.':
@@ -737,6 +793,7 @@ const textsUz = <String, String>{
   'Salisil turşulu yuyucunu kürəyinə və sinənə çəkib 1–2 dəqiqə saxla, sonra yaxala. İdmandan sonra dərhal duş al.':
       'Salitsil kislotali yuvish vositasini orqang va koʻkragingga surtib 1–2 daqiqa ushlab tur, keyin chay. Sportdan keyin darhol dush qabul qil.',
   'Salisil turşusu (BHA)': 'Salitsil kislotasi (BHA)',
+  'Saç boyası (PPD)': 'Soch boʻyogʻi (PPD)',
   'Saç maskası': 'Soch niqobi',
   'Saç rutinin “yuyunma günləri”nə görə qurulur.':
       'Soch parvarishi tartibing “yuvinish kunlari”ga qarab tuziladi.',
@@ -753,7 +810,12 @@ const textsUz = <String, String>{
       'Soch uzunligini ishqalash uni sinishga moyil qiladi.',
   'Saçında səni nə narahat edir?': 'Sochingda seni nima bezovta qiladi?',
   'Saçını nə qədər tez-tez yuyursan?': 'Sochingni qanchalik tez-tez yuvasan?',
+  'Saçını yuyandan 1–2 gün sonra baş dərin necə olur?':
+      'Sochingni yuvgandan 1–2 kun keyin bosh tering qanday boʻladi?',
   'Saçının təbii forması?': 'Sochingning tabiiy shakli qanday?',
+  'Seboreik dermatit': 'Seboreik dermatit',
+  'Seboreik dermatitdə kəpək əleyhinə şampun həftədə 2 dəfə; həkimin başqa vasitə yazıbsa, onu istifadə et.':
+      'Seboreik dermatitda kepakka qarshi shampun haftasiga 2 marta; shifokoring boshqa vosita yozgan boʻlsa, shuni ishlat.',
   'Sellülozdan alınan qatılaşdırıcı.':
       'Tsellyulozadan olinadigan quyuqlashtiruvchi.',
   'Sentelladan alınan aktiv maddə; baryeri və rahatlığı dəstəkləyir.':
@@ -810,6 +872,8 @@ const textsUz = <String, String>{
       'Sirpanchiq yuzadan foydalanma; muvozanat uchun devordan ushla.',
   'Sıx quyruq və hörüklər uzun müddət saçı dartıb qırılmaya və tökülməyə səbəb ola bilər.':
       'Tarang dumcha va oʻrimlar uzoq vaqt sochni tortib, sinish va toʻkilishga sabab boʻlishi mumkin.',
+  'Sızanaq, cızıq və ya yanıqdan sonra yerində qəhvəyi ləkə qalır?':
+      'Husnbuzar, tirnalish yoki kuyishdan keyin oʻrnida jigarrang dogʻ qoladimi?',
   'Sıçrayaraq ayaqlarını aç və qollarını başının üstünə qaldır, sonra başlanğıc vəziyyətə qayıt.':
       'Sakrab oyoqlaringni och va qoʻllaringni boshing ustiga koʻtar, keyin boshlangʻich holatga qayt.',
   'Sıçrayışsız jack': 'Sakrashsiz jek',
@@ -821,13 +885,10 @@ const textsUz = <String, String>{
       'Nonushtaga oqsil (tuxum, qatiq, pishloq) qoʻshish uzoq vaqt toʻq yurishga yordam beradi.',
   'Səhərki kimi: ılıq su, 30 saniyə yüngül masaj, yaxala, tıqqıldadaraq qurula.':
       'Ertalabgidek: iliq suv, 30 soniya yengil massaj, chay, sochiq bilan bosib quriting.',
-  'Səni ən çox nə narahat edir? Bir neçəsini seçə bilərsən.':
-      'Seni eng koʻp nima bezovta qiladi? Bir nechtasini tanlashing mumkin.',
   'Sənə lazım olan addımları (əl, ayaq, kürək) buna görə əlavə edirik.':
       'Senga kerakli qadamlarni (qoʻl, oyoq, orqa) shunga qarab qoʻshamiz.',
   'Səpgi, qızartı və ləkələrə qarşı yumşaq seçimdir; ilk günlərdə yüngül gicişmə ola bilər.':
       'Toshma, qizarish va dogʻlarga qarshi yumshoq tanlov; dastlabki kunlarda yengil qichishish boʻlishi mumkin.',
-  'Səpgilər': 'Toshmalar',
   'Səpgilər üçün salisil turşusu. Nəticə üçün 6–8 həftə lazımdır.':
       'Toshmalar uchun salitsil kislotasi. Natija uchun 6–8 hafta kerak.',
   'Tam quru üzünə noxud boyda məhsul sürt; göz ətrafından və dodaq künclərindən uzaq tut. Həftədə 2 axşamla başla.':
@@ -838,13 +899,16 @@ const textsUz = <String, String>{
   'Tarazlıqda çətinlik çəkirsənsə, divardan və ya stuldan tut.':
       'Muvozanat saqlash qiyin boʻlsa, devordan yoki stuldan ushla.',
   'Tavana öpüş': 'Shiftga oʻpich',
+  'Tez qızaran dəridə güclü turşular və C vitamini qıcıqlanma yarada bilər. Qızartı keçmirsə, dermatoloqa göstər.':
+      'Tez qizaradigan terida kuchli kislotalar va C vitamini taʼsirlanish keltirib chiqarishi mumkin. Qizarish oʻtmasa, dermatologga koʻrin.',
+  'Tez qızaran dəriyə sakitləşdirici, yumşaq rutin qururuq.':
+      'Tez qizaradigan teri uchun tinchlantiruvchi, yumshoq tartib tuzamiz.',
   'Tez yağlanır': 'Tez yogʻlanadi',
   'Tez-tez': 'Tez-tez',
   'Tubdan və ya bankadan götürülən qatı kremlər nasosdan sıxılan losyondan daha çox nəm saxlayır.':
       'Tuba yoki bankadan olinadigan quyuq kremlar nasosli losondan koʻra koʻproq namni saqlaydi.',
   'Tullanmadan: bir ayağı yana at, qolları yuxarı qaldır, qayıt. Tərəfləri növbələ.':
       'Sakramasdan: bir oyoqni yonga tashla, qoʻllarni yuqoriga koʻtar, qayt. Tomonlarni navbatlashtir.',
-  'Tökülmə': 'Toʻkilish',
   'Təcrübən yoxdursa, aktivləri yavaş-yavaş, bir-bir əlavə edirik.':
       'Tajribang boʻlmasa, faol moddalarni asta-sekin, birma-bir qoʻshamiz.',
   'Tək ayaq uzatma': 'Bir oyoqni choʻzish',
@@ -912,6 +976,7 @@ const textsUz = <String, String>{
   'Yanaq qaldırma': 'Yonoqni koʻtarish',
   'Yanaqları içəri çəkin, dodaqlar irəli çıxsın. Bu vəziyyətdə gülümsəməyə çalışın.':
       'Yonoqlarni ichkariga torting, lablar oldinga chiqsin. Shu holatda jilmayishga harakat qiling.',
+  'Yanır, qaralmır': 'Kuyadi, qoraymaydi',
   'Yatmazdan 2–3 saat əvvəl ağır yeməkdən çəkin — yuxu keyfiyyəti dərinin bərpası üçün də vacibdir.':
       'Uxlashdan 2–3 soat oldin ogʻir ovqatdan saqlan — uyqu sifati teri tiklanishi uchun ham muhim.',
   'Yatmazdan əvvəl karbamidli kremi dabanlara və ayaqaltına sürt, pambıq corab gey.':
@@ -919,6 +984,8 @@ const textsUz = <String, String>{
   'Yatmazdan əvvəl saçını boş hörük və ya örtüklü rezinlə yığ; sıx bağlama.':
       'Uxlashdan oldin sochingni boʻsh oʻrim yoki qoplamali rezinka bilan yigʻ; qattiq bogʻlama.',
   'Yaxalanmayan kondisioner': 'Chayilmaydigan konditsioner',
+  'Yayda qorunmadan 30 dəqiqə günəşdə qalanda dərin nə edir?':
+      'Yozda himoyasiz 30 daqiqa quyoshda qolsang, tering nima boʻladi?',
   'Yağ turşusu; kremlərdə qarışığı sabit saxlayır. Bitki və ya heyvan mənşəli ola bilər.':
       'Yogʻ kislotasi; kremlarda aralashmani barqaror saqlaydi. Oʻsimlik yoki hayvon manbali boʻlishi mumkin.',
   'Yağları və ətirləri suda həll etməyə kömək edir.':
@@ -933,7 +1000,6 @@ const textsUz = <String, String>{
       'Yogʻli va keng teshikchali terida muvozanatni saqlashga yordam berishi mumkin.',
   'Yağlı və səpgiyə meylli dəri üçün. Quruluq olarsa, tezliyi azalt.':
       'Yogʻli va toshmaga moyil teri uchun. Quruqlik boʻlsa, tezlikni kamaytir.',
-  'Yağlı, parlayır': 'Yogʻli, yaltiraydi',
   'Yağı alnından və gicgahlarından uzaq tut: orada səpgiyə səbəb ola bilər.':
       'Yogʻni peshona va chakkalardan uzoq tut: u yerda toshmaga sabab boʻlishi mumkin.',
   'Yaşıl çay antioksidant olan katexinlər ehtiva edir. Şəkərsiz iç; kofeininə diqqət et.':
@@ -946,10 +1012,10 @@ const textsUz = <String, String>{
       'Ovqatni ekran oldida emas, sekin va diqqat bilan ye — bu toʻyganlikni yaxshiroq sezishga yordam beradi.',
   'Yeni aktiv məhsula başlamazdan əvvəl həkiminlə məsləhətləş.':
       'Yangi faol mahsulotni boshlashdan oldin shifokoring bilan maslahatlash.',
-  'Yeni məhsuldan sonra dərin qızarır, yanır və ya gicişir?':
-      'Yangi mahsulotdan keyin tering qizaradimi, achishadimi yoki qichiydimi?',
   'Yeni nəsil retinoid efiri; adətən retinoldan daha az qıcıqlandırır. Hamiləlikdə retinoid kimi qaçınılır.':
       'Yangi avlod retinoid efiri; odatda retinoldan kamroq taʼsirlantiradi. Homiladorlikda retinoid sifatida undan qochiladi.',
+  'Yeni yaranan, forması, rəngi və ya ölçüsü dəyişən, qaşınan və ya qanayan xal':
+      'Yangi paydo boʻlgan, shakli, rangi yoki hajmi oʻzgaradigan, qichishadigan yoki qonaydigan xol',
   'Yerində addım': 'Joyida qadam',
   'Yerində addımla, dizləri rahat qaldır, qollar ritmlə hərəkət edir.':
       'Joyida qadam tashla, tizzalarni bemalol koʻtar, qoʻllar ritm bilan harakatlanadi.',
@@ -1015,8 +1081,6 @@ const textsUz = <String, String>{
   'Çənə rahatlatma': 'Jagʻni boʻshashtirish',
   'Ön diz ayaq barmaqlarından önə keçməsin.':
       'Oldingi tizza oyoq barmoqlaridan oldinga oʻtmasin.',
-  'Üz dərin gün ərzində özünü necə hiss edir?':
-      'Yuz tering kun davomida oʻzini qanday his qiladi?',
   'Üzgüçülük': 'Suzish',
   'Üzü üstə uzan. Qolları və ayaqları bir az yerdən qaldır, boynu uzun saxla. Yavaşca en.':
       'Qorin bilan yot. Qoʻllar va oyoqlarni yerdan biroz koʻtar, boʻyinni uzun tut. Sekin tush.',
@@ -1024,14 +1088,21 @@ const textsUz = <String, String>{
       'Qorin bilan yot, qoʻllar oldinda. Qarama-qarshi qoʻl va oyoqni kichik harakat bilan navbatma-navbat koʻtar, nafasni bir tekis tut.',
   'Üzünü gündə iki dəfədən çox yumaq baryeri zəiflədə bilər.':
       'Yuzni kuniga ikki martadan koʻp yuvish toʻsiqni zaiflashtirishi mumkin.',
+  'Üzünü yumşaq təmizləyici ilə yuyandan 1–2 saat sonra, heç nə sürtmədən dərin necə olur?':
+      'Yuzingni yumshoq tozalovchi bilan yuvgandan 1–2 soat keyin, hech narsa surtmasdan tering qanday boʻladi?',
   'Üzünü ılıq su ilə islat, az miqdar təmizləyicini 30 saniyə barmaq ucları ilə yay, yaxala və dəsmalla tıqqıldadaraq qurula.':
       'Yuzingni iliq suv bilan namla, ozgina tozalovchini 30 soniya barmoq uchlari bilan yoy, chay va sochiq bilan bosib quriting.',
   'Üzüstə uzan, qolların irəlidə olsun. Qollarını, sinəni və ayaqlarını bir az qaldırıb 2–3 saniyə saxla, endir.':
       'Qorin bilan yot, qoʻllaring oldinda boʻlsin. Qoʻllaringni, koʻkragingni va oyoqlaringni biroz koʻtarib 2–3 soniya ushlab tur, tushir.',
   'Üçbucaq': 'Uchburchak',
+  'İltihablı sızanaqlar': 'Yalligʻlangan husnbuzarlar',
   'İncə xətlər': 'Mayda chiziqlar',
   'İncə xətlər üçün retinoid (hamiləlik qaydası üstündür).':
       'Mayda chiziqlar uchun retinoid (homiladorlik qoidasi ustun).',
+  'İndi sənin üçün ən vacib olan məsələləri seç.':
+      'Hozir sen uchun eng muhim boʻlgan masalalarni tanla.',
+  'İstidə, isti içkidən, ədviyyatlı yeməkdən və ya həyəcandan sonra üzün tez qızarır və qızartı uzun qalır?':
+      'Issiqda, issiq ichimlik, achchiq taom yoki hayajondan keyin yuzing tez qizaradimi va qizarish uzoq qoladimi?',
   'İstidən qoruyucu addımı buna görə əlavə edirik.':
       'Issiqdan himoya qadamini shunga qarab qoʻshamiz.',
   'İstidən qoruyucu vasitə': 'Issiqdan himoya vositasi',
@@ -1063,6 +1134,7 @@ const textsUz = <String, String>{
       'Shakar va oʻsimlik yogʻidan olinadigan yumshoq tozalovchi.',
   'Şəkər çuğundurundan alınan nəmləndirici; dərini rahat hiss etdirir.':
       'Qand lavlagidan olinadigan namlovchi; teriga qulaylik hissini beradi.',
+  'Əksər məhsullarda': 'Koʻpchilik mahsulotlarda',
   'Əl kremi': 'Qoʻl kremi',
   'Əl kremi və əlcək vərdişi.': 'Qoʻl kremi va qoʻlqop odati.',
   'Əlavə şəkəri azaltmaq ümumi sağlamlıq üçün tövsiyə olunur. Şirniyyatı meyvə ilə əvəz etməyi sına.':
@@ -1090,11 +1162,9 @@ const textsUz = <String, String>{
   'Əsas saç rutini.': 'Asosiy soch parvarishi tartibi.',
   'Əsas üz rutini hər kəs üçün: təmizləmə, nəmləndirmə, SPF.':
       'Hamma uchun asosiy yuz parvarishi tartibi: tozalash, namlash, SPF.',
-  'Ətir': 'Atir',
   'Ətir allergiyası: “Yoxla”da ətir və ətir allergenləri işarələnir.':
       'Atirga allergiya: “Tekshirish”da atir va atir allergenlari belgilanadi.',
-  'Ətir dərini ən çox qıcıqlandıran tərkiblərdəndir.':
-      'Atir terini eng koʻp taʼsirlantiradigan tarkibiy qismlardan.',
+  'Ətir qarışıqları': 'Atir aralashmalari',
   'Ətirli məhsullara münasibətin necədir?':
       'Atirli mahsulotlarga munosabating qanday?',
   'Ətirləyici': 'Xushboʻylantiruvchi',
@@ -1102,6 +1172,9 @@ const textsUz = <String, String>{
   'Ətirsiz istəyirəm': 'Atirsizini xohlayman',
   'Ətirsiz, kremli formul seç; “dezodorantlı” sabunlar quru dərini daha da qurudur.':
       'Atirsiz, kremsimon formulani tanla; “dezodorantli” sovunlar quruq terini yanada quritadi.',
+  'Ətirsiz, yumşaq şampun seç. Qaşınma və qızartı 2 həftədən çox sürərsə, dermatoloqa göstər.':
+      'Atirsiz, yumshoq shampun tanla. Qichishish va qizarish 2 haftadan ortiq davom etsa, dermatologga koʻrin.',
+  'Əvvəl yanır, sonra qaralır': 'Avval kuyadi, keyin qorayadi',
   '“Cica”. Qıcıqlanmış dərini rahatlatmaq üçün işlədilən bitki ekstraktı.':
       '“Cica”. Taʼsirlangan terini tinchlantirish uchun ishlatiladigan oʻsimlik ekstrakti.',
   '“Yağlı spirt”. Kremi qatılaşdırır və yumşaldır; etanol kimi qurutmur.':

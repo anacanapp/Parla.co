@@ -325,6 +325,11 @@ class AppLocalizationsKy extends AppLocalizations {
   String get quizMultipleHint => 'Бир нечесин тандай аласыз';
 
   @override
+  String quizMaxHint(int count) {
+    return 'Эң көп дегенде $count тандаңыз';
+  }
+
+  @override
   String get quizNext => 'Кийинки';
 
   @override
@@ -362,6 +367,10 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get redFlagOk => 'Түшүндүм';
+
+  @override
+  String get redFlagSwelling =>
+      'Дем алуу кыйындаса же шишик тез чоңойсо, дароо тез жардам чакырыңыз.';
 
   @override
   String get resultTitle => 'Тартибиңиз даяр';
@@ -442,6 +451,19 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get homeQuizStart => 'Тестти баштоо';
+
+  @override
+  String get homeQuizNewTitle => 'Тестке 4 жаңы суроо кошулду';
+
+  @override
+  String get homeQuizNewBody =>
+      'Кызаруу, так калууга ыктуулук жана күнгө реакция жөнүндө. 1 мүнөт алат жана кам көрүүңүздү тактайт.';
+
+  @override
+  String get homeQuizNewStart => 'Жооп берүү';
+
+  @override
+  String get homeQuizNewLater => 'Кийин';
 
   @override
   String get error_consent_health_required =>

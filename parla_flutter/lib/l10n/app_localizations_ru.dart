@@ -327,6 +327,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get quizMultipleHint => 'Можно выбрать несколько';
 
   @override
+  String quizMaxHint(int count) {
+    return 'Выберите не больше $count';
+  }
+
+  @override
   String get quizNext => 'Далее';
 
   @override
@@ -364,6 +369,10 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get redFlagOk => 'Понятно';
+
+  @override
+  String get redFlagSwelling =>
+      'Если стало трудно дышать или отёк быстро нарастает, немедленно вызовите скорую помощь.';
 
   @override
   String get resultTitle => 'Ваш уход готов';
@@ -444,6 +453,19 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get homeQuizStart => 'Начать тест';
+
+  @override
+  String get homeQuizNewTitle => 'В тест добавлено 4 новых вопроса';
+
+  @override
+  String get homeQuizNewBody =>
+      'О покраснении, склонности к пятнам и реакции на солнце. Займёт 1 минуту и уточнит ваш уход.';
+
+  @override
+  String get homeQuizNewStart => 'Ответить';
+
+  @override
+  String get homeQuizNewLater => 'Позже';
 
   @override
   String get error_consent_health_required =>

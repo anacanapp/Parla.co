@@ -37,6 +37,8 @@ class QuizQuestion {
     this.stored = true,
     this.redFlagOptionIds = const {},
     this.approved = false,
+    this.maxChoices,
+    this.asked = true,
   });
 
   final String id;
@@ -62,6 +64,15 @@ class QuizQuestion {
 
   /// Reviewed and approved by an expert.
   final bool approved;
+
+  /// The most options the app lets the user pick (`null`: no limit). Only
+  /// the app enforces it: older app builds may send more, and the server
+  /// still accepts them.
+  final int? maxChoices;
+
+  /// `false`: no longer asked, but answers from older app builds are still
+  /// accepted and still shape the routine.
+  final bool asked;
 
   /// Whether the user may skip this question ("I'd rather not answer").
   bool get declinable => sensitive || !stored;
@@ -90,21 +101,44 @@ class QuizQuestion {
 }
 
 /// Version of the question set; stored with answers.
-const quizContentVersion = 'quiz-2026-11-sheet1';
+const quizContentVersion = 'quiz-2026-12-derm1';
+
+/// Questions added in [quizContentVersion]: people who took the quiz
+/// before are offered just these (Home card).
+const quizQuestionsAddedInDerm1 = {
+  'flushing',
+  'marks_tendency',
+  'sun_reaction',
+  'diagnosed_conditions',
+};
 
 /// The text in az, ru and en, plus its translations into the other
 /// interface languages (`texts/translations.dart`).
 Map<String, String> _t(String az, String ru, String en) =>
     withTranslations({'az': az, 'ru': ru, 'en': en});
 
+final _often = QuizOption('often', _t("Tez-tez", "Часто", "Often"));
+final _sometimes = QuizOption('sometimes', _t("Bəzən", "Иногда", "Sometimes"));
+final _never = QuizOption(
+  'never',
+  _t("Demək olar ki, heç vaxt", "Почти никогда", "Almost never"),
+);
+final _preferNot = QuizOption(
+  'prefer_not',
+  _t("Demək istəmirəm", "Предпочитаю не отвечать", "Prefer not to say"),
+  exclusive: true,
+);
+
+/// The questions, in the order the quiz asks them (owner-approved draft
+/// "Test sualları v2", 2026-12-02; still waiting for a dermatologist).
 final List<QuizQuestion> quizQuestions = [
   QuizQuestion(
     id: 'skin_type',
     section: QuizSection.skin,
     text: _t(
-      "Üz dərin gün ərzində özünü necə hiss edir?",
-      "Как ведёт себя кожа твоего лица в течение дня?",
-      "How does your facial skin feel during the day?",
+      "Üzünü yumşaq təmizləyici ilə yuyandan 1–2 saat sonra, heç nə sürtmədən dərin necə olur?",
+      "Какая кожа лица через 1–2 часа после умывания мягким средством, если ничего не наносить?",
+      "One to two hours after washing with a gentle cleanser, with nothing applied, how does your face feel?",
     ),
     why: _t(
       "Təmizləyicini və kremin teksturasını buna görə seçirik.",
@@ -114,23 +148,31 @@ final List<QuizQuestion> quizQuestions = [
     options: [
       QuizOption(
         'dry',
-        _t("Quru, dartılır", "Сухая, стянутая", "Dry, feels tight"),
+        _t(
+          "Dartılır, bəzən qabıq verir",
+          "Стянутая, иногда шелушится",
+          "Tight, sometimes flaky",
+        ),
       ),
       QuizOption(
         'oily',
-        _t("Yağlı, parlayır", "Жирная, блестит", "Oily, gets shiny"),
+        _t("Bütün üz parlayır", "Блестит всё лицо", "Shiny all over"),
       ),
       QuizOption(
         'combination',
         _t(
-          "Qarışıq (alın, burun, çənə yağlı)",
-          "Комбинированная (жирная Т-зона)",
-          "Combination (oily T-zone)",
+          "Alın, burun, çənə parlayır, yanaqlar normal və ya quru",
+          "Блестят лоб, нос и подбородок, щёки нормальные или сухие",
+          "Forehead, nose and chin get shiny; cheeks normal or dry",
         ),
       ),
       QuizOption(
         'normal',
-        _t("Normal, rahat", "Нормальная, комфортная", "Normal, comfortable"),
+        _t(
+          "Rahatdır, nə dartılır, nə parlayır",
+          "Комфортно: не стягивает и не блестит",
+          "Comfortable: neither tight nor shiny",
+        ),
       ),
       QuizOption('unsure', _t("Bilmirəm", "Не знаю", "Not sure")),
     ],
@@ -139,9 +181,9 @@ final List<QuizQuestion> quizQuestions = [
     id: 'sensitivity',
     section: QuizSection.skin,
     text: _t(
-      "Yeni məhsuldan sonra dərin qızarır, yanır və ya gicişir?",
-      "После нового средства твоя кожа краснеет, жжёт или зудит?",
-      "Does your skin turn red, burn or itch after a new product?",
+      "Kosmetika sürtəndə dərin ilk dəqiqələrdə göynəyir, yanır, qaşınır və ya qızarır?",
+      "Бывает ли, что в первые минуты после нанесения косметики кожу щиплет, жжёт, она чешется или краснеет?",
+      "When you apply skincare, does your skin sting, burn, itch or turn red in the first few minutes?",
     ),
     why: _t(
       "Həssas dəri üçün ətirsiz, yumşaq məhsullar seçir və güclü turşuları çıxarırıq.",
@@ -149,22 +191,41 @@ final List<QuizQuestion> quizQuestions = [
       "For sensitive skin we choose gentle, fragrance-free products and skip strong acids.",
     ),
     options: [
-      QuizOption('often', _t("Tez-tez", "Часто", "Often")),
-      QuizOption('sometimes', _t("Bəzən", "Иногда", "Sometimes")),
       QuizOption(
-        'never',
-        _t("Demək olar ki, heç vaxt", "Почти никогда", "Almost never"),
+        'often',
+        _t("Əksər məhsullarda", "От большинства средств", "With most products"),
       ),
+      QuizOption(
+        'sometimes',
+        _t("Bəzi məhsullarda", "От некоторых средств", "With some products"),
+      ),
+      _never,
     ],
+  ),
+  QuizQuestion(
+    id: 'flushing',
+    section: QuizSection.skin,
+    text: _t(
+      "İstidə, isti içkidən, ədviyyatlı yeməkdən və ya həyəcandan sonra üzün tez qızarır və qızartı uzun qalır?",
+      "Краснеет ли лицо быстро и надолго от жары, горячих напитков, острой еды или волнения?",
+      "Does your face flush quickly and stay red for a while after heat, hot drinks, spicy food or stress?",
+    ),
+    why: _t(
+      "Tez qızaran dəriyə sakitləşdirici, yumşaq rutin qururuq.",
+      "Для легко краснеющей кожи строим мягкий, успокаивающий уход.",
+      "For skin that flushes easily we build a gentle, calming routine.",
+    ),
+    options: [_often, _sometimes, _never],
   ),
   QuizQuestion(
     id: 'concerns',
     section: QuizSection.skin,
     multiple: true,
+    maxChoices: 3,
     text: _t(
-      "Səni ən çox nə narahat edir? Bir neçəsini seçə bilərsən.",
-      "Что тебя беспокоит больше всего? Можно выбрать несколько.",
-      "What bothers you most? You can pick several.",
+      "İndi sənin üçün ən vacib olan məsələləri seç.",
+      "Выбери самые важные для тебя сейчас задачи.",
+      "Pick what matters most to you right now.",
     ),
     why: _t(
       "Aktiv addımları bu məqsədlərə görə əlavə edirik.",
@@ -172,7 +233,22 @@ final List<QuizQuestion> quizQuestions = [
       "We add active steps based on these goals.",
     ),
     options: [
-      QuizOption('breakouts', _t("Səpgilər", "Высыпания", "Breakouts")),
+      QuizOption(
+        'blackheads',
+        _t(
+          "Qara nöqtələr, tıxanmış məsamələr",
+          "Чёрные точки, забитые поры",
+          "Blackheads, clogged pores",
+        ),
+      ),
+      QuizOption(
+        'breakouts',
+        _t(
+          "İltihablı sızanaqlar",
+          "Воспалённые высыпания",
+          "Inflamed breakouts",
+        ),
+      ),
       QuizOption(
         'dark_spots',
         _t(
@@ -202,6 +278,69 @@ final List<QuizQuestion> quizQuestions = [
           "Nothing in particular",
         ),
         exclusive: true,
+      ),
+    ],
+  ),
+  QuizQuestion(
+    id: 'marks_tendency',
+    section: QuizSection.skin,
+    text: _t(
+      "Sızanaq, cızıq və ya yanıqdan sonra yerində qəhvəyi ləkə qalır?",
+      "Остаются ли коричневые пятна после прыщей, царапин или ожогов?",
+      "Do brown marks stay behind after spots, scratches or burns?",
+    ),
+    why: _t(
+      "Ləkə qalmağa meyilli dəriyə gündəlik SPF və yumşaq aktivlər seçirik.",
+      "Для кожи, склонной к пятнам, выбираем ежедневный SPF и мягкие активы.",
+      "Skin prone to marks gets daily SPF and gentle actives.",
+    ),
+    options: [
+      QuizOption('yes', _t("Bəli, adətən", "Да, обычно", "Yes, usually")),
+      _sometimes,
+      QuizOption('no', _t("Xeyr", "Нет", "No")),
+    ],
+  ),
+  QuizQuestion(
+    id: 'sun_reaction',
+    section: QuizSection.skin,
+    text: _t(
+      "Yayda qorunmadan 30 dəqiqə günəşdə qalanda dərin nə edir?",
+      "Что происходит с кожей, если летом 30 минут побыть на солнце без защиты?",
+      "What does your skin do after 30 minutes of summer sun without protection?",
+    ),
+    why: _t(
+      "SPF tövsiyəsini və xatırlatmaları buna görə tənzimləyirik.",
+      "По этому настраиваем рекомендации по SPF и напоминания.",
+      "We tune your SPF advice and reminders from this.",
+    ),
+    options: [
+      QuizOption(
+        'burns',
+        _t("Yanır, qaralmır", "Сгорает, не загорает", "Burns, doesn't tan"),
+      ),
+      QuizOption(
+        'burns_tans',
+        _t(
+          "Əvvəl yanır, sonra qaralır",
+          "Сначала сгорает, потом загорает",
+          "Burns first, then tans",
+        ),
+      ),
+      QuizOption(
+        'tans',
+        _t(
+          "Az yanır, asan qaralır",
+          "Редко сгорает, легко загорает",
+          "Rarely burns, tans easily",
+        ),
+      ),
+      QuizOption(
+        'never_burns',
+        _t(
+          "Demək olar ki, yanmır",
+          "Почти никогда не сгорает",
+          "Almost never burns",
+        ),
       ),
     ],
   ),
@@ -241,13 +380,56 @@ final List<QuizQuestion> quizQuestions = [
     ],
   ),
   QuizQuestion(
+    id: 'diagnosed_conditions',
+    section: QuizSection.health,
+    sensitive: true,
+    multiple: true,
+    text: _t(
+      "Həkim sənə bunlardan hər hansı birinin diaqnozunu qoyub?",
+      "Ставил ли тебе врач какой-либо из этих диагнозов?",
+      "Has a doctor diagnosed you with any of these?",
+    ),
+    why: _t(
+      "Bu hallarda bəzi tərkiblər dərini qıcıqlandıra bilər, ona görə rutinini daha yumşaq qururuq. Müalicəni yalnız həkimin təyin edir.",
+      "При этих состояниях некоторые компоненты могут раздражать кожу, поэтому строим более мягкий уход. Лечение назначает только твой врач.",
+      "Some ingredients can irritate skin with these conditions, so we build a gentler routine. Only your doctor sets treatment.",
+    ),
+    options: [
+      QuizOption(
+        'atopic_dermatitis',
+        _t(
+          "Atopik dermatit (ekzema)",
+          "Атопический дерматит (экзема)",
+          "Atopic dermatitis (eczema)",
+        ),
+      ),
+      QuizOption('rosacea', _t("Rozasea", "Розацеа", "Rosacea")),
+      QuizOption(
+        'seborrheic_dermatitis',
+        _t(
+          "Seboreik dermatit",
+          "Себорейный дерматит",
+          "Seborrhoeic dermatitis",
+        ),
+      ),
+      QuizOption('psoriasis', _t("Psoriaz", "Псориаз", "Psoriasis")),
+      QuizOption(
+        'none',
+        _t("Heç biri", "Ничего из этого", "None of these"),
+        exclusive: true,
+      ),
+      _preferNot,
+    ],
+  ),
+  QuizQuestion(
     id: 'medications',
     section: QuizSection.health,
     sensitive: true,
+    multiple: true,
     text: _t(
-      "Həkimin təyin etdiyi dəri dərmanı istifadə edirsən?",
-      "Ты используешь назначенные врачом препараты для кожи?",
-      "Are you using any skin medication prescribed by a doctor?",
+      "Hazırda həkimin təyin etdiyi bu dərmanlardan istifadə edirsən?",
+      "Используешь ли ты сейчас какое-либо из этих средств, назначенных врачом?",
+      "Are you currently using any of these, prescribed by a doctor?",
     ),
     why: _t(
       "Reseptli dərmanla eyni vaxtda güclü aktivlər qıcıqlanma yarada bilər. Belə halda rutinini sadə saxlayırıq.",
@@ -257,25 +439,26 @@ final List<QuizQuestion> quizQuestions = [
     options: [
       QuizOption(
         'oral_isotretinoin',
-        _t(
-          "Ağızdan izotretinoin qəbul edirəm",
-          "Принимаю изотретиноин внутрь",
-          "Taking oral isotretinoin",
-        ),
+        _t("Ağızdan izotretinoin", "Изотретиноин внутрь", "Oral isotretinoin"),
       ),
       QuizOption(
         'topical_rx',
         _t(
-          "Dəriyə sürtülən reseptli dərman",
-          "Наружное средство по рецепту",
-          "A prescription cream or gel",
+          "Dəriyə sürtülən reseptli krem və ya gel (retinoid, antibiotik, hormonlu krem)",
+          "Рецептурный крем или гель (ретиноид, антибиотик, гормональный крем)",
+          "A prescription cream or gel (retinoid, antibiotic, steroid cream)",
         ),
       ),
-      QuizOption('none', _t("Xeyr", "Нет", "No")),
       QuizOption(
-        'prefer_not',
-        _t("Demək istəmirəm", "Предпочитаю не отвечать", "Prefer not to say"),
+        'oral_other',
+        _t(
+          "Dəri üçün başqa həb: antibiotik və ya hormonal",
+          "Другие таблетки для кожи: антибиотик или гормональные",
+          "Other tablets for your skin: antibiotic or hormonal",
+        ),
       ),
+      QuizOption('none', _t("Xeyr", "Нет", "No"), exclusive: true),
+      _preferNot,
     ],
   ),
   QuizQuestion(
@@ -284,9 +467,9 @@ final List<QuizQuestion> quizQuestions = [
     multiple: true,
     sensitive: true,
     text: _t(
-      "Kosmetikaya qarşı məlum allergiya və ya həssaslığın var?",
-      "Есть ли у тебя известная аллергия или чувствительность к косметике?",
-      "Do you have a known allergy or sensitivity to cosmetics?",
+      "Həkim və ya allergiya testi kosmetikada hansı maddəyə allergiyanı təsdiqləyib?",
+      "На какие вещества в косметике врач или аллерготест подтвердил аллергию?",
+      "Which cosmetic ingredients has a doctor or an allergy test confirmed you're allergic to?",
     ),
     why: _t(
       "“Yoxla” bölməsində bu maddələri sənin üçün işarələyirik.",
@@ -294,12 +477,23 @@ final List<QuizQuestion> quizQuestions = [
       "We'll flag these ingredients for you in the Check section.",
     ),
     options: [
-      QuizOption('fragrance', _t("Ətir", "Отдушки", "Fragrance")),
+      QuizOption(
+        'fragrance',
+        _t("Ətir qarışıqları", "Отдушки", "Fragrance mixes"),
+      ),
       QuizOption(
         'preservatives',
-        _t("Konservantlar", "Консерванты", "Preservatives"),
+        _t(
+          "Konservantlar (metilizotiazolinon və s.)",
+          "Консерванты (метилизотиазолинон и др.)",
+          "Preservatives (methylisothiazolinone etc.)",
+        ),
       ),
       QuizOption('lanolin', _t("Lanolin", "Ланолин", "Lanolin")),
+      QuizOption(
+        'hair_dye',
+        _t("Saç boyası (PPD)", "Краска для волос (PPD)", "Hair dye (PPD)"),
+      ),
       QuizOption('none', _t("Yoxdur", "Нет", "None"), exclusive: true),
       QuizOption(
         'unsure',
@@ -312,9 +506,9 @@ final List<QuizQuestion> quizQuestions = [
     id: 'sun_exposure',
     section: QuizSection.lifestyle,
     text: _t(
-      "Gündə çöldə nə qədər vaxt keçirirsən?",
-      "Сколько времени в день ты проводишь на улице?",
-      "How much time do you spend outdoors each day?",
+      "Gündə birbaşa günəş altında nə qədər vaxt keçirirsən (yol, gəzinti, idman)?",
+      "Сколько времени в день ты проводишь под прямым солнцем (дорога, прогулки, спорт)?",
+      "How long are you in direct sun each day (commute, walks, sport)?",
     ),
     why: _t(
       "SPF-i təzələmək üçün xatırlatmaları buna görə qururuq.",
@@ -378,9 +572,9 @@ final List<QuizQuestion> quizQuestions = [
     id: 'actives_experience',
     section: QuizSection.lifestyle,
     text: _t(
-      "Retinol və ya turşulu məhsullar istifadə etmisən?",
-      "Ты пользовалась ретинолом или кислотами?",
-      "Have you used retinol or acid products before?",
+      "Retinol, retinal, AHA/BHA turşuları və ya C vitamini serumu istifadə etmisən?",
+      "Пользовалась ли ты ретинолом, ретиналем, кислотами AHA/BHA или сывороткой с витамином C?",
+      "Have you used retinol, retinal, AHA/BHA acids or a vitamin C serum?",
     ),
     why: _t(
       "Təcrübən yoxdursa, aktivləri yavaş-yavaş, bir-bir əlavə edirik.",
@@ -390,21 +584,27 @@ final List<QuizQuestion> quizQuestions = [
     options: [
       QuizOption('never', _t("Heç vaxt", "Никогда", "Never")),
       QuizOption('some', _t("Bir neçə dəfə", "Несколько раз", "A few times")),
-      QuizOption('regular', _t("Müntəzəm", "Регулярно", "Regularly")),
+      QuizOption(
+        'regular',
+        _t(
+          "Müntəzəm (3 aydan çox)",
+          "Регулярно (дольше 3 месяцев)",
+          "Regularly (over 3 months)",
+        ),
+      ),
     ],
   ),
+  // No longer asked (2026-12-02): sensitive, flushing, eczema, rosacea and
+  // fragrance-allergy answers turn the fragrance-free filter on by
+  // themselves. Kept so older app builds can still save it.
   QuizQuestion(
     id: 'fragrance_pref',
     section: QuizSection.lifestyle,
+    asked: false,
     text: _t(
       "Ətirli məhsullara münasibətin necədir?",
       "Как ты относишься к средствам с отдушками?",
       "How do you feel about fragranced products?",
-    ),
-    why: _t(
-      "Ətir dərini ən çox qıcıqlandıran tərkiblərdəndir.",
-      "Отдушки — одна из самых частых причин раздражения.",
-      "Fragrance is one of the most common causes of irritation.",
     ),
     options: [
       QuizOption(
@@ -418,9 +618,9 @@ final List<QuizQuestion> quizQuestions = [
     id: 'body_skin',
     section: QuizSection.body,
     text: _t(
-      "Bədən dərin necədir?",
-      "Какая у тебя кожа тела?",
-      "How is the skin on your body?",
+      "Duşdan sonra krem sürtməsən, bədən dərin necə olur?",
+      "Какая кожа тела после душа, если не наносить крем?",
+      "After a shower, with no lotion, how does the skin on your body feel?",
     ),
     why: _t(
       "Bədən rutinini buna görə qururuq.",
@@ -476,6 +676,14 @@ final List<QuizQuestion> quizQuestions = [
         'cracked_heels',
         _t("Daban çatları", "Трещины на пятках", "Cracked heels"),
       ),
+      QuizOption(
+        'ingrown',
+        _t(
+          "Epilyasiyadan sonra batıq tüklər",
+          "Вросшие волосы после эпиляции",
+          "Ingrown hairs after hair removal",
+        ),
+      ),
       QuizOption('none', _t("Yoxdur", "Ничего", "Nothing"), exclusive: true),
     ],
   ),
@@ -505,10 +713,11 @@ final List<QuizQuestion> quizQuestions = [
   QuizQuestion(
     id: 'scalp',
     section: QuizSection.hair,
+    multiple: true,
     text: _t(
-      "Baş dərin necədir?",
-      "Какая у тебя кожа головы?",
-      "How is your scalp?",
+      "Saçını yuyandan 1–2 gün sonra baş dərin necə olur?",
+      "Какая кожа головы через 1–2 дня после мытья?",
+      "One to two days after washing, how is your scalp?",
     ),
     why: _t(
       "Şampunun növünü və yuyunma tezliyini buna görə seçirik.",
@@ -522,7 +731,15 @@ final List<QuizQuestion> quizQuestions = [
       ),
       QuizOption('dry', _t("Quru, dartılır", "Сухая, стянутая", "Dry, tight")),
       QuizOption('flaky', _t("Kəpək var", "Есть перхоть", "Flaky / dandruff")),
-      QuizOption('normal', _t("Normal", "Нормальная", "Normal")),
+      QuizOption(
+        'itchy',
+        _t("Qaşınır, qızarır", "Чешется, краснеет", "Itchy, red"),
+      ),
+      QuizOption(
+        'normal',
+        _t("Normal", "Нормальная", "Normal"),
+        exclusive: true,
+      ),
     ],
   ),
   QuizQuestion(
@@ -540,7 +757,14 @@ final List<QuizQuestion> quizQuestions = [
       "This decides which steps go into your hair routine.",
     ),
     options: [
-      QuizOption('shedding', _t("Tökülmə", "Выпадение", "Shedding")),
+      QuizOption(
+        'shedding',
+        _t(
+          "Adətindən çox tökülmə (darağda, yastıqda)",
+          "Выпадение больше обычного (на расчёске, подушке)",
+          "More shedding than usual (on your brush or pillow)",
+        ),
+      ),
       QuizOption(
         'breakage',
         _t(
@@ -645,6 +869,8 @@ final List<QuizQuestion> quizQuestions = [
       'non_healing',
       'hair_loss',
       'painful_rash',
+      'severe_acne',
+      'swelling',
     },
     text: _t(
       'Son vaxtlar bunlardan hər hansı birini görmüsən?',
@@ -655,9 +881,9 @@ final List<QuizQuestion> quizQuestions = [
       QuizOption(
         'changing_mole',
         _t(
-          'Forması və ya rəngi dəyişən xal',
-          'Родинка, которая меняет форму или цвет',
-          'A mole that changes shape or colour',
+          'Yeni yaranan, forması, rəngi və ya ölçüsü dəyişən, qaşınan və ya qanayan xal',
+          'Новая родинка или родинка, которая меняет форму, цвет или размер, чешется или кровоточит',
+          'A new mole, or one that changes shape, colour or size, itches or bleeds',
         ),
       ),
       QuizOption(
@@ -671,17 +897,33 @@ final List<QuizQuestion> quizQuestions = [
       QuizOption(
         'hair_loss',
         _t(
-          'Qəfil, güclü saç tökülməsi',
-          'Внезапное сильное выпадение волос',
-          'Sudden, heavy hair loss',
+          'Qəfil, dəstə-dəstə və ya başda dairəvi keçəl yer qoyan saç tökülməsi',
+          'Внезапное выпадение волос прядями или с круглыми проплешинами',
+          'Sudden hair loss in clumps or with round bald patches',
         ),
       ),
       QuizOption(
         'painful_rash',
         _t(
-          'Ağrılı və ya sürətlə yayılan səpgi',
-          'Болезненная или быстро распространяющаяся сыпь',
-          'A painful or fast-spreading rash',
+          'Ağrılı, qabarcıqlı və ya sürətlə yayılan səpgi, xüsusən qızdırma ilə',
+          'Болезненная, пузырчатая или быстро распространяющаяся сыпь, особенно с температурой',
+          'A painful, blistering or fast-spreading rash, especially with a fever',
+        ),
+      ),
+      QuizOption(
+        'severe_acne',
+        _t(
+          'Dərin, ağrılı, çapıq qoyan sızanaqlar',
+          'Глубокие болезненные прыщи, оставляющие рубцы',
+          'Deep, painful spots that leave scars',
+        ),
+      ),
+      QuizOption(
+        'swelling',
+        _t(
+          'Kosmetikadan sonra üzün, göz qapaqlarının və ya dodaqların şişməsi',
+          'Отёк лица, век или губ после косметики',
+          'Swelling of the face, eyelids or lips after a product',
         ),
       ),
       QuizOption(

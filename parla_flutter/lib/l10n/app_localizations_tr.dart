@@ -321,6 +321,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get quizMultipleHint => 'Birden fazla seçebilirsiniz';
 
   @override
+  String quizMaxHint(int count) {
+    return 'En fazla $count seçin';
+  }
+
+  @override
   String get quizNext => 'İleri';
 
   @override
@@ -358,6 +363,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get redFlagOk => 'Anladım';
+
+  @override
+  String get redFlagSwelling =>
+      'Nefes almak zorlaşırsa veya şişlik hızla artarsa hemen acil yardımı arayın.';
 
   @override
   String get resultTitle => 'Rutininiz hazır';
@@ -437,6 +446,19 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get homeQuizStart => 'Teste başla';
+
+  @override
+  String get homeQuizNewTitle => 'Teste 4 yeni soru eklendi';
+
+  @override
+  String get homeQuizNewBody =>
+      'Kızarma, leke eğilimi ve güneşe tepki hakkında. 1 dakika sürer ve rutininizi netleştirir.';
+
+  @override
+  String get homeQuizNewStart => 'Yanıtla';
+
+  @override
+  String get homeQuizNewLater => 'Sonra';
 
   @override
   String get error_consent_health_required =>

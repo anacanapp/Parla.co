@@ -330,6 +330,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get quizMultipleHint => 'You can choose several';
 
   @override
+  String quizMaxHint(int count) {
+    return 'Choose up to $count';
+  }
+
+  @override
   String get quizNext => 'Next';
 
   @override
@@ -367,6 +372,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get redFlagOk => 'I understand';
+
+  @override
+  String get redFlagSwelling =>
+      'If breathing gets difficult or the swelling grows quickly, call emergency services right away.';
 
   @override
   String get resultTitle => 'Your routine is ready';
@@ -447,6 +456,19 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get homeQuizStart => 'Start the quiz';
+
+  @override
+  String get homeQuizNewTitle => '4 new questions in the quiz';
+
+  @override
+  String get homeQuizNewBody =>
+      'About flushing, marks and how your skin reacts to the sun. It takes a minute and fine-tunes your routine.';
+
+  @override
+  String get homeQuizNewStart => 'Answer';
+
+  @override
+  String get homeQuizNewLater => 'Later';
 
   @override
   String get error_consent_health_required =>

@@ -323,6 +323,11 @@ class AppLocalizationsKk extends AppLocalizations {
   String get quizMultipleHint => 'Бірнешеуін таңдауға болады';
 
   @override
+  String quizMaxHint(int count) {
+    return 'Ең көбі $count таңдаңыз';
+  }
+
+  @override
   String get quizNext => 'Келесі';
 
   @override
@@ -360,6 +365,10 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get redFlagOk => 'Түсіндім';
+
+  @override
+  String get redFlagSwelling =>
+      'Тыныс алу қиындаса немесе ісік тез ұлғайса, дереу жедел жәрдем шақырыңыз.';
 
   @override
   String get resultTitle => 'Күтіміңіз дайын';
@@ -439,6 +448,19 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get homeQuizStart => 'Тестті бастау';
+
+  @override
+  String get homeQuizNewTitle => 'Тестке 4 жаңа сұрақ қосылды';
+
+  @override
+  String get homeQuizNewBody =>
+      'Қызару, дақ қалу бейімділігі және күнге реакция туралы. 1 минут алады және күтіміңізді нақтылайды.';
+
+  @override
+  String get homeQuizNewStart => 'Жауап беру';
+
+  @override
+  String get homeQuizNewLater => 'Кейін';
 
   @override
   String get error_consent_health_required =>

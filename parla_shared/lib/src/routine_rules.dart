@@ -13,7 +13,8 @@
 ///    unless the pregnancy answer is "no", so a skipped or declined answer
 ///    also leaves it out. If the medication question is not answered, the
 ///    actives a prescription would rule out are left out too. Steps not
-///    suited to sensitive skin are left out when the skin reacts often.
+///    suited to sensitive skin are left out when the skin reacts often,
+///    flushes often, or a doctor has diagnosed eczema or rosacea.
 /// 4. "Reduce" and "note" rules do not change the steps; their notes are
 ///    shown with the routine, and their preferences are suggested for
 ///    Check.
@@ -179,7 +180,12 @@ RoutineResult buildRoutine(QuizAnswers? answers) {
     }
   }
   final pregnancyOk = a != null && a.has('pregnancy', _pregnancySafe);
-  final reactive = a != null && a.has('sensitivity', 'often');
+  final reactive =
+      a != null &&
+      (a.has('sensitivity', 'often') ||
+          a.has('flushing', 'often') ||
+          a.has('diagnosed_conditions', 'atopic_dermatitis') ||
+          a.has('diagnosed_conditions', 'rosacea'));
   final washDaily = a != null && a.has('wash_frequency', 'daily');
 
   final steps = [

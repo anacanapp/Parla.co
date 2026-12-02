@@ -137,6 +137,39 @@ void main() {
       expect(answers['medications']!.declined, isTrue);
     });
 
+    test("a doctor's diagnosis is a health answer: refused without the "
+        'consent, encrypted with it', () async {
+      await expectLater(
+        endpoints.quiz.saveAnswers(_as(sessionBuilder, alice), [
+          _answer('diagnosed_conditions', ['rosacea']),
+        ]),
+        throwsA(_parlaError(QuizErrors.healthConsentRequired)),
+      );
+      await grantHealth(alice);
+      final session = _as(sessionBuilder, alice);
+      await endpoints.quiz.saveAnswers(session, [
+        _answer('diagnosed_conditions', ['rosacea', 'psoriasis']),
+      ]);
+      final db = sessionBuilder.build();
+      expect(await QuizAnswer.db.find(db), isEmpty);
+      expect(
+        (await HealthRecord.db.find(db)).single.ciphertext,
+        isNot(contains('rosacea')),
+      );
+    });
+
+    test('answers from older app builds are still accepted', () async {
+      final session = _as(sessionBuilder, alice);
+      // No longer asked, and more than the app's 3 concerns.
+      await endpoints.quiz.saveAnswers(session, [
+        _answer('fragrance_pref', ['avoid']),
+        _answer('concerns', ['breakouts', 'redness', 'pores', 'dryness']),
+      ]);
+      final rows = await QuizAnswer.db.find(sessionBuilder.build());
+      expect(rows, hasLength(2));
+      expect(rows.first.contentVersion, quizContentVersion);
+    });
+
     test('later health answers merge with earlier ones', () async {
       await grantHealth(alice);
       final session = _as(sessionBuilder, alice);

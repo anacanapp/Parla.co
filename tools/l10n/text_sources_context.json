@@ -47,6 +47,10 @@
     "Джек с шагом",
     "Step jack"
   ],
+  "Adətindən çox tökülmə (darağda, yastıqda)": [
+    "Выпадение больше обычного (на расчёске, подушке)",
+    "More shedding than usual (on your brush or pillow)"
+  ],
   "Adətən qığıldan alınan yüngül nəmləndirici və həlledici.": [
     "Лёгкий увлажняющий компонент и растворитель, часто из кукурузы.",
     "A light humectant and solvent, often made from corn."
@@ -78,6 +82,10 @@
   "Alın hamarlama": [
     "Разглаживание лба",
     "Forehead smoothing"
+  ],
+  "Alın, burun, çənə parlayır, yanaqlar normal və ya quru": [
+    "Блестят лоб, нос и подбородок, щёки нормальные или сухие",
+    "Forehead, nose and chin get shiny; cheeks normal or dry"
   ],
   "Alını qırışdırmayın.": [
     "Не морщите лоб.",
@@ -142,6 +150,14 @@
   "Aslan üzü": [
     "Лицо льва",
     "Lion face"
+  ],
+  "Atopik dermatit (ekzema)": [
+    "Атопический дерматит (экзема)",
+    "Atopic dermatitis (eczema)"
+  ],
+  "Atopik dermatitdə güclü turşular və skrablar bariyeri zəiflədə bilər.": [
+    "При атопическом дерматите сильные кислоты и скрабы могут ослабить барьер кожи.",
+    "With atopic dermatitis, strong acids and scrubs can weaken the skin barrier."
   ],
   "Avobenzon — əsas UVA filtrlərindən biri.": [
     "Авобензон — один из основных UVA-фильтров.",
@@ -211,6 +227,10 @@
     "Поставь ноги широко, носки слегка наружу. С ровной спиной присядь и встань.",
     "Wide stance, toes turned slightly out. Keep your back straight as you squat and stand."
   ],
+  "Az yanır, asan qaralır": [
+    "Редко сгорает, легко загорает",
+    "Rarely burns, tans easily"
+  ],
   "Azelain turşusu": [
     "Азелаиновая кислота",
     "Azelaic acid"
@@ -231,9 +251,9 @@
     "При боли остановитесь.",
     "Stop if it hurts."
   ],
-  "Ağrılı və ya sürətlə yayılan səpgi": [
-    "Болезненная или быстро распространяющаяся сыпь",
-    "A painful or fast-spreading rash"
+  "Ağrılı, qabarcıqlı və ya sürətlə yayılan səpgi, xüsusən qızdırma ilə": [
+    "Болезненная, пузырчатая или быстро распространяющаяся сыпь, особенно с температурой",
+    "A painful, blistering or fast-spreading rash, especially with a fever"
   ],
   "Ağzı havayla doldurun. Havanı yavaşca sağ yanağa, sol yanağa, üst dodağın üstünə və alt dodağın altına ötürün.": [
     "Наберите воздух в рот. Медленно перекатывайте его в правую щёку, в левую, над верхней губой и под нижней.",
@@ -243,9 +263,9 @@
     "Линии вокруг рта",
     "Smile lines"
   ],
-  "Ağızdan izotretinoin qəbul edirəm": [
-    "Принимаю изотретиноин внутрь",
-    "Taking oral isotretinoin"
+  "Ağızdan izotretinoin": [
+    "Изотретиноин внутрь",
+    "Oral isotretinoin"
   ],
   "Aşağı baxan it": [
     "Собака мордой вниз",
@@ -303,9 +323,9 @@
     "Вид церамида, связывающий липиды барьера между собой.",
     "A ceramide type that helps link barrier lipids together."
   ],
-  "Baş dərin necədir?": [
-    "Какая у тебя кожа головы?",
-    "How is your scalp?"
+  "Batıq tüklər üçün epilyasiyadan 2 gün sonra yumşaq pilinq; tükləri dartıb çıxarma.": [
+    "Против вросших волос — мягкий пилинг через 2 дня после эпиляции; не выдёргивай волоски.",
+    "For ingrown hairs, gentle exfoliation 2 days after hair removal; don't pick them out."
   ],
   "Baş dərisi masajı": [
     "Массаж кожи головы",
@@ -479,6 +499,10 @@
     "В этот период некоторые компоненты (напр., ретиноиды) не рекомендуются. Твой ответ используется только для подбора ухода, и ты можешь удалить его в любое время.",
     "Some ingredients, such as retinoids, aren't recommended during this time. Your answer is only used to build your routine and can be deleted any time."
   ],
+  "Bu hallarda bəzi tərkiblər dərini qıcıqlandıra bilər, ona görə rutinini daha yumşaq qururuq. Müalicəni yalnız həkimin təyin edir.": [
+    "При этих состояниях некоторые компоненты могут раздражать кожу, поэтому строим более мягкий уход. Лечение назначает только твой врач.",
+    "Some ingredients can irritate skin with these conditions, so we build a gentler routine. Only your doctor sets treatment."
+  ],
   "Bud arxası dartma": [
     "Растяжка задней поверхности бедра",
     "Hamstring stretch"
@@ -515,9 +539,9 @@
     "AHA с крупной молекулой; проникает медленно, обычно меньше раздражает.",
     "A large-molecule AHA that penetrates slowly and is usually less irritating."
   ],
-  "Bədən dərin necədir?": [
-    "Какая у тебя кожа тела?",
-    "How is the skin on your body?"
+  "Bütün üz parlayır": [
+    "Блестит всё лицо",
+    "Shiny all over"
   ],
   "Bədən kremi": [
     "Крем для тела",
@@ -543,6 +567,14 @@
     "Что тебя беспокоит в коже тела?",
     "What bothers you about your body skin?"
   ],
+  "Bəli, adətən": [
+    "Да, обычно",
+    "Yes, usually"
+  ],
+  "Bərpaedici krem və duşdan sonra 3 dəqiqə ərzində bədən kremi. Müalicəni həkimin təyin edir.": [
+    "Восстанавливающий крем и крем для тела в течение 3 минут после душа. Лечение назначает врач.",
+    "Barrier cream, and body lotion within 3 minutes of a shower. Your doctor sets the treatment."
+  ],
   "Bəzi araşdırmalar aşağı qlikemik qidalanmanın (tam taxıl, paxlalı, tərəvəz) səpgiləri azaltmağa kömək edə biləcəyini göstərir.": [
     "Некоторые исследования показывают, что низкогликемическое питание (цельные злаки, бобовые, овощи) может помочь уменьшить высыпания.",
     "Some studies suggest a low-glycaemic diet (whole grains, beans, vegetables) may help reduce breakouts."
@@ -550,6 +582,10 @@
   "Bəzi araşdırmalarda inək südü (yağlı, az yağlı və yağsız) səpgilərlə əlaqələndirilib. Qatıq və pendir üçün belə əlaqə tapılmayıb; dəyişiklikləri həkimlə müzakirə et.": [
     "В некоторых исследованиях коровье молоко (цельное, низкожирное и обезжиренное) связывали с высыпаниями. Для йогурта и сыра такой связи не найдено; обсуди изменения с врачом.",
     "Some studies link cow's milk (whole, low-fat and skim) with breakouts. No such link has been found for yoghurt or cheese; discuss changes with a doctor."
+  ],
+  "Bəzi məhsullarda": [
+    "От некоторых средств",
+    "With some products"
   ],
   "Bəzən": [
     "Иногда",
@@ -587,6 +623,10 @@
     "Волнистые",
     "Wavy"
   ],
+  "Dartılır, bəzən qabıq verir": [
+    "Стянутая, иногда шелушится",
+    "Tight, sometimes flaky"
+  ],
   "Dağ duruşu": [
     "Поза горы",
     "Mountain pose"
@@ -606,6 +646,10 @@
   "Demək olar ki, heç vaxt": [
     "Почти никогда",
     "Almost never"
+  ],
+  "Demək olar ki, yanmır": [
+    "Почти никогда не сгорает",
+    "Almost never burns"
   ],
   "Denaturat spirti. Məhsulu yüngül və tez quruyan edir; quru və həssas dəridə quruluq yarada bilər.": [
     "Денатурированный спирт. Делает средство лёгким и быстро высыхающим; может сушить сухую и чувствительную кожу.",
@@ -747,6 +791,10 @@
     "Чтобы меньше солить, добавляй зелень, лимон, чеснок и специи. Рекомендуется меньше 5 г соли в день.",
     "Flavour food with herbs, lemon, garlic and spices to use less salt. Less than 5 g a day is recommended."
   ],
+  "Duşdan sonra krem sürtməsən, bədən dərin necə olur?": [
+    "Какая кожа тела после душа, если не наносить крем?",
+    "After a shower, with no lotion, how does the skin on your body feel?"
+  ],
   "Dörd ayaq üstündən ombanı yuxarı və geri qaldır, bədən tərs V olsun. Dizlər yüngül bükülü ola bilər, dabanlar yerə doğru uzansın. Əlləri yerə bərabər bas.": [
     "Из положения на четвереньках подними таз вверх и назад, тело в форме перевёрнутой V. Колени можно слегка согнуть, пятки тянутся к полу. Равномерно дави ладонями в пол.",
     "From hands and knees, lift your hips up and back into an upside-down V. Knees may stay a little bent, heels reaching towards the floor. Press evenly through your hands."
@@ -831,6 +879,14 @@
     "Уход за кожей и волосами",
     "Skin and hair conditioning"
   ],
+  "Dəri üçün başqa həb: antibiotik və ya hormonal": [
+    "Другие таблетки для кожи: антибиотик или гормональные",
+    "Other tablets for your skin: antibiotic or hormonal"
+  ],
+  "Dəri üçün həb qəbul edərkən güclü aktivləri sonraya saxlayırıq. Bəzi antibiotiklər dərini günəşə həssas edir: SPF-i unutma.": [
+    "Пока ты принимаешь таблетки для кожи, сильные активы откладываем. Некоторые антибиотики повышают чувствительность к солнцу: не забывай про SPF.",
+    "While you take tablets for your skin, strong actives wait. Some antibiotics make skin sensitive to the sun, so keep up your SPF."
+  ],
   "Dəridə təbii olaraq olan maddə; suyu saxlayaraq dərini dolu və nəmli göstərir.": [
     "Естественный компонент кожи; удерживает воду, кожа выглядит упругой и увлажнённой.",
     "Naturally found in skin; holds water so skin looks plump and hydrated."
@@ -842,6 +898,14 @@
   "Dərin nəfəs alın. Nəfəs verərkən ağzı geniş açın, dili çənəyə doğru çıxarın, gözləri geniş açıb yuxarı baxın.": [
     "Глубоко вдохните. На выдохе широко откройте рот, вытяните язык к подбородку, широко откройте глаза и посмотрите вверх.",
     "Take a deep breath. As you breathe out, open your mouth wide, stretch your tongue towards your chin, open your eyes wide and look up."
+  ],
+  "Dərin tez yanır: geniş spektrli SPF 50 seç və çöldə hər 2 saatdan bir təzələ.": [
+    "Кожа быстро сгорает: выбирай SPF 50 широкого спектра и обновляй его на улице каждые 2 часа.",
+    "Your skin burns easily: choose broad-spectrum SPF 50 and reapply every 2 hours outdoors."
+  ],
+  "Dərin, ağrılı, çapıq qoyan sızanaqlar": [
+    "Глубокие болезненные прыщи, оставляющие рубцы",
+    "Deep, painful spots that leave scars"
   ],
   "Dərini dartmayın.": [
     "Не растягивайте кожу.",
@@ -859,9 +923,9 @@
     "Часть естественного увлажняющего фактора кожи.",
     "Part of skin's natural moisturising factor."
   ],
-  "Dəriyə sürtülən reseptli dərman": [
-    "Наружное средство по рецепту",
-    "A prescription cream or gel"
+  "Dəriyə sürtülən reseptli krem və ya gel (retinoid, antibiotik, hormonlu krem)": [
+    "Рецептурный крем или гель (ретиноид, антибиотик, гормональный крем)",
+    "A prescription cream or gel (retinoid, antibiotic, steroid cream)"
   ],
   "Dəsmalla sıxılmış nəm saça az miqdar çək, baş dərisindən uzaq tut.": [
     "Нанеси немного на влажные промокнутые волосы, не затрагивая кожу головы.",
@@ -911,6 +975,10 @@
     "Стабилизатор эмульсии, эмоллиент",
     "Emulsion stabilising, emollient"
   ],
+  "Epilyasiyadan sonra batıq tüklər": [
+    "Вросшие волосы после эпиляции",
+    "Ingrown hairs after hair removal"
+  ],
   "Ev işləri üçün içi pambıqlı rezin əlcək rahatdır.": [
     "Для домашних дел удобны резиновые перчатки с хлопковой подкладкой.",
     "Cotton-lined rubber gloves are comfortable for chores."
@@ -926,10 +994,6 @@
   "Fermentasiya ilə alınan təbii qatılaşdırıcı; gel və serumlara tekstura verir.": [
     "Натуральный загуститель, получаемый ферментацией; даёт текстуру гелям и сывороткам.",
     "A natural thickener made by fermentation; gives texture to gels and serums."
-  ],
-  "Forması və ya rəngi dəyişən xal": [
-    "Родинка, которая меняет форму или цвет",
-    "A mole that changes shape or colour"
   ],
   "Fərqi yoxdur": [
     "Всё равно",
@@ -995,9 +1059,9 @@
     "50–100 волос в день — норма. Если выпадение длится дольше 3 месяцев или ты замечаешь проплешины — обратись к дерматологу.",
     "Losing 50–100 hairs a day is normal. See a dermatologist if shedding lasts over 3 months or you notice bald patches."
   ],
-  "Gündə çöldə nə qədər vaxt keçirirsən?": [
-    "Сколько времени в день ты проводишь на улице?",
-    "How much time do you spend outdoors each day?"
+  "Gündə birbaşa günəş altında nə qədər vaxt keçirirsən (yol, gəzinti, idman)?": [
+    "Сколько времени в день ты проводишь под прямым солнцем (дорога, прогулки, спорт)?",
+    "How long are you in direct sun each day (commute, walks, sport)?"
   ],
   "Gündə ən azı 5 porsiya (təxminən 400 q) meyvə və tərəvəz yemək tövsiyə olunur.": [
     "Рекомендуется не менее 5 порций (около 400 г) овощей и фруктов в день.",
@@ -1103,6 +1167,10 @@
     "Ты сейчас беременна, кормишь грудью или планируешь беременность?",
     "Are you pregnant, breastfeeding or planning a pregnancy?"
   ],
+  "Hazırda həkimin təyin etdiyi bu dərmanlardan istifadə edirsən?": [
+    "Используешь ли ты сейчас какое-либо из этих средств, назначенных врачом?",
+    "Are you currently using any of these, prescribed by a doctor?"
+  ],
   "Heyvan mənşəli tərkib olmasın. INCI siyahısı bəzi maddələrin mənşəyini göstərmir, ona görə bu yoxlama təxminidir.": [
     "Без компонентов животного происхождения. По INCI не всегда можно понять происхождение, проверка приблизительная.",
     "No animal-derived ingredients. INCI names don't always reveal origin, so this check is approximate."
@@ -1135,9 +1203,13 @@
     "Раз в неделю",
     "Once a week"
   ],
-  "Həkimin təyin etdiyi dəri dərmanı istifadə edirsən?": [
-    "Ты используешь назначенные врачом препараты для кожи?",
-    "Are you using any skin medication prescribed by a doctor?"
+  "Həkim sənə bunlardan hər hansı birinin diaqnozunu qoyub?": [
+    "Ставил ли тебе врач какой-либо из этих диагнозов?",
+    "Has a doctor diagnosed you with any of these?"
+  ],
+  "Həkim və ya allergiya testi kosmetikada hansı maddəyə allergiyanı təsdiqləyib?": [
+    "На какие вещества в косметике врач или аллерготест подтвердил аллергию?",
+    "Which cosmetic ingredients has a doctor or an allergy test confirmed you're allergic to?"
   ],
   "Həlledici": [
     "Растворитель",
@@ -1247,9 +1319,9 @@
     "Консервант, ароматизатор",
     "Preservative, perfuming"
   ],
-  "Konservantlar": [
-    "Консерванты",
-    "Preservatives"
+  "Konservantlar (metilizotiazolinon və s.)": [
+    "Консерванты (метилизотиазолинон и др.)",
+    "Preservatives (methylisothiazolinone etc.)"
   ],
   "Konservantların təsirini artırır və dərini yumşaq saxlayır.": [
     "Усиливает действие консервантов и смягчает кожу.",
@@ -1263,9 +1335,13 @@
     "Консервант, часто связываемый с контактной аллергией. В ЕС разрешён только в смываемых средствах в низкой концентрации.",
     "A preservative often linked to contact allergy. In the EU it's only allowed in rinse-off products at a low level."
   ],
-  "Kosmetikaya qarşı məlum allergiya və ya həssaslığın var?": [
-    "Есть ли у тебя известная аллергия или чувствительность к косметике?",
-    "Do you have a known allergy or sensitivity to cosmetics?"
+  "Kosmetika sürtəndə dərin ilk dəqiqələrdə göynəyir, yanır, qaşınır və ya qızarır?": [
+    "Бывает ли, что в первые минуты после нанесения косметики кожу щиплет, жжёт, она чешется или краснеет?",
+    "When you apply skincare, does your skin sting, burn, itch or turn red in the first few minutes?"
+  ],
+  "Kosmetikadan sonra üzün, göz qapaqlarının və ya dodaqların şişməsi": [
+    "Отёк лица, век или губ после косметики",
+    "Swelling of the face, eyelids or lips after a product"
   ],
   "Kremdən əvvəl 2–3 damcı sürt. Səhər və ya axşam istifadə edə bilərsən.": [
     "2–3 капли перед кремом, утром или вечером.",
@@ -1363,6 +1439,10 @@
     "Лимонная кислота. Обычно в малом количестве для подгонки pH под кожу.",
     "Used in small amounts to adjust the product's pH to suit skin."
   ],
+  "Ləkə qalmağa meyilli dəriyə gündəlik SPF və yumşaq aktivlər seçirik.": [
+    "Для кожи, склонной к пятнам, выбираем ежедневный SPF и мягкие активы.",
+    "Skin prone to marks gets daily SPF and gentle actives."
+  ],
   "Ləkələr üçün səhər C vitamini, axşam azelain turşusu. SPF hər gün.": [
     "При пятнах: утром витамин C, вечером азелаиновая кислота. SPF каждый день.",
     "For dark spots: vitamin C in the morning, azelaic acid at night, SPF daily."
@@ -1374,6 +1454,10 @@
   "Ləkələrin görünüşünü azaltmaq üçün işlədilən maddə. AB-də üz kremlərində icazə verilən hədd var.": [
     "Используется для уменьшения видимости пятен. В ЕС для кремов для лица установлен допустимый предел.",
     "Used to reduce the look of dark spots. The EU sets a maximum level for face creams."
+  ],
+  "Ləkəyə meyilli dəri üçün azelain turşusu və niasinamid. Sızanağı sıxma: ləkə daha uzun qalır. SPF hər səhər.": [
+    "Для кожи, склонной к пятнам, — азелаиновая кислота и ниацинамид. Не выдавливай прыщи: пятна остаются дольше. SPF каждое утро.",
+    "Azelaic acid and niacinamide for skin prone to marks. Don't pick spots: the marks last longer. SPF every morning."
   ],
   "Makiyaj və su keçirməyən SPF üçün iki mərhələli təmizləmə.": [
     "Двухэтапное очищение для макияжа и стойкого SPF.",
@@ -1427,9 +1511,9 @@
     "По возможности суши волосы естественно; горячие приборы — не чаще раза в неделю.",
     "Air-dry when you can; aim to use hot tools once a week or less."
   ],
-  "Müntəzəm": [
-    "Регулярно",
-    "Regularly"
+  "Müntəzəm (3 aydan çox)": [
+    "Регулярно (дольше 3 месяцев)",
+    "Regularly (over 3 months)"
   ],
   "Məhsula qoxu verən qarışıq; tərkibi adətən açıqlanmır. Həssas dəridə qıcıqlanmanın ən çox rast gəlinən səbəblərindəndir.": [
     "Смесь, придающая аромат; состав обычно не раскрывается. Одна из самых частых причин раздражения чувствительной кожи.",
@@ -1474,10 +1558,6 @@
   "Normal": [
     "Нормальная",
     "Normal"
-  ],
-  "Normal, rahat": [
-    "Нормальная, комфортная",
-    "Normal, comfortable"
   ],
   "Nəfəs alarkən qolları yanlardan yuxarı qaldır, nəfəs verərkən endir. Hərəkəti nəfəslə birləşdir, çiyinləri qulaqlardan uzaq saxla.": [
     "На вдохе поднимай руки через стороны вверх, на выдохе опускай. Соединяй движение с дыханием, плечи держи подальше от ушей.",
@@ -1559,6 +1639,10 @@
     "PHA. Очень мягкая отшелушивающая и увлажняющая кислота; лучше переносится чувствительной кожей.",
     "A PHA. A very gentle exfoliating and hydrating acid, often better tolerated by sensitive skin."
   ],
+  "PPD allergiyası: saç boyası seçməzdən əvvəl həkiminlə danış və tərkibdə p-fenilendiamin (PPD) olub-olmadığını yoxla.": [
+    "Аллергия на PPD: перед выбором краски для волос поговори с врачом и проверь, нет ли в составе п-фенилендиамина (PPD).",
+    "PPD allergy: talk to your doctor before choosing a hair dye, and check the label for p-phenylenediamine (PPD)."
+  ],
   "Parabensiz": [
     "Без парабенов",
     "Paraben-free"
@@ -1578,6 +1662,10 @@
   "Pilinq 2 həftədə bir.": [
     "Пилинг раз в 2 недели.",
     "Exfoliate once every 2 weeks."
+  ],
+  "Pilinq yumşaq və 2 həftədə bir: güclü pilinq də ləkə qoya bilər.": [
+    "Пилинг мягкий и раз в 2 недели: сильный пилинг тоже может оставить пятна.",
+    "Gentle exfoliation once every 2 weeks: strong peels can leave marks too."
   ],
   "Pilləkənə çıxma": [
     "Зашагивания на ступеньку",
@@ -1599,6 +1687,14 @@
     "Встань в планку, тело прямое. Держи локти под 45° к корпусу, опусти и подними грудь.",
     "From a plank with a straight body, lower and lift your chest with elbows at about 45°."
   ],
+  "Psoriaz": [
+    "Псориаз",
+    "Psoriasis"
+  ],
+  "Psoriazda dərini sürtmə və skrablama. Yumşaq təmizləyici və qalın krem əsasdır; rutinini həkiminlə razılaşdır.": [
+    "При псориазе не три кожу и не используй скрабы. Основа — мягкое очищение и плотный крем; согласуй уход с врачом.",
+    "With psoriasis, don't scrub your skin. Gentle cleansing and a rich cream come first; agree your routine with your doctor."
+  ],
   "Qabarma": [
     "Пушистость",
     "Frizz"
@@ -1607,13 +1703,17 @@
     "При пушистости — кондиционер и масло на кончики.",
     "Leave-in and oil on the ends for frizz."
   ],
+  "Qara nöqtələr üçün axşam salisil turşusu (BHA), həftədə 2–3 dəfə.": [
+    "При чёрных точках — салициловая кислота (BHA) вечером, 2–3 раза в неделю.",
+    "Salicylic acid (BHA) in the evening, 2–3 times a week, for blackheads."
+  ],
+  "Qara nöqtələr, tıxanmış məsamələr": [
+    "Чёрные точки, забитые поры",
+    "Blackheads, clogged pores"
+  ],
   "Qarnı üstə uzan, əllər çiyinlərin altında. Nəfəs alarkən sinəni bir az qaldır, dirsəklər bükülü və bədənə yaxın qalsın. Belini sıxma, nəfəs verərkən en.": [
     "Ляг на живот, ладони под плечами. На вдохе слегка приподними грудь, локти согнуты и прижаты к телу. Не зажимай поясницу, на выдохе опустись.",
     "Lie on your front with hands under your shoulders. Breathing in, lift your chest a little, elbows bent and close to your body. Don't squeeze your lower back; lower as you breathe out."
-  ],
-  "Qarışıq (alın, burun, çənə yağlı)": [
-    "Комбинированная (жирная Т-зона)",
-    "Combination (oily T-zone)"
   ],
   "Qasıq və ya diz ağrısında hərəkətin amplitudunu azalt.": [
     "При боли в паху или колене уменьши амплитуду.",
@@ -1634,6 +1734,10 @@
   "Qaş qaldırma": [
     "Подъём бровей",
     "Brow lift"
+  ],
+  "Qaşınır, qızarır": [
+    "Чешется, краснеет",
+    "Itchy, red"
   ],
   "Qidalarda da istifadə olunan konservant; adətən kalium sorbatla birlikdə gəlir.": [
     "Консервант, который применяется и в пище; часто вместе с сорбатом калия.",
@@ -1731,13 +1835,17 @@
     "Зимой подойдёт более плотный крем, летом — лёгкий гель.",
     "Use a richer cream in winter and a lighter gel in summer."
   ],
-  "Qəfil, güclü saç tökülməsi": [
-    "Внезапное сильное выпадение волос",
-    "Sudden, heavy hair loss"
+  "Qəfil, dəstə-dəstə və ya başda dairəvi keçəl yer qoyan saç tökülməsi": [
+    "Внезапное выпадение волос прядями или с круглыми проплешинами",
+    "Sudden hair loss in clumps or with round bald patches"
   ],
   "Qəlyanaltı üçün çips və peçenye əvəzinə bir ovuc qoz-fındıq, meyvə və ya xiyarlı qatıq seç.": [
     "На перекус вместо чипсов и печенья выбери горсть орехов, фрукт или йогурт с огурцом.",
     "For snacks, swap crisps and biscuits for a handful of nuts, fruit or cucumber yoghurt."
+  ],
+  "Rahatdır, nə dartılır, nə parlayır": [
+    "Комфортно: не стягивает и не блестит",
+    "Comfortable: neither tight nor shiny"
   ],
   "Rahatladıcı ritualdır; saç tökülməsi davam edirsə, həkimə müraciət et.": [
     "Расслабляющий ритуал; при постоянном выпадении обратись к врачу.",
@@ -1771,9 +1879,9 @@
     "Без ретиноидов",
     "Retinoid-free"
   ],
-  "Retinol və ya turşulu məhsullar istifadə etmisən?": [
-    "Ты пользовалась ретинолом или кислотами?",
-    "Have you used retinol or acid products before?"
+  "Retinol, retinal, AHA/BHA turşuları və ya C vitamini serumu istifadə etmisən?": [
+    "Пользовалась ли ты ретинолом, ретиналем, кислотами AHA/BHA или сывороткой с витамином C?",
+    "Have you used retinol, retinal, AHA/BHA acids or a vitamin C serum?"
   ],
   "Retinolun daha zəif törəməsi. Hamiləlikdə digər retinoidlər kimi qaçınılır.": [
     "Более слабая производная ретинола. При беременности её, как и другие ретиноиды, избегают.",
@@ -1782,6 +1890,14 @@
   "Romaniya dartması": [
     "Румынская тяга",
     "Romanian deadlift"
+  ],
+  "Rozasea": [
+    "Розацеа",
+    "Rosacea"
+  ],
+  "Rozaseada turşular, retinoid və güclü C vitamini qızartını artıra bilər. Rutinini dermatoloqunla razılaşdır.": [
+    "При розацеа кислоты, ретиноид и сильный витамин C могут усилить покраснение. Согласуй уход со своим дерматологом.",
+    "With rosacea, acids, retinoids and strong vitamin C can make redness worse. Agree your routine with your dermatologist."
   ],
   "Rutinin son addımı. Üz və boyun üçün təxminən iki barmaq uzunluğunda krem sürt; çöldə 2 saatdan bir təzələ.": [
     "Последний шаг ухода. Около двух длин пальца крема на лицо и шею; на улице обновляй каждые 2 часа.",
@@ -1794,6 +1910,10 @@
   "Rəngləyici": [
     "Краситель",
     "Colorant"
+  ],
+  "SPF tövsiyəsini və xatırlatmaları buna görə tənzimləyirik.": [
+    "По этому настраиваем рекомендации по SPF и напоминания.",
+    "We tune your SPF advice and reminders from this."
   ],
   "SPF-i təzələmək üçün xatırlatmaları buna görə qururuq.": [
     "По этому настраиваем тебе напоминания обновить SPF.",
@@ -1830,6 +1950,10 @@
   "Salisil turşusu (BHA)": [
     "Салициловая кислота (BHA)",
     "Salicylic acid (BHA)"
+  ],
+  "Saç boyası (PPD)": [
+    "Краска для волос (PPD)",
+    "Hair dye (PPD)"
   ],
   "Saç maskası": [
     "Маска для волос",
@@ -1871,9 +1995,21 @@
     "Как часто ты моешь волосы?",
     "How often do you wash your hair?"
   ],
+  "Saçını yuyandan 1–2 gün sonra baş dərin necə olur?": [
+    "Какая кожа головы через 1–2 дня после мытья?",
+    "One to two days after washing, how is your scalp?"
+  ],
   "Saçının təbii forması?": [
     "Естественная форма твоих волос?",
     "Your hair's natural texture?"
+  ],
+  "Seboreik dermatit": [
+    "Себорейный дерматит",
+    "Seborrhoeic dermatitis"
+  ],
+  "Seboreik dermatitdə kəpək əleyhinə şampun həftədə 2 dəfə; həkimin başqa vasitə yazıbsa, onu istifadə et.": [
+    "При себорейном дерматите — шампунь от перхоти 2 раза в неделю; если врач назначил другое средство, используй его.",
+    "With seborrhoeic dermatitis, anti-dandruff shampoo twice a week; if your doctor prescribed something else, use that."
   ],
   "Sellülozdan alınan qatılaşdırıcı.": [
     "Загуститель из целлюлозы.",
@@ -2011,6 +2147,10 @@
     "Тугие хвосты и косы при постоянном ношении могут приводить к ломкости и выпадению.",
     "Tight ponytails and braids worn often can lead to breakage and hair loss."
   ],
+  "Sızanaq, cızıq və ya yanıqdan sonra yerində qəhvəyi ləkə qalır?": [
+    "Остаются ли коричневые пятна после прыщей, царапин или ожогов?",
+    "Do brown marks stay behind after spots, scratches or burns?"
+  ],
   "Sıçrayaraq ayaqlarını aç və qollarını başının üstünə qaldır, sonra başlanğıc vəziyyətə qayıt.": [
     "Прыжком расставь ноги и подними руки над головой, затем вернись в исходное положение.",
     "Jump your feet apart while raising your arms overhead, then return."
@@ -2035,10 +2175,6 @@
     "Как утром: тёплая вода, 30 секунд лёгкого массажа, смой, промокни.",
     "Same as morning: lukewarm water, 30-second massage, rinse, pat dry."
   ],
-  "Səni ən çox nə narahat edir? Bir neçəsini seçə bilərsən.": [
-    "Что тебя беспокоит больше всего? Можно выбрать несколько.",
-    "What bothers you most? You can pick several."
-  ],
   "Sənə lazım olan addımları (əl, ayaq, kürək) buna görə əlavə edirik.": [
     "По этому добавляем нужные тебе шаги (руки, стопы, спина).",
     "We add the steps you need (hands, feet, back)."
@@ -2046,10 +2182,6 @@
   "Səpgi, qızartı və ləkələrə qarşı yumşaq seçimdir; ilk günlərdə yüngül gicişmə ola bilər.": [
     "Мягкий вариант при высыпаниях, покраснении и пятнах; в первые дни возможно лёгкое пощипывание.",
     "A gentle option for breakouts, redness and dark spots; mild tingling at first is common."
-  ],
-  "Səpgilər": [
-    "Высыпания",
-    "Breakouts"
   ],
   "Səpgilər üçün salisil turşusu. Nəticə üçün 6–8 həftə lazımdır.": [
     "Салициловая кислота при высыпаниях. Результат через 6–8 недель.",
@@ -2075,6 +2207,14 @@
     "Поцелуй потолку",
     "Kiss the ceiling"
   ],
+  "Tez qızaran dəridə güclü turşular və C vitamini qıcıqlanma yarada bilər. Qızartı keçmirsə, dermatoloqa göstər.": [
+    "Сильные кислоты и витамин C могут раздражать легко краснеющую кожу. Если покраснение не проходит, покажись дерматологу.",
+    "Strong acids and vitamin C can irritate skin that flushes easily. If the redness doesn't settle, see a dermatologist."
+  ],
+  "Tez qızaran dəriyə sakitləşdirici, yumşaq rutin qururuq.": [
+    "Для легко краснеющей кожи строим мягкий, успокаивающий уход.",
+    "For skin that flushes easily we build a gentle, calming routine."
+  ],
   "Tez yağlanır": [
     "Быстро жирнеет",
     "Gets oily quickly"
@@ -2090,10 +2230,6 @@
   "Tullanmadan: bir ayağı yana at, qolları yuxarı qaldır, qayıt. Tərəfləri növbələ.": [
     "Без прыжков: шаг в сторону с подъёмом рук, вернись. Чередуй стороны.",
     "No jumping: step one foot out as your arms go up, step back. Alternate sides."
-  ],
-  "Tökülmə": [
-    "Выпадение",
-    "Shedding"
   ],
   "Təcrübən yoxdursa, aktivləri yavaş-yavaş, bir-bir əlavə edirik.": [
     "Если опыта нет, добавляем активы постепенно, по одному.",
@@ -2267,6 +2403,10 @@
     "Втяните щёки, губы вытянуты вперёд. В этом положении попробуйте улыбнуться.",
     "Suck your cheeks in so your lips push forward. Try to smile in this position."
   ],
+  "Yanır, qaralmır": [
+    "Сгорает, не загорает",
+    "Burns, doesn't tan"
+  ],
   "Yatmazdan 2–3 saat əvvəl ağır yeməkdən çəkin — yuxu keyfiyyəti dərinin bərpası üçün də vacibdir.": [
     "Избегай тяжёлой еды за 2–3 часа до сна — качество сна важно и для восстановления кожи.",
     "Avoid heavy meals 2–3 hours before bed; good sleep matters for skin recovery too."
@@ -2282,6 +2422,10 @@
   "Yaxalanmayan kondisioner": [
     "Несмываемый кондиционер",
     "Leave-in conditioner"
+  ],
+  "Yayda qorunmadan 30 dəqiqə günəşdə qalanda dərin nə edir?": [
+    "Что происходит с кожей, если летом 30 минут побыть на солнце без защиты?",
+    "What does your skin do after 30 minutes of summer sun without protection?"
   ],
   "Yağ turşusu; kremlərdə qarışığı sabit saxlayır. Bitki və ya heyvan mənşəli ola bilər.": [
     "Жирная кислота; стабилизирует крем. Может быть растительного или животного происхождения.",
@@ -2315,10 +2459,6 @@
     "Для жирной кожи, склонной к высыпаниям. При сухости уменьши частоту.",
     "For oily, breakout-prone skin. Cut back if it gets dry."
   ],
-  "Yağlı, parlayır": [
-    "Жирная, блестит",
-    "Oily, gets shiny"
-  ],
   "Yağı alnından və gicgahlarından uzaq tut: orada səpgiyə səbəb ola bilər.": [
     "Держи масло подальше от лба и висков — там оно может вызвать высыпания.",
     "Keep oil away from your forehead and temples, where it can cause breakouts."
@@ -2343,13 +2483,13 @@
     "Перед новым активным средством посоветуйся с врачом.",
     "Check with your doctor before starting a new active product."
   ],
-  "Yeni məhsuldan sonra dərin qızarır, yanır və ya gicişir?": [
-    "После нового средства твоя кожа краснеет, жжёт или зудит?",
-    "Does your skin turn red, burn or itch after a new product?"
-  ],
   "Yeni nəsil retinoid efiri; adətən retinoldan daha az qıcıqlandırır. Hamiləlikdə retinoid kimi qaçınılır.": [
     "Ретиноидный эфир нового поколения; обычно раздражает меньше ретинола. При беременности избегают как ретиноид.",
     "A newer retinoid ester, usually less irritating than retinol. Avoided in pregnancy as a retinoid."
+  ],
+  "Yeni yaranan, forması, rəngi və ya ölçüsü dəyişən, qaşınan və ya qanayan xal": [
+    "Новая родинка или родинка, которая меняет форму, цвет или размер, чешется или кровоточит",
+    "A new mole, or one that changes shape, colour or size, itches or bleeds"
   ],
   "Yerində addım": [
     "Шаг на месте",
@@ -2498,10 +2638,6 @@
     "Переднее колено не выходит за носок.",
     "Don't let the front knee go past your toes."
   ],
-  "Üz dərin gün ərzində özünü necə hiss edir?": [
-    "Как ведёт себя кожа твоего лица в течение дня?",
-    "How does your facial skin feel during the day?"
-  ],
   "Üzgüçülük": [
     "Плавание",
     "Swimming"
@@ -2518,6 +2654,10 @@
     "Умывание чаще двух раз в день может ослабить барьер.",
     "Washing more than twice a day can weaken the skin barrier."
   ],
+  "Üzünü yumşaq təmizləyici ilə yuyandan 1–2 saat sonra, heç nə sürtmədən dərin necə olur?": [
+    "Какая кожа лица через 1–2 часа после умывания мягким средством, если ничего не наносить?",
+    "One to two hours after washing with a gentle cleanser, with nothing applied, how does your face feel?"
+  ],
   "Üzünü ılıq su ilə islat, az miqdar təmizləyicini 30 saniyə barmaq ucları ilə yay, yaxala və dəsmalla tıqqıldadaraq qurula.": [
     "Смочи лицо тёплой водой, распредели немного средства кончиками пальцев 30 секунд, смой и промокни полотенцем.",
     "Wet your face with lukewarm water, massage a small amount in for 30 seconds, rinse and pat dry."
@@ -2530,6 +2670,10 @@
     "Треугольник",
     "Triangle"
   ],
+  "İltihablı sızanaqlar": [
+    "Воспалённые высыпания",
+    "Inflamed breakouts"
+  ],
   "İncə xətlər": [
     "Мелкие морщины",
     "Fine lines"
@@ -2537,6 +2681,14 @@
   "İncə xətlər üçün retinoid (hamiləlik qaydası üstündür).": [
     "Ретиноид при мелких морщинах (правило беременности важнее).",
     "Retinoid for fine lines (the pregnancy rule takes priority)."
+  ],
+  "İndi sənin üçün ən vacib olan məsələləri seç.": [
+    "Выбери самые важные для тебя сейчас задачи.",
+    "Pick what matters most to you right now."
+  ],
+  "İstidə, isti içkidən, ədviyyatlı yeməkdən və ya həyəcandan sonra üzün tez qızarır və qızartı uzun qalır?": [
+    "Краснеет ли лицо быстро и надолго от жары, горячих напитков, острой еды или волнения?",
+    "Does your face flush quickly and stay red for a while after heat, hot drinks, spicy food or stress?"
   ],
   "İstidən qoruyucu addımı buna görə əlavə edirik.": [
     "По этому добавляем шаг с термозащитой.",
@@ -2610,6 +2762,10 @@
     "Увлажняющий компонент из сахарной свёклы; даёт комфорт.",
     "A humectant from sugar beet that keeps skin comfortable."
   ],
+  "Əksər məhsullarda": [
+    "От большинства средств",
+    "With most products"
+  ],
   "Əl kremi": [
     "Крем для рук",
     "Hand cream"
@@ -2678,17 +2834,13 @@
     "Базовый уход для всех: очищение, увлажнение, SPF.",
     "Base routine for everyone: cleanse, moisturise, SPF."
   ],
-  "Ətir": [
-    "Отдушки",
-    "Fragrance"
-  ],
   "Ətir allergiyası: “Yoxla”da ətir və ətir allergenləri işarələnir.": [
     "Аллергия на отдушки: в «Проверить» отмечаются отдушки и аллергены.",
     "Fragrance allergy: fragrance and fragrance allergens are flagged in Check."
   ],
-  "Ətir dərini ən çox qıcıqlandıran tərkiblərdəndir.": [
-    "Отдушки — одна из самых частых причин раздражения.",
-    "Fragrance is one of the most common causes of irritation."
+  "Ətir qarışıqları": [
+    "Отдушки",
+    "Fragrance mixes"
   ],
   "Ətirli məhsullara münasibətin necədir?": [
     "Как ты относишься к средствам с отдушками?",
@@ -2709,6 +2861,14 @@
   "Ətirsiz, kremli formul seç; “dezodorantlı” sabunlar quru dərini daha da qurudur.": [
     "Выбирай кремовую формулу без отдушек; дезодорирующее мыло сушит кожу.",
     "Choose a creamy, fragrance-free wash; deodorant soaps dry skin further."
+  ],
+  "Ətirsiz, yumşaq şampun seç. Qaşınma və qızartı 2 həftədən çox sürərsə, dermatoloqa göstər.": [
+    "Выбирай мягкий шампунь без отдушек. Если зуд и покраснение длятся дольше 2 недель, покажись дерматологу.",
+    "Choose a gentle, fragrance-free shampoo. If itching and redness last more than 2 weeks, see a dermatologist."
+  ],
+  "Əvvəl yanır, sonra qaralır": [
+    "Сначала сгорает, потом загорает",
+    "Burns first, then tans"
   ],
   "“Cica”. Qıcıqlanmış dərini rahatlatmaq üçün işlədilən bitki ekstraktı.": [
     "«Цика». Растительный экстракт для успокоения раздражённой кожи.",

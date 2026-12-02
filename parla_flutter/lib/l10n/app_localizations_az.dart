@@ -320,6 +320,11 @@ class AppLocalizationsAz extends AppLocalizations {
   String get quizMultipleHint => 'Bir neçəsini seçə bilərsiniz';
 
   @override
+  String quizMaxHint(int count) {
+    return 'Ən çox $count seçin';
+  }
+
+  @override
   String get quizNext => 'Növbəti';
 
   @override
@@ -356,6 +361,10 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get redFlagOk => 'Başa düşdüm';
+
+  @override
+  String get redFlagSwelling =>
+      'Nəfəs almaq çətinləşirsə və ya şişkinlik sürətlə artırsa, dərhal təcili yardıma zəng edin.';
 
   @override
   String get resultTitle => 'Rutininiz hazırdır';
@@ -436,6 +445,19 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get homeQuizStart => 'Testə başla';
+
+  @override
+  String get homeQuizNewTitle => 'Testə 4 yeni sual əlavə olundu';
+
+  @override
+  String get homeQuizNewBody =>
+      'Qızarma, ləkə meyli və günəşə reaksiya haqqında. 1 dəqiqə çəkir və rutininizi dəqiqləşdirir.';
+
+  @override
+  String get homeQuizNewStart => 'Cavabla';
+
+  @override
+  String get homeQuizNewLater => 'Sonra';
 
   @override
   String get error_consent_health_required =>

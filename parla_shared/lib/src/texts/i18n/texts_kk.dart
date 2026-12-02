@@ -21,6 +21,8 @@ const textsKk = <String, String>{
   'AHA. Ölü hüceyrələri yumşaq şəkildə təmizləyir, dərini parlaq göstərir. Günəşə həssaslığı artıra bilər — SPF vacibdir.':
       'AHA. Өлі жасушаларды жұмсақ тазартып, теріні жарқын көрсетеді. Күнге сезімталдықты арттыруы мүмкін — SPF маңызды.',
   'Addımlı jak': 'Қадаммен джек',
+  'Adətindən çox tökülmə (darağda, yastıqda)':
+      'Әдеттегіден көп түсу (тарақта, жастықта)',
   'Adətən qığıldan alınan yüngül nəmləndirici və həlledici.':
       'Әдетте жүгеріден алынатын жеңіл ылғалдандырғыш әрі еріткіш.',
   'Aktiv addımları bu məqsədlərə görə əlavə edirik.':
@@ -35,6 +37,8 @@ const textsKk = <String, String>{
       'Алоэ вера шырыны; теріні ылғалдандырып, салқындатады.',
   'Alçaq hamla': 'Төмен лунж',
   'Alın hamarlama': 'Маңдайды тегістеу',
+  'Alın, burun, çənə parlayır, yanaqlar normal və ya quru':
+      'Маңдай, мұрын, иек жылтырайды, ұрт қалыпты немесе құрғақ',
   'Alını qırışdırmayın.': 'Маңдайыңызды қыртыстамаңыз.',
   'Antioksidant': 'Антиоксидант',
   'Antioksidant serum günəşdən qoruyucunu əvəz etmir, onu tamamlayır.':
@@ -63,6 +67,9 @@ const textsKk = <String, String>{
   'Arxası üstə, qollar yuxarı, dizlər 90°. Belini yerə sıxaraq əks qol və ayağı yavaşca uzat, qaytar.':
       'Шалқаңнан, қолдар жоғары, тізелер 90°. Беліңді еденге басып, қарама-қарсы қол мен аяқты баяу соз, қайтар.',
   'Aslan üzü': 'Арыстан беті',
+  'Atopik dermatit (ekzema)': 'Атопиялық дерматит (экзема)',
+  'Atopik dermatitdə güclü turşular və skrablar bariyeri zəiflədə bilər.':
+      'Атопиялық дерматитте күшті қышқылдар мен скрабтар тері тосқауылын әлсіретуі мүмкін.',
   'Avobenzon — əsas UVA filtrlərindən biri.':
       'Авобензон — негізгі UVA сүзгілерінің бірі.',
   'Axilles vətərində zədə varsa, həkimlə məsləhətləş.':
@@ -91,6 +98,7 @@ const textsKk = <String, String>{
       'Аяқтарың иық енінде, тізелерің саусақтармен бір бағытта, арқаң түзу болсын. Жамбасты орындыққа отырғандай артқа жібер, өкшеңмен итеріп көтеріл.',
   'Ayaqlarını geniş qoy, barmaqlar bir az çölə baxsın. Kürəyini düz saxlayaraq çömbəl və qalx.':
       'Аяқтарыңды кең қой, саусақтар сәл сыртқа қарасын. Арқаңды түзу ұстап, отырып-тұр.',
+  'Az yanır, asan qaralır': 'Сирек күйеді, оңай тотығады',
   'Azelain turşusu': 'Азелаин қышқылы',
   'Açıq qalan bütün dəriyə (boyun, qollar, əllərin üstü) çıxmazdan 15 dəqiqə əvvəl sürt; 2 saatdan bir və üzdükdən sonra təzələ.':
       'Ашық қалатын барлық теріге (мойын, қолдар, алақанның сырты) шықпас бұрын 15 минут бұрын жақ; 2 сағат сайын және жүзгеннен кейін қайта жақ.',
@@ -98,11 +106,12 @@ const textsKk = <String, String>{
       'Ақ нан мен күріштің орнына аптасына бірнеше рет тұтас дәнді нан, бұлғыр немесе қарақұмық таңда.',
   'Ağac duruşu': 'Ағаш қалпы',
   'Ağrı olarsa dayandırın.': 'Ауырсыну болса, тоқтатыңыз.',
-  'Ağrılı və ya sürətlə yayılan səpgi': 'Ауыратын немесе тез таралатын бөртпе',
+  'Ağrılı, qabarcıqlı və ya sürətlə yayılan səpgi, xüsusən qızdırma ilə':
+      'Ауыратын, көпіршікті немесе тез таралатын бөртпе, әсіресе дене қызуы көтерілсе',
   'Ağzı havayla doldurun. Havanı yavaşca sağ yanağa, sol yanağa, üst dodağın üstünə və alt dodağın altına ötürün.':
       'Аузыңызды ауаға толтырыңыз. Ауаны баяу оң жаққа, сол жаққа, үстіңгі еріннің үстіне және астыңғы еріннің астына жылжытыңыз.',
   'Ağız ətrafı xətləri': 'Ауыз маңындағы сызықтар',
-  'Ağızdan izotretinoin qəbul edirəm': 'Изотретиноинді ішке қабылдаймын',
+  'Ağızdan izotretinoin': 'Ішке қабылданатын изотретиноин',
   'Aşağı baxan it': 'Төмен қараған ит',
   'B3 vitamininin bir forması. Dəri baryerini dəstəkləyir, yağ ifrazını və tonun bərabərliyini yaxşılaşdırmağa kömək edir.':
       'B3 дәруменінің бір түрі. Тері тосқауылын қолдайды, май бөлінуін және реңнің біркелкілігін жақсартуға көмектеседі.',
@@ -127,7 +136,8 @@ const textsKk = <String, String>{
   'Barmaq ucunda qalxma': 'Аяқ ұшына көтерілу',
   'Baryer lipidlərini bir-birinə bağlayan seramid növü.':
       'Тосқауыл липидтерін бір-бірімен байланыстыратын керамид түрі.',
-  'Baş dərin necədir?': 'Бас терің қандай?',
+  'Batıq tüklər üçün epilyasiyadan 2 gün sonra yumşaq pilinq; tükləri dartıb çıxarma.':
+      'Теріге өсіп кеткен түктерге эпиляциядан 2 күн кейін жұмсақ пилинг; түктерді тартып шығарма.',
   'Baş dərisi masajı': 'Бас терісін уқалау',
   'Baş dərisində köpükləndir və etiketdə yazıldığı kimi 5 dəqiqə saxla, sonra yaxala.':
       'Бас терісінде көпіртіп, затбелгіде жазылғандай 5 минут ұста, содан кейін шайып таста.',
@@ -205,6 +215,8 @@ const textsKk = <String, String>{
       'Бұл қадам міндетті емес; күтімің қысқа болсын десең, өткізіп жіберуге болады.',
   'Bu dövrdə bəzi tərkiblər (məs. retinoidlər) tövsiyə olunmur. Cavabın yalnız rutini qurmaq üçün istifadə olunur və istənilən vaxt onu silə bilərsən.':
       'Бұл кезеңде кейбір құрамдастар (мыс. ретиноидтар) ұсынылмайды. Жауабың тек күтімді құру үшін қолданылады және оны кез келген уақытта жоя аласың.',
+  'Bu hallarda bəzi tərkiblər dərini qıcıqlandıra bilər, ona görə rutinini daha yumşaq qururuq. Müalicəni yalnız həkimin təyin edir.':
+      'Мұндай жағдайларда кейбір құрамдастар теріні тітіркендіруі мүмкін, сондықтан күтіміңді жұмсағырақ құрамыз. Емді тек дәрігерің тағайындайды.',
   'Bud arxası dartma': 'Сан артын созу',
   'Bud önü dartma': 'Сан алдын созу',
   'Bud-çanaq oynağında əməliyyat keçirmisənsə, yalnız həkim icazəsi ilə et.':
@@ -219,7 +231,7 @@ const textsKk = <String, String>{
       'Бұйра шашқа шайылмайтын кондиционер.',
   'Böyük molekullu AHA; dəriyə yavaş keçir, adətən daha az qıcıqlandırır.':
       'Ірі молекулалы AHA; теріге баяу өтеді, әдетте азырақ тітіркендіреді.',
-  'Bədən dərin necədir?': 'Дене терің қандай?',
+  'Bütün üz parlayır': 'Бүкіл бет жылтырайды',
   'Bədən kremi': 'Дене кремі',
   'Bədən rutinini buna görə qururuq.': 'Дене күтімін осыған қарай құрамыз.',
   'Bədən üçün SPF': 'Денеге арналған SPF',
@@ -227,10 +239,14 @@ const textsKk = <String, String>{
   'Bədən üçün təxminən bir ovuc dolusu lazımdır.':
       'Денеге шамамен бір уыс қажет.',
   'Bədəndə səni nə narahat edir?': 'Денеңде сені не мазалайды?',
+  'Bəli, adətən': 'Иә, әдетте',
+  'Bərpaedici krem və duşdan sonra 3 dəqiqə ərzində bədən kremi. Müalicəni həkimin təyin edir.':
+      'Тосқауылды қалпына келтіретін крем және душтан кейін 3 минут ішінде дене кремі. Емді дәрігерің тағайындайды.',
   'Bəzi araşdırmalar aşağı qlikemik qidalanmanın (tam taxıl, paxlalı, tərəvəz) səpgiləri azaltmağa kömək edə biləcəyini göstərir.':
       'Кейбір зерттеулер төмен гликемиялық тамақтану (тұтас дән, бұршақ тұқымдастар, көкөніс) бөртпелерді азайтуға көмектесуі мүмкін екенін көрсетеді.',
   'Bəzi araşdırmalarda inək südü (yağlı, az yağlı və yağsız) səpgilərlə əlaqələndirilib. Qatıq və pendir üçün belə əlaqə tapılmayıb; dəyişiklikləri həkimlə müzakirə et.':
       'Кейбір зерттеулерде сиыр сүті (майлы, аз майлы және майсыз) бөртпелермен байланыстырылған. Йогурт пен ірімшік үшін мұндай байланыс табылмаған; өзгерістерді дәрігермен талқыла.',
+  'Bəzi məhsullarda': 'Кейбір өнімдерде',
   'Bəzən': 'Кейде',
   'C vitamini ilə zəngin qidalar (bibər, kivi, sitrus) dərinin kollagen istehsalında rol oynayır.':
       'С дәруменіне бай тағамдар (бұрыш, киви, цитрус) терінің коллаген өндіруінде рөл атқарады.',
@@ -244,11 +260,13 @@ const textsKk = <String, String>{
   'Daban çatları qanayırsa və ya şəkərli diabetin varsa, həkimə müraciət et.':
       'Өкше жарықтары қанаса немесе қант диабетің болса, дәрігерге жүгін.',
   'Dalğalı': 'Толқынды',
+  'Dartılır, bəzən qabıq verir': 'Тартылады, кейде қабыршақтанады',
   'Dağ duruşu': 'Тау қалпы',
   'Dağa dırmanma': 'Тауға өрмелеу',
   'Dead bug': 'Dead bug',
   'Demək istəmirəm': 'Айтқым келмейді',
   'Demək olar ki, heç vaxt': 'Ешқашан дерлік',
+  'Demək olar ki, yanmır': 'Күймейді десе болады',
   'Denaturat spirti. Məhsulu yüngül və tez quruyan edir; quru və həssas dəridə quruluq yarada bilər.':
       'Денатурацияланған спирт. Өнімді жеңіл әрі тез кебетін етеді; құрғақ және сезімтал теріде құрғақтық тудыруы мүмкін.',
   'Dik oturun, başı yavaşca geri əyib tavana baxın. Dodaqları öpüş kimi irəli uzadın, sonra başı yavaşca düzəldin.':
@@ -304,6 +322,8 @@ const textsKk = <String, String>{
       'Ерініңді жалау оларды одан сайын құрғатады.',
   'Duzu azaltmaq üçün yeməklərə göyərti, limon, sarımsaq və ziravalarla dad ver. Gündə 5 qramdan az duz tövsiyə olunur.':
       'Тұзды азайту үшін тағамға көк шөп, лимон, сарымсақ және дәмдеуіштермен дәм бер. Күніне 5 грамнан аз тұз ұсынылады.',
+  'Duşdan sonra krem sürtməsən, bədən dərin necə olur?':
+      'Душтан кейін крем жақпасаң, дене терің қандай болады?',
   'Dörd ayaq üstündən ombanı yuxarı və geri qaldır, bədən tərs V olsun. Dizlər yüngül bükülü ola bilər, dabanlar yerə doğru uzansın. Əlləri yerə bərabər bas.':
       'Төрт тағандап тұрып, жамбасты жоғары және артқа көтер, дене төңкерілген V болсын. Тізелер сәл бүгулі болуы мүмкін, өкшелер еденге қарай созылсын. Қолдарды еденге тең бас.',
   'Dörd ayaq üstə dur. Bükülü ayağı tavana doğru qaldır, ombanı sıx. Belini əymə.':
@@ -337,12 +357,20 @@ const textsKk = <String, String>{
   'Dəri qulluğu, nəmlik saxlayıcı': 'Тері күтімі, ылғал ұстағыш',
   'Dəri qulluğu, sakitləşdirici': 'Тері күтімі, тыныштандырғыш',
   'Dəri və saç qulluğu': 'Тері және шаш күтімі',
+  'Dəri üçün başqa həb: antibiotik və ya hormonal':
+      'Теріге арналған басқа таблетка: антибиотик немесе гормондық',
+  'Dəri üçün həb qəbul edərkən güclü aktivləri sonraya saxlayırıq. Bəzi antibiotiklər dərini günəşə həssas edir: SPF-i unutma.':
+      'Тері үшін таблетка ішіп жүргенде күшті белсенді заттарды кейінге қалдырамыз. Кейбір антибиотиктер теріні күнге сезімтал етеді: SPF-ті ұмытпа.',
   'Dəridə təbii olaraq olan maddə; suyu saxlayaraq dərini dolu və nəmli göstərir.':
       'Теріде табиғи түрде болатын зат; суды ұстап, теріні толық әрі ылғалды көрсетеді.',
   'Dərin hələ bir az nəmkən noxud boyda kremi üzünə və boynuna yay.':
       'Терің әлі сәл ылғал кезде бұршақтай кремді бетіңе және мойныңа жақ.',
   'Dərin nəfəs alın. Nəfəs verərkən ağzı geniş açın, dili çənəyə doğru çıxarın, gözləri geniş açıb yuxarı baxın.':
       'Терең дем алыңыз. Дем шығарғанда аузыңызды кең ашып, тіліңізді иекке қарай шығарыңыз, көзіңізді кең ашып, жоғары қараңыз.',
+  'Dərin tez yanır: geniş spektrli SPF 50 seç və çöldə hər 2 saatdan bir təzələ.':
+      'Терің тез күйеді: кең спектрлі SPF 50 таңда және далада әр 2 сағат сайын қайта жақ.',
+  'Dərin, ağrılı, çapıq qoyan sızanaqlar':
+      'Тыртық қалдыратын терең, ауыратын безеулер',
   'Dərini dartmayın.': 'Теріні тартпаңыз.',
   'Dərini rahatladır və yumşaq saxlayır.':
       'Теріні жайландырып, жұмсақ ұстайды.',
@@ -350,7 +378,8 @@ const textsKk = <String, String>{
       'Теріні басып-басып құрғат та, алғашқы 3 минут ішінде, тері әлі ылғал кезде крем немесе жақпамай жақ.',
   'Dərinin təbii nəmləndirici faktorunun bir hissəsi.':
       'Терінің табиғи ылғалдандыру факторының бөлігі.',
-  'Dəriyə sürtülən reseptli dərman': 'Теріге жағатын рецептілік дәрі',
+  'Dəriyə sürtülən reseptli krem və ya gel (retinoid, antibiotik, hormonlu krem)':
+      'Теріге жағылатын рецептілік крем немесе гель (ретиноид, антибиотик, гормонды крем)',
   'Dəsmalla sıxılmış nəm saça az miqdar çək, baş dərisindən uzaq tut.':
       'Орамалмен сығылған дымқыл шашқа аздап жақ, бас терісінен аулақ ұста.',
   'E vitamini. Məhsuldakı yağların xarab olmasının qarşısını alır və dərini yumşaldır.':
@@ -366,6 +395,8 @@ const textsKk = <String, String>{
   'Emulqator, təmizləyici': 'Эмульгатор, тазартқыш',
   'Emulqator, yumşaldıcı': 'Эмульгатор, жұмсартқыш',
   'Emulsiya sabitləşdirici, yumşaldıcı': 'Эмульсия тұрақтандырғыш, жұмсартқыш',
+  'Epilyasiyadan sonra batıq tüklər':
+      'Эпиляциядан кейін теріге өсіп кеткен түктер',
   'Ev işləri üçün içi pambıqlı rezin əlcək rahatdır.':
       'Үй жұмысына іші мақталы резеңке қолғап ыңғайлы.',
   'Fen və ya ütüdən əvvəl bütün uzunluğa bərabər səp. Aşağı və orta temperatur seç; ütünü yalnız quru saçda istifadə et.':
@@ -374,7 +405,6 @@ const textsKk = <String, String>{
       'Фенді, үтікті немесе бұйралағышты қаншалықты жиі қолданасың?',
   'Fermentasiya ilə alınan təbii qatılaşdırıcı; gel və serumlara tekstura verir.':
       'Ашыту арқылы алынатын табиғи қоюлатқыш; гель мен сарысуларға құрылым береді.',
-  'Forması və ya rəngi dəyişən xal': 'Пішіні немесе түсі өзгеретін мең',
   'Fərqi yoxdur': 'Маңызды емес',
   'Gecə saç qulluğu': 'Түнгі шаш күтімі',
   'Geniş addımla yana çıx, həmin dizi büküb ombanı geri apar, digər ayaq düz qalsın. Mərkəzə qayıt.':
@@ -399,8 +429,8 @@ const textsKk = <String, String>{
       'Күніне 100 рет тарау пайдалы емес — бұл миф, шаштың ұшын жарады.',
   'Gündə 50–100 tel tökülməsi normaldır. Tökülmə 3 aydan çox davam edirsə və ya keçəl sahə görürsənsə, dermatoloqa müraciət et. Bloq: hair-shedding-normal.':
       'Күніне 50–100 тал шаштың түсуі қалыпты. Түсу 3 айдан артық жалғасса немесе таз жер байқасаң, дерматологқа жүгін. Блог: hair-shedding-normal.',
-  'Gündə çöldə nə qədər vaxt keçirirsən?':
-      'Күніне далада қанша уақыт өткізесің?',
+  'Gündə birbaşa günəş altında nə qədər vaxt keçirirsən (yol, gəzinti, idman)?':
+      'Күніне тікелей күн астында қанша уақыт өткізесің (жол, серуен, спорт)?',
   'Gündə ən azı 5 porsiya (təxminən 400 q) meyvə və tərəvəz yemək tövsiyə olunur.':
       'Күніне кемінде 5 порция (шамамен 400 г) жеміс пен көкөніс жеу ұсынылады.',
   'Günəşdən qoruyucu SPF 30+': 'Күннен қорғайтын SPF 30+',
@@ -443,6 +473,8 @@ const textsKk = <String, String>{
   'Hava ötürmə': 'Ауа айдау',
   'Hazırda hamiləsən, uşağı əmizdirirsən və ya hamiləlik planlaşdırırsan?':
       'Қазір жүктісің бе, бала емізіп жүрсің бе немесе жүктілікті жоспарлап жүрсің бе?',
+  'Hazırda həkimin təyin etdiyi bu dərmanlardan istifadə edirsən?':
+      'Қазір дәрігер тағайындаған мына дәрілердің бірін қолданып жүрсің бе?',
   'Heyvan mənşəli tərkib olmasın. INCI siyahısı bəzi maddələrin mənşəyini göstərmir, ona görə bu yoxlama təxminidir.':
       'Жануар текті құрамдас болмасын. INCI тізімі кейбір заттардың шығу тегін көрсетпейді, сондықтан бұл тексеру шамамен ғана.',
   'Heç biri': 'Ешқайсысы',
@@ -454,8 +486,10 @@ const textsKk = <String, String>{
   'Həftədə 1–2 dəfə': 'Аптасына 1–2 рет',
   'Həftədə 3 dəfə və daha çox': 'Аптасына 3 рет және одан көп',
   'Həftədə bir': 'Аптасына бір рет',
-  'Həkimin təyin etdiyi dəri dərmanı istifadə edirsən?':
-      'Дәрігер тағайындаған тері дәрісін қолданасың ба?',
+  'Həkim sənə bunlardan hər hansı birinin diaqnozunu qoyub?':
+      'Дәрігер саған осылардың біреуінің диагнозын қойды ма?',
+  'Həkim və ya allergiya testi kosmetikada hansı maddəyə allergiyanı təsdiqləyib?':
+      'Дәрігер немесе аллергия сынағы косметикадағы қандай затқа аллергияңды растады?',
   'Həlledici': 'Еріткіш',
   'Həlledici, antimikrob': 'Еріткіш, микробқа қарсы',
   'Həlledici, nəmlik saxlayıcı': 'Еріткіш, ылғал ұстағыш',
@@ -496,15 +530,18 @@ const textsKk = <String, String>{
   'Konkisürən addımı': 'Конькиші қадамы',
   'Konservant': 'Консервант',
   'Konservant, ətirləyici': 'Консервант, хош иістендіргіш',
-  'Konservantlar': 'Консерванттар',
+  'Konservantlar (metilizotiazolinon və s.)':
+      'Консерванттар (метилизотиазолинон және т.б.)',
   'Konservantların təsirini artırır və dərini yumşaq saxlayır.':
       'Консерванттардың әсерін күшейтіп, теріні жұмсақ ұстайды.',
   'Kontakt allergiya ilə daha tez-tez əlaqələndirilən konservantları işarələyir. Konservantlar məhsulun təhlükəsiz qalması üçün lazımdır; allergiyan varsa, bu seçim sənin üçündür.':
       'Контактілі аллергиямен жиірек байланыстырылатын консерванттарды белгілейді. Консерванттар өнімнің қауіпсіз қалуы үшін қажет; аллергияң болса, бұл таңдау саған арналған.',
   'Kontakt allergiya ilə tez-tez əlaqələndirilən konservant. AB-də yalnız yaxalanan məhsullarda aşağı həddə icazə verilir.':
       'Контактілі аллергиямен жиі байланыстырылатын консервант. ЕО-да тек шайылатын өнімдерде төмен шекте рұқсат етіледі.',
-  'Kosmetikaya qarşı məlum allergiya və ya həssaslığın var?':
-      'Косметикаға белгілі аллергияң немесе сезімталдығың бар ма?',
+  'Kosmetika sürtəndə dərin ilk dəqiqələrdə göynəyir, yanır, qaşınır və ya qızarır?':
+      'Косметика жаққанда терің алғашқы минуттарда шымырлап, ашып, қышып немесе қызарып кете ме?',
+  'Kosmetikadan sonra üzün, göz qapaqlarının və ya dodaqların şişməsi':
+      'Косметикадан кейін беттің, қабақтың немесе еріннің ісінуі',
   'Kremdən əvvəl 2–3 damcı sürt. Səhər və ya axşam istifadə edə bilərsən.':
       'Кремнен бұрын 2–3 тамшы жақ. Таңертең немесе кешке қолдана аласың.',
   'Kremi qatılaşdırır və sabit saxlayır.': 'Кремді қоюлатып, тұрақты ұстайды.',
@@ -544,11 +581,15 @@ const textsKk = <String, String>{
       'Талшықты тағамдар (көкөніс, бұршақ тұқымдастар, тұтас дән) ас қорыту мен ішек денсаулығы үшін маңызды.',
   'Limon turşusu. Adətən az miqdarda, məhsulun pH-ını dəriyə uyğun etmək üçün.':
       'Лимон қышқылы. Әдетте аз мөлшерде, өнімнің pH деңгейін теріге сәйкестендіру үшін.',
+  'Ləkə qalmağa meyilli dəriyə gündəlik SPF və yumşaq aktivlər seçirik.':
+      'Дақ қалуға бейім теріге күнделікті SPF пен жұмсақ белсенді заттар таңдаймыз.',
   'Ləkələr üçün səhər C vitamini, axşam azelain turşusu. SPF hər gün.':
       'Дақтарға таңертең С дәрумені, кешке азелаин қышқылы. SPF күн сайын.',
   'Ləkələr, qeyri-bərabər ton': 'Дақтар, біркелкі емес рең',
   'Ləkələrin görünüşünü azaltmaq üçün işlədilən maddə. AB-də üz kremlərində icazə verilən hədd var.':
       'Дақтардың көрінісін азайту үшін қолданылатын зат. ЕО-да бет кремдерінде рұқсат етілген шегі бар.',
+  'Ləkəyə meyilli dəri üçün azelain turşusu və niasinamid. Sızanağı sıxma: ləkə daha uzun qalır. SPF hər səhər.':
+      'Дақ қалуға бейім теріге азелаин қышқылы мен ниацинамид. Безеуді сықпа: дақ ұзағырақ қалады. SPF күнде таңертең.',
   'Makiyaj və su keçirməyən SPF üçün iki mərhələli təmizləmə.':
       'Макияж бен суға төзімді SPF үшін екі кезеңді тазарту.',
   'Makiyaj və ya suya davamlı SPF istifadə edirsən?':
@@ -574,7 +615,7 @@ const textsKk = <String, String>{
       'Маусымдық жеміс пен көкөніс таңда: қыста фейхоа, анар, цитрус және қырыққабат; жазда қызанақ пен жидек.',
   'Mümkün olduqca saçını təbii qurut; isti alətləri həftədə bir dəfədən çox işlətməməyə çalış.':
       'Мүмкіндігінше шашыңды табиғи түрде кептір; ыстық құралдарды аптасына бір реттен артық қолданбауға тырыс.',
-  'Müntəzəm': 'Үнемі',
+  'Müntəzəm (3 aydan çox)': 'Тұрақты түрде (3 айдан астам)',
   'Məhsula qoxu verən qarışıq; tərkibi adətən açıqlanmır. Həssas dəridə qıcıqlanmanın ən çox rast gəlinən səbəblərindəndir.':
       'Өнімге иіс беретін қоспа; құрамы әдетте ашылмайды. Сезімтал теріде тітіркенудің ең жиі себептерінің бірі.',
   'Məhsulun tez çəkilməsinə kömək edən yüngül yağ. Səpgiyə meylli dəridə bəzi insanlar ondan qaçınır.':
@@ -594,7 +635,6 @@ const textsKk = <String, String>{
   'Niasinamid yağ ifrazını balanslaşdırmağa kömək edir.':
       'Ниацинамид май бөлінуін теңестіруге көмектеседі.',
   'Normal': 'Қалыпты',
-  'Normal, rahat': 'Қалыпты, жайлы',
   'Nəfəs alarkən qolları yanlardan yuxarı qaldır, nəfəs verərkən endir. Hərəkəti nəfəslə birləşdir, çiyinləri qulaqlardan uzaq saxla.':
       'Дем алғанда қолдарды бүйірден жоғары көтер, дем шығарғанда түсір. Қозғалысты тыныспен ұштастыр, иықтарды құлақтан алшақ ұста.',
   'Nəfəsini saxlama; yüksək qan təzyiqin varsa, qısa müddət et.':
@@ -625,12 +665,16 @@ const textsKk = <String, String>{
       'Алақаныңда 1–2 тамшы майды жылытып, тек ұштарына жақ.',
   'PHA. Çox yumşaq pilinq edən və nəmləndirən turşu; həssas dəridə daha yaxşı qarşılanır.':
       'PHA. Өте жұмсақ пилинг жасайтын және ылғалдандыратын қышқыл; сезімтал теріге жақсырақ жағады.',
+  'PPD allergiyası: saç boyası seçməzdən əvvəl həkiminlə danış və tərkibdə p-fenilendiamin (PPD) olub-olmadığını yoxla.':
+      'PPD аллергиясы: шаш бояуын таңдамас бұрын дәрігеріңмен сөйлес және құрамында п-фенилендиамин (PPD) бар-жоғын тексер.',
   'Parabensiz': 'Парабенсіз',
   'Parlaqlıq yoxdur': 'Жарқылы жоқ',
   'Parlaqlıq üçün həftəlik maska.': 'Жарқыл үшін апталық маска.',
   'Peptid — amin turşularının qısa zənciri. Dərinin elastik görünməsi üçün kremlərə əlavə edilir.':
       'Пептид — амин қышқылдарының қысқа тізбегі. Терінің серпімді көрінуі үшін кремдерге қосылады.',
   'Pilinq 2 həftədə bir.': 'Пилинг 2 аптада бір рет.',
+  'Pilinq yumşaq və 2 həftədə bir: güclü pilinq də ləkə qoya bilər.':
+      'Пилинг жұмсақ және 2 аптада бір рет болсын: күшті пилинг те дақ қалдыруы мүмкін.',
   'Pilləkənə çıxma': 'Сатыға көтерілу',
   'Pişik-inək': 'Мысық-сиыр',
   'Planka': 'Планка',
@@ -638,12 +682,17 @@ const textsKk = <String, String>{
       'Планка қалпы, қолдар иық астында. Шынтақтарды сәл артқа бүгіп түс, денені түзу ұстап көтеріл.',
   'Planka vəziyyətində bədənini düz xəttdə saxla. Dirsəklərini bədənə təxminən 45° tutaraq sinəni endir və qaldır.':
       'Планка қалпында денеңді түзу сызықта ұста. Шынтақтарыңды денеге шамамен 45° бұрышта ұстап, кеудеңді түсіріп, көтер.',
+  'Psoriaz': 'Псориаз',
+  'Psoriazda dərini sürtmə və skrablama. Yumşaq təmizləyici və qalın krem əsasdır; rutinini həkiminlə razılaşdır.':
+      'Псориазда теріні ысқылама және скраб қолданба. Жұмсақ тазартқыш пен қою крем — ең негізгісі; күтіміңді дәрігеріңмен келіс.',
   'Qabarma': 'Үрпию',
   'Qabarma üçün kondisioner və uclara yağ.':
       'Үрпиюге кондиционер және ұштарына май.',
+  'Qara nöqtələr üçün axşam salisil turşusu (BHA), həftədə 2–3 dəfə.':
+      'Қара нүктелерге кешке салицил қышқылы (BHA), аптасына 2–3 рет.',
+  'Qara nöqtələr, tıxanmış məsamələr': 'Қара нүктелер, бітелген тері тесіктері',
   'Qarnı üstə uzan, əllər çiyinlərin altında. Nəfəs alarkən sinəni bir az qaldır, dirsəklər bükülü və bədənə yaxın qalsın. Belini sıxma, nəfəs verərkən en.':
       'Етпетіңнен жат, қолдар иықтың астында. Дем алғанда кеудеңді сәл көтер, шынтақтар бүгулі және денеге жақын қалсын. Беліңді қыспа, дем шығарғанда түс.',
-  'Qarışıq (alın, burun, çənə yağlı)': 'Аралас (маңдай, мұрын, иек майлы)',
   'Qasıq və ya diz ağrısında hərəkətin amplitudunu azalt.':
       'Шап немесе тізе ауырса, қозғалыс ауқымын азайт.',
   'Qatılaşdırıcı': 'Қоюлатқыш',
@@ -651,6 +700,7 @@ const textsKk = <String, String>{
   'Qatıq, ayran və kefir kimi fermentləşmiş qidalar bağırsaq florası üçün faydalı bakteriyalar verir.':
       'Йогурт, айран және кефир сияқты ашытылған тағамдар ішек микрофлорасына пайдалы бактериялар береді.',
   'Qaş qaldırma': 'Қасты көтеру',
+  'Qaşınır, qızarır': 'Қышиды, қызарады',
   'Qidalarda da istifadə olunan konservant; adətən kalium sorbatla birlikdə gəlir.':
       'Тағамдарда да қолданылатын консервант; әдетте калий сорбатымен бірге келеді.',
   'Qollarda/budlarda kobud düyünlər': 'Қолдағы/сандағы кедір-бұдыр түйіршіктер',
@@ -689,9 +739,12 @@ const textsKk = <String, String>{
   'Qızartı üçün yumşaq seçim.': 'Қызаруға арналған жұмсақ таңдау.',
   'Qışda daha qatı krem, yayda daha yüngül gel seçə bilərsən.':
       'Қыста қоюырақ крем, жазда жеңілірек гель таңдауға болады.',
-  'Qəfil, güclü saç tökülməsi': 'Кенеттен, қатты шаш түсуі',
+  'Qəfil, dəstə-dəstə və ya başda dairəvi keçəl yer qoyan saç tökülməsi':
+      'Кенеттен, шоғырымен немесе басында дөңгелек таз жер қалдыратын шаш түсуі',
   'Qəlyanaltı üçün çips və peçenye əvəzinə bir ovuc qoz-fındıq, meyvə və ya xiyarlı qatıq seç.':
       'Жеңіл тамаққа чипсы мен печеньенің орнына бір уыс жаңғақ, жеміс немесе қиярлы йогурт таңда.',
+  'Rahatdır, nə dartılır, nə parlayır':
+      'Жайлы, не тартылмайды, не жылтырамайды',
   'Rahatladıcı ritualdır; saç tökülməsi davam edirsə, həkimə müraciət et.':
       'Бұл — босаңсытатын рәсім; шаш түсуі жалғаса берсе, дәрігерге жүгін.',
   'Reseptli dərmanla eyni təsirli aktivləri təkrarlamırıq.':
@@ -706,15 +759,20 @@ const textsKk = <String, String>{
   'Retinoidi həftədə 1–2 axşam və “sendviç” üsulu ilə.':
       'Ретиноид аптасына 1–2 кеш және «сэндвич» тәсілімен.',
   'Retinoidsiz': 'Ретиноидсыз',
-  'Retinol və ya turşulu məhsullar istifadə etmisən?':
-      'Ретинол немесе қышқылды өнімдер қолданып көрдің бе?',
+  'Retinol, retinal, AHA/BHA turşuları və ya C vitamini serumu istifadə etmisən?':
+      'Ретинол, ретиналь, AHA/BHA қышқылдарын немесе С дәрумені сарысуын қолданып көрдің бе?',
   'Retinolun daha zəif törəməsi. Hamiləlikdə digər retinoidlər kimi qaçınılır.':
       'Ретинолдың әлсіздеу туындысы. Жүктілік кезінде басқа ретиноидтар сияқты одан аулақ болады.',
   'Romaniya dartması': 'Румын тартылымы',
+  'Rozasea': 'Розацеа',
+  'Rozaseada turşular, retinoid və güclü C vitamini qızartını artıra bilər. Rutinini dermatoloqunla razılaşdır.':
+      'Розацеада қышқылдар, ретиноидтар және күшті С дәрумені қызаруды күшейтуі мүмкін. Күтіміңді дерматологыңмен келіс.',
   'Rutinin son addımı. Üz və boyun üçün təxminən iki barmaq uzunluğunda krem sürt; çöldə 2 saatdan bir təzələ.':
       'Күтімнің соңғы қадамы. Бет пен мойынға шамамен екі саусақ ұзындығындай крем жақ; далада 2 сағат сайын жаңарт.',
   'Rutinə nə qədər vaxt ayıra bilərsən?': 'Күтімге қанша уақыт бөле аласың?',
   'Rəngləyici': 'Бояғыш',
+  'SPF tövsiyəsini və xatırlatmaları buna görə tənzimləyirik.':
+      'SPF кеңесі мен еске салғыштарды осыған қарай реттейміз.',
   'SPF-i təzələmək üçün xatırlatmaları buna görə qururuq.':
       'SPF-ті жаңарту туралы еске салғыштарды осыған қарай құрамыз.',
   'Sabit C vitamini törəməsi; dəridə C vitaminə çevrilir.':
@@ -730,6 +788,7 @@ const textsKk = <String, String>{
   'Salisil turşulu yuyucunu kürəyinə və sinənə çəkib 1–2 dəqiqə saxla, sonra yaxala. İdmandan sonra dərhal duş al.':
       'Салицил қышқылы бар жуғышты арқаң мен кеудеңе жағып, 1–2 минут ұста, содан кейін шайып таста. Спорттан кейін бірден душ қабылда.',
   'Salisil turşusu (BHA)': 'Салицил қышқылы (BHA)',
+  'Saç boyası (PPD)': 'Шаш бояуы (PPD)',
   'Saç maskası': 'Шаш маскасы',
   'Saç rutinin “yuyunma günləri”nə görə qurulur.':
       'Шаш күтімің «жуу күндеріне» қарай құрылады.',
@@ -746,7 +805,12 @@ const textsKk = <String, String>{
       'Шаштың ұзындығын ысқылау оны сынуға бейім етеді.',
   'Saçında səni nə narahat edir?': 'Шашыңда сені не мазалайды?',
   'Saçını nə qədər tez-tez yuyursan?': 'Шашыңды қаншалықты жиі жуасың?',
+  'Saçını yuyandan 1–2 gün sonra baş dərin necə olur?':
+      'Шашыңды жуғаннан кейін 1–2 күннен соң бас терің қандай болады?',
   'Saçının təbii forması?': 'Шашыңның табиғи пішіні қандай?',
+  'Seboreik dermatit': 'Себореялық дерматит',
+  'Seboreik dermatitdə kəpək əleyhinə şampun həftədə 2 dəfə; həkimin başqa vasitə yazıbsa, onu istifadə et.':
+      'Себореялық дерматитте қайызғаққа қарсы сусабын аптасына 2 рет; дәрігер басқа құрал жазса, соны қолдан.',
   'Sellülozdan alınan qatılaşdırıcı.': 'Целлюлозадан алынатын қоюлатқыш.',
   'Sentelladan alınan aktiv maddə; baryeri və rahatlığı dəstəkləyir.':
       'Центелладан алынатын белсенді зат; тосқауыл мен жайлылықты қолдайды.',
@@ -802,6 +866,8 @@ const textsKk = <String, String>{
       'Тайғақ бетті қолданба; тепе-теңдік үшін қабырғадан ұста.',
   'Sıx quyruq və hörüklər uzun müddət saçı dartıb qırılmaya və tökülməyə səbəb ola bilər.':
       'Қатты буылған құйрық пен өрімдер шашты ұзақ уақыт тартып, сынуға және түсуге әкелуі мүмкін.',
+  'Sızanaq, cızıq və ya yanıqdan sonra yerində qəhvəyi ləkə qalır?':
+      'Безеу, сызат немесе күйіктен кейін орнында қоңыр дақ қала ма?',
   'Sıçrayaraq ayaqlarını aç və qollarını başının üstünə qaldır, sonra başlanğıc vəziyyətə qayıt.':
       'Секіріп аяқтарыңды аш та, қолдарыңды бастың үстіне көтер, содан кейін бастапқы қалыпқа қайт.',
   'Sıçrayışsız jack': 'Секірусіз джек',
@@ -813,13 +879,10 @@ const textsKk = <String, String>{
       'Таңғы асқа ақуыз (жұмыртқа, йогурт, ірімшік) қосу ұзақ уақыт тоқ жүруге көмектеседі.',
   'Səhərki kimi: ılıq su, 30 saniyə yüngül masaj, yaxala, tıqqıldadaraq qurula.':
       'Таңертеңгідей: жылы су, 30 секунд жеңіл уқалау, шайып таста, басып-басып құрғат.',
-  'Səni ən çox nə narahat edir? Bir neçəsini seçə bilərsən.':
-      'Сені ең көп не мазалайды? Бірнешеуін таңдауға болады.',
   'Sənə lazım olan addımları (əl, ayaq, kürək) buna görə əlavə edirik.':
       'Саған қажет қадамдарды (қол, аяқ, арқа) осыған қарай қосамыз.',
   'Səpgi, qızartı və ləkələrə qarşı yumşaq seçimdir; ilk günlərdə yüngül gicişmə ola bilər.':
       'Бөртпе, қызару және дақтарға қарсы жұмсақ таңдау; алғашқы күндері жеңіл қышу болуы мүмкін.',
-  'Səpgilər': 'Бөртпелер',
   'Səpgilər üçün salisil turşusu. Nəticə üçün 6–8 həftə lazımdır.':
       'Бөртпелерге салицил қышқылы. Нәтиже үшін 6–8 апта қажет.',
   'Tam quru üzünə noxud boyda məhsul sürt; göz ətrafından və dodaq künclərindən uzaq tut. Həftədə 2 axşamla başla.':
@@ -830,13 +893,16 @@ const textsKk = <String, String>{
   'Tarazlıqda çətinlik çəkirsənsə, divardan və ya stuldan tut.':
       'Тепе-теңдік сақтау қиын болса, қабырғадан немесе орындықтан ұста.',
   'Tavana öpüş': 'Төбеге сүйіс',
+  'Tez qızaran dəridə güclü turşular və C vitamini qıcıqlanma yarada bilər. Qızartı keçmirsə, dermatoloqa göstər.':
+      'Тез қызаратын теріде күшті қышқылдар мен С дәрумені тітіркену тудыруы мүмкін. Қызару басылмаса, дерматологқа көрін.',
+  'Tez qızaran dəriyə sakitləşdirici, yumşaq rutin qururuq.':
+      'Тез қызаратын теріге тыныштандыратын, жұмсақ күтім құрамыз.',
   'Tez yağlanır': 'Тез майланады',
   'Tez-tez': 'Жиі',
   'Tubdan və ya bankadan götürülən qatı kremlər nasosdan sıxılan losyondan daha çox nəm saxlayır.':
       'Түтіктен немесе банкадан алынатын қою кремдер насоспен сығылатын лосьонға қарағанда ылғалды көбірек ұстайды.',
   'Tullanmadan: bir ayağı yana at, qolları yuxarı qaldır, qayıt. Tərəfləri növbələ.':
       'Секірмей: бір аяқты бүйірге қой, қолдарды жоғары көтер, қайт. Жақтарды кезектестір.',
-  'Tökülmə': 'Шаш түсуі',
   'Təcrübən yoxdursa, aktivləri yavaş-yavaş, bir-bir əlavə edirik.':
       'Тәжірибең болмаса, белсенді заттарды біртіндеп, бір-бірден қосамыз.',
   'Tək ayaq uzatma': 'Бір аяқты созу',
@@ -904,6 +970,7 @@ const textsKk = <String, String>{
   'Yanaq qaldırma': 'Бетті көтеру',
   'Yanaqları içəri çəkin, dodaqlar irəli çıxsın. Bu vəziyyətdə gülümsəməyə çalışın.':
       'Беттеріңізді ішке тартыңыз, еріндер алға шықсын. Осы қалыпта жымиюға тырысыңыз.',
+  'Yanır, qaralmır': 'Күйеді, тотықпайды',
   'Yatmazdan 2–3 saat əvvəl ağır yeməkdən çəkin — yuxu keyfiyyəti dərinin bərpası üçün də vacibdir.':
       'Ұйықтар алдында 2–3 сағат бұрын ауыр тамақтан бас тарт — ұйқы сапасы терінің қалпына келуі үшін де маңызды.',
   'Yatmazdan əvvəl karbamidli kremi dabanlara və ayaqaltına sürt, pambıq corab gey.':
@@ -911,6 +978,8 @@ const textsKk = <String, String>{
   'Yatmazdan əvvəl saçını boş hörük və ya örtüklü rezinlə yığ; sıx bağlama.':
       'Ұйықтар алдында шашыңды бос өрімге немесе қапталған резеңкеге жина; қатты байлама.',
   'Yaxalanmayan kondisioner': 'Шайылмайтын кондиционер',
+  'Yayda qorunmadan 30 dəqiqə günəşdə qalanda dərin nə edir?':
+      'Жазда қорғанышсыз 30 минут күнде болғанда терің не болады?',
   'Yağ turşusu; kremlərdə qarışığı sabit saxlayır. Bitki və ya heyvan mənşəli ola bilər.':
       'Май қышқылы; кремдерде қоспаны тұрақты ұстайды. Өсімдік немесе жануар текті болуы мүмкін.',
   'Yağları və ətirləri suda həll etməyə kömək edir.':
@@ -925,7 +994,6 @@ const textsKk = <String, String>{
       'Майлы және тері тесіктері үлкен теріде теңгерімді сақтауға көмектесуі мүмкін.',
   'Yağlı və səpgiyə meylli dəri üçün. Quruluq olarsa, tezliyi azalt.':
       'Майлы және бөртпеге бейім теріге арналған. Құрғақтық болса, жиілігін азайт.',
-  'Yağlı, parlayır': 'Майлы, жылтырайды',
   'Yağı alnından və gicgahlarından uzaq tut: orada səpgiyə səbəb ola bilər.':
       'Майды маңдайыңнан және самайыңнан аулақ ұста: ол жерде бөртпе тудыруы мүмкін.',
   'Yaşıl çay antioksidant olan katexinlər ehtiva edir. Şəkərsiz iç; kofeininə diqqət et.':
@@ -938,10 +1006,10 @@ const textsKk = <String, String>{
       'Тамақты экран алдында емес, баяу әрі зейін қойып же — бұл тоқтық сезімін жақсырақ байқауға көмектеседі.',
   'Yeni aktiv məhsula başlamazdan əvvəl həkiminlə məsləhətləş.':
       'Жаңа белсенді өнімді бастамас бұрын дәрігеріңмен кеңес.',
-  'Yeni məhsuldan sonra dərin qızarır, yanır və ya gicişir?':
-      'Жаңа өнімнен кейін терің қызарып, ашып немесе қышып кете ме?',
   'Yeni nəsil retinoid efiri; adətən retinoldan daha az qıcıqlandırır. Hamiləlikdə retinoid kimi qaçınılır.':
       'Жаңа буын ретиноид эфирі; әдетте ретинолға қарағанда азырақ тітіркендіреді. Жүктілік кезінде ретиноид ретінде одан аулақ болады.',
+  'Yeni yaranan, forması, rəngi və ya ölçüsü dəyişən, qaşınan və ya qanayan xal':
+      'Жаңа пайда болған немесе пішіні, түсі не көлемі өзгеретін, қышитын не қанайтын мең',
   'Yerində addım': 'Орнында қадам',
   'Yerində addımla, dizləri rahat qaldır, qollar ritmlə hərəkət edir.':
       'Орнында адымда, тізелерді еркін көтер, қолдар ырғақпен қозғалады.',
@@ -1007,8 +1075,6 @@ const textsKk = <String, String>{
   'Çənə rahatlatma': 'Жақты босату',
   'Ön diz ayaq barmaqlarından önə keçməsin.':
       'Алдыңғы тізе аяқ саусақтарынан алға шықпасын.',
-  'Üz dərin gün ərzində özünü necə hiss edir?':
-      'Бет терің күні бойы өзін қалай сезінеді?',
   'Üzgüçülük': 'Жүзу',
   'Üzü üstə uzan. Qolları və ayaqları bir az yerdən qaldır, boynu uzun saxla. Yavaşca en.':
       'Етпетіңнен жат. Қолдар мен аяқтарды еденнен сәл көтер, мойынды ұзын ұста. Баяу түс.',
@@ -1016,14 +1082,21 @@ const textsKk = <String, String>{
       'Етпетіңнен, қолдар алға. Қарама-қарсы қол мен аяқты шағын қозғалыспен кезекпен көтер, тынысты тұрақты ұста.',
   'Üzünü gündə iki dəfədən çox yumaq baryeri zəiflədə bilər.':
       'Бетіңді күніне екі реттен көп жуу тосқауылды әлсіретуі мүмкін.',
+  'Üzünü yumşaq təmizləyici ilə yuyandan 1–2 saat sonra, heç nə sürtmədən dərin necə olur?':
+      'Бетіңді жұмсақ тазартқышпен жуғаннан 1–2 сағат кейін, ештеңе жақпасаң, терің қандай болады?',
   'Üzünü ılıq su ilə islat, az miqdar təmizləyicini 30 saniyə barmaq ucları ilə yay, yaxala və dəsmalla tıqqıldadaraq qurula.':
       'Бетіңді жылы сумен сула, аз тазартқышты саусақ ұштарымен 30 секунд жақ, шайып таста да, орамалмен басып-басып құрғат.',
   'Üzüstə uzan, qolların irəlidə olsun. Qollarını, sinəni və ayaqlarını bir az qaldırıb 2–3 saniyə saxla, endir.':
       'Етпетіңнен жат, қолдарың алда болсын. Қолдарыңды, кеудеңді және аяқтарыңды сәл көтеріп, 2–3 секунд ұста, түсір.',
   'Üçbucaq': 'Үшбұрыш',
+  'İltihablı sızanaqlar': 'Қабынған безеулер',
   'İncə xətlər': 'Ұсақ әжімдер',
   'İncə xətlər üçün retinoid (hamiləlik qaydası üstündür).':
       'Ұсақ әжімдерге ретиноид (жүктілік ережесі басым).',
+  'İndi sənin üçün ən vacib olan məsələləri seç.':
+      'Қазір сен үшін ең маңызды мәселелерді таңда.',
+  'İstidə, isti içkidən, ədviyyatlı yeməkdən və ya həyəcandan sonra üzün tez qızarır və qızartı uzun qalır?':
+      'Ыстықта, ыстық сусыннан, ащы тағамнан немесе толқудан кейін бетің тез қызарып, қызару ұзақ қала ма?',
   'İstidən qoruyucu addımı buna görə əlavə edirik.':
       'Ыстықтан қорғайтын қадамды осыған қарай қосамыз.',
   'İstidən qoruyucu vasitə': 'Ыстықтан қорғайтын құрал',
@@ -1055,6 +1128,7 @@ const textsKk = <String, String>{
       'Қант пен өсімдік майынан алынатын жұмсақ тазартқыш.',
   'Şəkər çuğundurundan alınan nəmləndirici; dərini rahat hiss etdirir.':
       'Қант қызылшасынан алынатын ылғалдандырғыш; теріге жайлылық сезімін береді.',
+  'Əksər məhsullarda': 'Өнімдердің көбінде',
   'Əl kremi': 'Қол кремі',
   'Əl kremi və əlcək vərdişi.': 'Қол кремі және қолғап кию әдеті.',
   'Əlavə şəkəri azaltmaq ümumi sağlamlıq üçün tövsiyə olunur. Şirniyyatı meyvə ilə əvəz etməyi sına.':
@@ -1082,11 +1156,9 @@ const textsKk = <String, String>{
   'Əsas saç rutini.': 'Негізгі шаш күтімі.',
   'Əsas üz rutini hər kəs üçün: təmizləmə, nəmləndirmə, SPF.':
       'Барлығына арналған негізгі бет күтімі: тазарту, ылғалдандыру, SPF.',
-  'Ətir': 'Хош иіс',
   'Ətir allergiyası: “Yoxla”da ətir və ətir allergenləri işarələnir.':
       'Хош иіске аллергия: «Тексеру» бөлімінде хош иіс пен хош иіс аллергендері белгіленеді.',
-  'Ətir dərini ən çox qıcıqlandıran tərkiblərdəndir.':
-      'Хош иіс теріні ең жиі тітіркендіретін құрамдастардың бірі.',
+  'Ətir qarışıqları': 'Хош иіс қоспалары',
   'Ətirli məhsullara münasibətin necədir?':
       'Хош иісті өнімдерге көзқарасың қандай?',
   'Ətirləyici': 'Хош иістендіргіш',
@@ -1094,6 +1166,9 @@ const textsKk = <String, String>{
   'Ətirsiz istəyirəm': 'Хош иіссізін қалаймын',
   'Ətirsiz, kremli formul seç; “dezodorantlı” sabunlar quru dərini daha da qurudur.':
       'Хош иіссіз, кремді формуланы таңда; «дезодорантты» сабындар құрғақ теріні одан сайын құрғатады.',
+  'Ətirsiz, yumşaq şampun seç. Qaşınma və qızartı 2 həftədən çox sürərsə, dermatoloqa göstər.':
+      'Хош иіссіз, жұмсақ сусабын таңда. Қышу мен қызару 2 аптадан артық созылса, дерматологқа көрін.',
+  'Əvvəl yanır, sonra qaralır': 'Алдымен күйеді, кейін тотығады',
   '“Cica”. Qıcıqlanmış dərini rahatlatmaq üçün işlədilən bitki ekstraktı.':
       '«Cica». Тітіркенген теріні жайландыру үшін қолданылатын өсімдік сығындысы.',
   '“Yağlı spirt”. Kremi qatılaşdırır və yumşaldır; etanol kimi qurutmur.':

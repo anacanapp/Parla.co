@@ -127,19 +127,30 @@ and expert checks in `docs/RELEASE.md` are done.
   refuses to store it. Legal review should confirm this local-only
   processing.
 - **Quiz content and routine rules** come from the content sheet
-  (`test_suallari`, `rutin_addimlari`, `rutin_qaydalari`): 19 questions
-  with "why we ask" texts plus our own warning-signs question, 34 care
-  steps and 47 rules (`quiz.dart`, `routine_content.dart`; the engine is
-  `buildRoutine` in `routine_rules.dart`). All drafts with
-  `approved: false`. The sheet's age question is left out, because the
-  birth year is already known and the app is 18+ only. Its under-18 rule is
-  dropped for the same reason. Pregnancy, medications and allergies are the
-  health questions. The engine is conservative: removing always wins over
-  adding; a step marked unsafe in pregnancy is left out unless the answer
-  is "no" (so a skipped answer also leaves it out); an unanswered
-  medication question leaves out the actives a prescription would rule
-  out; and steps not suited to sensitive skin are left out when the skin
-  reacts often. The rules' notes are shown on the quiz result. The Check
+  (`test_suallari`, `rutin_addimlari`, `rutin_qaydalari`), revised as
+  "Test sualları v2" (`quiz-2026-12-derm1`, owner-approved 2026-12-02): 22
+  questions asked, with "why we ask" texts, plus our own warning-signs
+  question, 34 care steps and 61 rules (`quiz.dart`,
+  `routine_content.dart`; the engine is `buildRoutine` in
+  `routine_rules.dart`). All drafts with `approved: false` until a
+  dermatologist reviews them. Question and option ids of the first set
+  are kept, so stored answers keep working; `fragrance_pref` is no longer
+  asked (`asked: false`) but older app builds may still save it and it
+  still applies. The 3-concern limit (`maxChoices`) is enforced only in
+  the app, for the same reason. People who took the first set get a Home
+  card that asks only `quizQuestionsAddedInDerm1`. The sheet's age
+  question is left out, because the birth year is already known and the
+  app is 18+ only. Its under-18 rule is dropped for the same reason.
+  Pregnancy, a doctor's diagnosis (eczema, rosacea, seborrhoeic
+  dermatitis, psoriasis: only diagnoses a doctor made, never inferred),
+  medications and allergies are the health questions; the health consent
+  text already covers "skin conditions". The engine is conservative:
+  removing always wins over adding; a step marked unsafe in pregnancy is
+  left out unless the answer is "no" (so a skipped answer also leaves it
+  out); an unanswered medication question leaves out the actives a
+  prescription would rule out; and steps not suited to sensitive skin are
+  left out when the skin reacts often, flushes often, or a doctor has
+  diagnosed eczema or rosacea. The rules' notes are shown on the quiz result. The Check
   filters the rules suggest (`RoutineResult.preferences`) are not used in
   the app yet.
 - **Content in code for now.** Expert content lives in code and changes

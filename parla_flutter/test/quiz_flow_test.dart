@@ -41,6 +41,19 @@ Future<FakeApi> _openQuiz(
 }
 
 Future<void> _tap(WidgetTester tester, Finder finder) async {
+  if (finder.evaluate().isEmpty) {
+    // Long option lists build lazily: scroll the question to it.
+    await tester.scrollUntilVisible(
+      finder,
+      200,
+      scrollable: find
+          .ancestor(
+            of: find.textContaining(RegExp(r'^Question \d')),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
+  }
   await tester.ensureVisible(finder.first);
   await tester.pumpAndSettle();
   await tester.tap(finder.first);
@@ -63,14 +76,16 @@ Future<void> _answer(WidgetTester tester, List<String> options) async {
 
 /// The questions that are not health questions, in the quiz's order.
 Future<void> _answerCore(WidgetTester tester) async {
-  await _answer(tester, ['Normal, comfortable']); // skin type
+  await _answer(tester, ['Comfortable: neither tight nor shiny']); // skin
   await _answer(tester, ['Almost never']); // sensitivity
+  await _answer(tester, ['Almost never']); // flushing
   await _answer(tester, ['Fine lines']); // concerns
+  await _answer(tester, ['No']); // marks
+  await _answer(tester, ['Rarely burns, tans easily']); // sun reaction
   await _answer(tester, ['Less than an hour']); // sun
   await _answer(tester, ['No']); // makeup and SPF
   await _answer(tester, ['Standard: 4–5 steps']); // routine level
   await _answer(tester, ['A few times']); // actives
-  await _answer(tester, ['No preference']); // fragrance
   await _answer(tester, ['Normal']); // body skin
   await _answer(tester, ['Nothing']); // body concerns
   await _answer(tester, ['Wavy']); // hair type
@@ -114,6 +129,7 @@ void main() {
     );
 
     await _answer(tester, ['No']); // pregnancy
+    await _answer(tester, ['None of these']); // diagnoses
     await _answer(tester, ['No']); // medications
     await _answer(tester, ['Lanolin']); // allergies
     await _answer(tester, ['None of these']); // warning signs
@@ -138,12 +154,14 @@ void main() {
     expect(find.text('A few sensitive questions'), findsNothing);
 
     await _tap(tester, find.text("I'd rather not answer")); // pregnancy
+    await _answer(tester, ['Psoriasis']); // diagnoses
     await _answer(tester, ['No']); // medications
     await _answer(tester, ['None']); // allergies
     await _answer(tester, ['None of these']); // warning signs
 
     final sent = api.savedQuizAnswers.single;
     expect(sent.declined, contains('pregnancy'));
+    expect(sent.of('diagnosed_conditions'), ['psoriasis']);
     expect(sent.chosen.keys, isNot(contains('pregnancy')));
   });
 
@@ -152,7 +170,9 @@ void main() {
     final api = await _openQuiz(tester);
     await _answerCore(tester);
     await _tap(tester, find.text('Skip this section'));
-    await _answer(tester, ['A mole that changes shape or colour']);
+    await _answer(tester, [
+      'A new mole, or one that changes shape, colour or size, itches or bleeds',
+    ]);
 
     expect(find.text('Please show this to a doctor'), findsOneWidget);
     expect(api.savedQuizAnswers, isEmpty);
@@ -171,7 +191,8 @@ void main() {
     final next = find.widgetWithText(FilledButton, 'Next');
     expect(tester.widget<FilledButton>(next).onPressed, isNull);
 
-    await _answer(tester, ['Normal, comfortable']);
+    await _answer(tester, ['Comfortable: neither tight nor shiny']);
+    await _answer(tester, ['Almost never']);
     await _answer(tester, ['Almost never']);
 
     await _tap(tester, find.text('Redness'));
@@ -225,7 +246,7 @@ void main() {
           ...quizQuestions.where((q) => !q.sensitive && q.stored),
           ...quizQuestions.where((q) => q.sensitive),
           ...quizQuestions.where((q) => !q.stored),
-        ];
+        ].where((q) => q.asked);
         for (final q in order) {
           collect();
           if (q.sensitive && !api.healthConsent) {
@@ -242,4 +263,39 @@ void main() {
       },
     );
   }
+
+  testWidgets('at most 3 concerns can be picked', (tester) async {
+    await _openQuiz(tester);
+    await _answer(tester, ['Comfortable: neither tight nor shiny']);
+    await _answer(tester, ['Almost never']);
+    await _answer(tester, ['Almost never']);
+
+    expect(find.text('Choose up to 3'), findsOneWidget);
+    for (final o in [
+      'Redness',
+      'Enlarged pores',
+      'Fine lines',
+      'Dryness, tightness',
+    ]) {
+      await _tap(tester, find.text(o));
+    }
+    final selected = tester
+        .widgetList<Semantics>(find.byType(Semantics))
+        .where((s) => s.properties.selected == true)
+        .length;
+    expect(selected, 3);
+  });
+
+  testWidgets('swelling adds the emergency line to the doctor screen', (
+    tester,
+  ) async {
+    await _openQuiz(tester);
+    await _answerCore(tester);
+    await _tap(tester, find.text('Skip this section'));
+    await _answer(tester, [
+      'Swelling of the face, eyelids or lips after a product',
+    ]);
+    expect(find.text('Please show this to a doctor'), findsOneWidget);
+    expect(find.byKey(const ValueKey('red-flag-swelling')), findsOneWidget);
+  });
 }

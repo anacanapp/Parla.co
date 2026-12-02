@@ -189,6 +189,14 @@
     }
   },
   "quizMultipleHint": "You can choose several",
+  "quizMaxHint": "Choose up to {count}",
+  "@quizMaxHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "quizNext": "Next",
   "quizBack": "Back",
   "quizDecline": "I'd rather not answer",
@@ -201,6 +209,7 @@
   "redFlagTitle": "Please show this to a doctor",
   "redFlagBody": "The sign you noted may need a doctor's examination. Parla does not diagnose and does not replace a doctor. We recommend seeing a dermatologist.",
   "redFlagOk": "I understand",
+  "redFlagSwelling": "If breathing gets difficult or the swelling grows quickly, call emergency services right away.",
   "resultTitle": "Your routine is ready",
   "resultSkin": "Skin",
   "resultHair": "Hair",
@@ -228,6 +237,10 @@
   "homeQuizTitle": "Let's personalise your routine",
   "homeQuizBody": "A 3-minute quiz and your routine adapts to you.",
   "homeQuizStart": "Start the quiz",
+  "homeQuizNewTitle": "4 new questions in the quiz",
+  "homeQuizNewBody": "About flushing, marks and how your skin reacts to the sun. It takes a minute and fine-tunes your routine.",
+  "homeQuizNewStart": "Answer",
+  "homeQuizNewLater": "Later",
   "error_consent_health_required": "These answers need the health consent.",
   "privacyTitle": "Privacy centre",
   "privacyIntro": "Your data, your choices. Every right is one tap away.",
