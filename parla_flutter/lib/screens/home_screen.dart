@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 import 'package:parla_shared/parla_shared.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../consent/consent_refresh.dart';
 import '../discover/banner_strip.dart';
@@ -40,6 +41,10 @@ class _HomeScreenState extends State<HomeScreen> {
   QuizAnswers? _answers;
   bool _loaded = false;
 
+  /// The user closed the "new quiz questions" card.
+  bool _newQuestionsDismissed = false;
+  static const _newQuestionsKey = 'parla.quiz.derm1.card_dismissed';
+
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
@@ -48,7 +53,41 @@ class _HomeScreenState extends State<HomeScreen> {
       _controller = HomeController(now: scope.clock(), habits: scope.habits);
       scope.attachAccount();
       _loadAnswers();
+      _loadNewQuestionsDismissed();
     }
+  }
+
+  Future<void> _loadNewQuestionsDismissed() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final dismissed = prefs.getBool(_newQuestionsKey) ?? false;
+      if (mounted && dismissed) {
+        setState(() => _newQuestionsDismissed = true);
+      }
+    } on Object {
+      // Shown again next time; nothing is lost.
+    }
+  }
+
+  Future<void> _dismissNewQuestions() async {
+    setState(() => _newQuestionsDismissed = true);
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setBool(_newQuestionsKey, true);
+    } on Object {
+      // Closed for this visit only.
+    }
+  }
+
+  /// Took the quiz before the questions added in the current set.
+  bool get _missesNewQuestions {
+    final a = _answers;
+    if (a == null) return false;
+    // Health answers come back only with the consent, so only the other
+    // new questions decide.
+    return quizQuestionsAddedInDerm1
+        .where((id) => !(quizQuestion(id)?.sensitive ?? true))
+        .any((id) => !a.answered(id));
   }
 
   Future<void> _loadAnswers() async {
@@ -89,6 +128,10 @@ class _HomeScreenState extends State<HomeScreen> {
           plan: _answers == null ? defaultRoutinePlan : planRoutine(_answers!),
           showQuizPrompt: _loaded && _answers == null,
           onQuiz: () => context.go(Routes.quiz),
+          showNewQuestions:
+              _loaded && !_newQuestionsDismissed && _missesNewQuestions,
+          onNewQuestions: () => context.go(Routes.quizNew),
+          onDismissNewQuestions: _dismissNewQuestions,
           onAnswersSaved: _loadAnswers,
         ),
       ),
@@ -103,6 +146,9 @@ class _HomeBody extends StatelessWidget {
     required this.plan,
     required this.showQuizPrompt,
     required this.onQuiz,
+    required this.showNewQuestions,
+    required this.onNewQuestions,
+    required this.onDismissNewQuestions,
     required this.onAnswersSaved,
   });
 
@@ -111,6 +157,9 @@ class _HomeBody extends StatelessWidget {
   final RoutinePlan plan;
   final bool showQuizPrompt;
   final VoidCallback onQuiz;
+  final bool showNewQuestions;
+  final VoidCallback onNewQuestions;
+  final VoidCallback onDismissNewQuestions;
   final VoidCallback onAnswersSaved;
 
   @override
@@ -290,6 +339,13 @@ class _HomeBody extends StatelessWidget {
             ),
             if (showQuizPrompt) ...[
               _QuizPromptCard(onStart: onQuiz),
+              const SizedBox(height: 12),
+            ],
+            if (showNewQuestions) ...[
+              _NewQuestionsCard(
+                onStart: onNewQuestions,
+                onLater: onDismissNewQuestions,
+              ),
               const SizedBox(height: 12),
             ],
             if (progress.allDone) ...[
@@ -884,6 +940,56 @@ class _QuizPromptCard extends StatelessWidget {
             ),
             onPressed: onStart,
             child: Text(l10n.homeQuizStart),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Offers the questions added to the quiz to people who took it before.
+class _NewQuestionsCard extends StatelessWidget {
+  const _NewQuestionsCard({required this.onStart, required this.onLater});
+
+  final VoidCallback onStart;
+  final VoidCallback onLater;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final text = Theme.of(context).textTheme;
+    return SmokyGlass(
+      tint: SmokyTint.coral,
+      padding: const EdgeInsets.all(20),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            l10n.homeQuizNewTitle,
+            style: text.titleLarge?.copyWith(color: Warm.onCard),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            l10n.homeQuizNewBody,
+            style: text.bodyMedium?.copyWith(color: Warm.onCardSoft),
+          ),
+          const SizedBox(height: 16),
+          FilledButton(
+            key: const ValueKey('home-quiz-new-start'),
+            style: FilledButton.styleFrom(
+              backgroundColor: Warm.black,
+              foregroundColor: Warm.onBlack,
+            ),
+            onPressed: onStart,
+            child: Text(l10n.homeQuizNewStart),
+          ),
+          TextButton(
+            key: const ValueKey('home-quiz-new-later'),
+            onPressed: onLater,
+            child: Text(
+              l10n.homeQuizNewLater,
+              style: TextStyle(color: Warm.onCard),
+            ),
           ),
         ],
       ),

@@ -322,6 +322,11 @@ class AppLocalizationsTk extends AppLocalizations {
   String get quizMultipleHint => 'Birnäçesini saýlap bilersiňiz';
 
   @override
+  String quizMaxHint(int count) {
+    return 'Iň köp $count sanysyny saýlaň';
+  }
+
+  @override
   String get quizNext => 'Indiki';
 
   @override
@@ -358,6 +363,10 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get redFlagOk => 'Düşündim';
+
+  @override
+  String get redFlagSwelling =>
+      'Dem almak kynlaşsa ýa-da çişme çalt artsa, derrew tiz kömege jaň ediň.';
 
   @override
   String get resultTitle => 'Tertibiňiz taýýar';
@@ -438,6 +447,19 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get homeQuizStart => 'Teste başla';
+
+  @override
+  String get homeQuizNewTitle => 'Teste 4 sany täze sorag goşuldy';
+
+  @override
+  String get homeQuizNewBody =>
+      'Gyzarma, tegmil galmaga meýil we güne täsir barada. 1 minut alýar we tertibiňizi takyklaýar.';
+
+  @override
+  String get homeQuizNewStart => 'Jogap ber';
+
+  @override
+  String get homeQuizNewLater => 'Soňrak';
 
   @override
   String get error_consent_health_required =>

@@ -79,12 +79,16 @@ void main() {
     });
   });
 
-  test('the sheet questions are all there, with why we ask', () {
+  test('the v2 questions are all there, with why we ask', () {
     expect(quizQuestions.map((q) => q.id), [
       'skin_type',
       'sensitivity',
+      'flushing',
       'concerns',
+      'marks_tendency',
+      'sun_reaction',
       'pregnancy',
+      'diagnosed_conditions',
       'medications',
       'allergies',
       'sun_exposure',
@@ -102,16 +106,89 @@ void main() {
       'hair_treated',
       'warning_signs',
     ]);
+    expect(quizContentVersion, 'quiz-2026-12-derm1');
     // The age comes from the birth year; under 18 cannot sign up.
     expect(quizQuestion('age_range'), isNull);
-    for (final q in quizQuestions.where((q) => q.id != 'warning_signs')) {
+    for (final q in quizQuestions.where(
+      (q) => q.asked && q.id != 'warning_signs',
+    )) {
       for (final language in supportedLanguages) {
         expect(q.why[language], isNotEmpty, reason: '${q.id} $language');
       }
     }
     expect(
       [for (final q in quizQuestions.where((q) => q.sensitive)) q.id],
-      ['pregnancy', 'medications', 'allergies'],
+      ['pregnancy', 'diagnosed_conditions', 'medications', 'allergies'],
     );
+    for (final id in quizQuestionsAddedInDerm1) {
+      expect(quizQuestion(id), isNotNull, reason: id);
+    }
+  });
+
+  test('older app builds keep working', () {
+    // No longer asked, still accepted and still applied.
+    final fragrance = quizQuestion('fragrance_pref')!;
+    expect(fragrance.asked, isFalse);
+    expect(fragrance.accepts(['avoid']), isTrue);
+    // The limit of 3 is the app's: the server accepts more.
+    final concerns = quizQuestion('concerns')!;
+    expect(concerns.maxChoices, 3);
+    expect(
+      concerns.accepts(['breakouts', 'dark_spots', 'redness', 'pores']),
+      isTrue,
+    );
+    // Every option id the old set had is still there.
+    const old = {
+      'skin_type': ['dry', 'oily', 'combination', 'normal', 'unsure'],
+      'sensitivity': ['often', 'sometimes', 'never'],
+      'concerns': [
+        'breakouts',
+        'dark_spots',
+        'redness',
+        'dryness',
+        'fine_lines',
+        'pores',
+        'none',
+      ],
+      'medications': ['oral_isotretinoin', 'topical_rx', 'none', 'prefer_not'],
+      'allergies': ['fragrance', 'preservatives', 'lanolin', 'none', 'unsure'],
+      'scalp': ['oily', 'dry', 'flaky', 'normal'],
+      'warning_signs': [
+        'changing_mole',
+        'non_healing',
+        'hair_loss',
+        'painful_rash',
+        'none',
+      ],
+    };
+    for (final MapEntry(key: id, value: options) in old.entries) {
+      for (final o in options) {
+        expect(quizQuestion(id)!.option(o), isNotNull, reason: '$id.$o');
+      }
+    }
+  });
+
+  test('none and prefer-not cannot be combined', () {
+    final dx = quizQuestion('diagnosed_conditions')!;
+    expect(dx.accepts(['rosacea', 'psoriasis']), isTrue);
+    expect(dx.accepts(['rosacea', 'none']), isFalse);
+    expect(dx.accepts(['rosacea', 'prefer_not']), isFalse);
+    final scalp = quizQuestion('scalp')!;
+    expect(scalp.accepts(['oily', 'flaky']), isTrue);
+    expect(scalp.accepts(['oily', 'normal']), isFalse);
+  });
+
+  test('the new warning signs send to a doctor', () {
+    for (final id in ['severe_acne', 'swelling']) {
+      expect(
+        hasRedFlag(
+          _answers({
+            'warning_signs': [id],
+          }),
+        ),
+        isTrue,
+        reason: id,
+      );
+    }
   });
 }

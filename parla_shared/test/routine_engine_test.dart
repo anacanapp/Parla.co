@@ -197,4 +197,84 @@ void main() {
     );
     expect(no.preferences, isNot(contains('retinoid_free')));
   });
+
+  group('quiz v2 rules', () {
+    test('flushing often is treated like reactive skin', () {
+      final r = buildRoutine(
+        _a({
+          ..._candidate,
+          'flushing': ['often'],
+        }),
+      );
+      expect(_all(r), isNot(contains('face-vitamin-c')));
+      expect(_all(r), isNot(contains('face-bha-pm')));
+      expect(r.preferences, contains('fragrance_free'));
+    });
+
+    test('rosacea leaves out acids, retinoid and vitamin C', () {
+      final r = buildRoutine(
+        _a({
+          ..._candidate,
+          'concerns': ['fine_lines', 'blackheads'],
+          'diagnosed_conditions': ['rosacea'],
+        }),
+      );
+      for (final s in ['retinoid-pm', 'face-bha-pm', 'face-vitamin-c']) {
+        expect(_all(r), isNot(contains(s)), reason: s);
+      }
+      expect(r.notes.map((n) => n.id), contains('rule-rosacea'));
+    });
+
+    test('eczema gets barrier care and no scrubs', () {
+      final r = buildRoutine(
+        _a({
+          ..._candidate,
+          'diagnosed_conditions': ['atopic_dermatitis'],
+        }),
+      );
+      expect(_all(r), contains('face-barrier-cream-pm'));
+      expect(_all(r), isNot(contains('face-exfoliant-weekly')));
+      expect(r.preferences, contains('fragrance_free'));
+    });
+
+    test('marks, blackheads, ingrown hairs and seborrhoeic dermatitis', () {
+      final r = buildRoutine(
+        _a({
+          ..._candidate,
+          'concerns': ['blackheads'],
+          'marks_tendency': ['yes'],
+          'body_concerns': ['ingrown'],
+          'diagnosed_conditions': ['seborrheic_dermatitis'],
+        }),
+      );
+      for (final s in [
+        'face-azelaic-acid',
+        'face-niacinamide',
+        'face-bha-pm',
+        'body-exfoliant-weekly',
+        'hair-dandruff-shampoo',
+      ]) {
+        expect(_all(r), contains(s), reason: s);
+      }
+    });
+
+    test('other skin tablets leave out the retinoid', () {
+      final r = buildRoutine(
+        _a({
+          ..._candidate,
+          'medications': ['oral_other'],
+        }),
+      );
+      expect(_all(r), isNot(contains('retinoid-pm')));
+    });
+
+    test('an old fragrance answer still turns the filter on', () {
+      final r = buildRoutine(
+        _a({
+          'fragrance_pref': ['avoid'],
+        }),
+      );
+      expect(r.preferences, contains('fragrance_free'));
+    });
+  });
 }

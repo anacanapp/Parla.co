@@ -16,13 +16,12 @@ import 'support/text_sizes.dart';
 
 /// Opens the app as a signed-in user with a profile, so it lands on M-14.
 /// Quiz answers that produce the standard four-step routine.
-const _standardAnswers = QuizAnswers(
-  chosen: {
-    'skin_type': ['oily'],
-    'sensitivity': ['never'],
-    'routine_level': ['standard'],
-  },
-);
+const _standardAnswersChosen = {
+  'skin_type': ['oily'],
+  'sensitivity': ['never'],
+  'routine_level': ['standard'],
+};
+const _standardAnswers = QuizAnswers(chosen: _standardAnswersChosen);
 
 Future<FakeApi> _pumpHome(
   WidgetTester tester, {
@@ -424,6 +423,60 @@ void main() {
           (jsonDecode(sport.data['user-1']!) as Map)['answers'] as Map;
       expect(answers['pregnancy'], 'no');
       expect(answers['pregnancyMonth'], '2026-11');
+    });
+  });
+
+  group('questions added to the quiz', () {
+    testWidgets('someone who took the old quiz answers just the new ones', (
+      tester,
+    ) async {
+      final api = await _pumpHome(tester);
+      final start = find.byKey(const ValueKey('home-quiz-new-start'));
+      expect(start, findsOneWidget);
+
+      await _tap(tester, start);
+      expect(find.text('Question 1 of 4'), findsOneWidget);
+      for (final option in [
+        'Almost never', // flushing
+        'No', // marks
+        'Rarely burns, tans easily', // sun reaction
+      ]) {
+        await _tap(tester, find.text(option));
+        await _tap(tester, find.widgetWithText(FilledButton, 'Next'));
+      }
+      // No health consent: the gate comes before the diagnosis question.
+      await _tap(tester, find.text('Skip this section'));
+
+      final sent = api.savedQuizAnswers.single;
+      expect(sent.chosen.keys.toSet(), {
+        'flushing',
+        'marks_tendency',
+        'sun_reaction',
+      });
+      expect(find.byKey(const ValueKey('home-quiz-new-start')), findsNothing);
+    });
+
+    testWidgets('Later hides the card for good', (tester) async {
+      await _pumpHome(tester);
+      await _tap(tester, find.byKey(const ValueKey('home-quiz-new-later')));
+      expect(find.byKey(const ValueKey('home-quiz-new-start')), findsNothing);
+      final prefs = await SharedPreferences.getInstance();
+      expect(prefs.getBool('parla.quiz.derm1.card_dismissed'), isTrue);
+    });
+
+    testWidgets('no card when the new questions are answered', (tester) async {
+      await _pumpHome(
+        tester,
+        quizAnswers: const QuizAnswers(
+          chosen: {
+            ..._standardAnswersChosen,
+            'flushing': ['never'],
+            'marks_tendency': ['no'],
+            'sun_reaction': ['tans'],
+          },
+        ),
+      );
+      expect(find.byKey(const ValueKey('home-quiz-new-start')), findsNothing);
     });
   });
 }

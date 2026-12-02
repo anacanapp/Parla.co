@@ -19,8 +19,14 @@ enum _Stage { loading, intro, question, healthGate, redFlag, result }
 /// user sees the consent gate (M-11) first and can skip the section.
 /// Warning-sign answers stay on the device; they only decide whether the
 /// "see a doctor" screen (M-12) appears.
+///
+/// With [onlyNew] it asks only the questions added in the current set
+/// ([quizQuestionsAddedInDerm1]) and goes back Home after saving: for
+/// people who took an earlier version of the quiz.
 class QuizScreen extends StatefulWidget {
-  const QuizScreen({super.key});
+  const QuizScreen({super.key, this.onlyNew = false});
+
+  final bool onlyNew;
 
   @override
   State<QuizScreen> createState() => _QuizScreenState();
@@ -35,9 +41,16 @@ class _QuizScreenState extends State<QuizScreen> {
   /// Questions still to be asked, in order. Health questions are removed
   /// when the user skips the section.
   late List<QuizQuestion> _questions = [
-    ...quizQuestions.where((q) => !q.sensitive && q.stored),
-    ...quizQuestions.where((q) => q.sensitive),
-    ...quizQuestions.where((q) => !q.stored),
+    for (final group in [
+      quizQuestions.where((q) => !q.sensitive && q.stored),
+      quizQuestions.where((q) => q.sensitive),
+      quizQuestions.where((q) => !q.stored),
+    ])
+      ...group.where(
+        (q) =>
+            q.asked &&
+            (!widget.onlyNew || quizQuestionsAddedInDerm1.contains(q.id)),
+      ),
   ];
   int _index = 0;
   final Map<String, List<String>> _chosen = {};
@@ -66,6 +79,10 @@ class _QuizScreenState extends State<QuizScreen> {
       _healthConsent = consent;
       _stage = _Stage.intro;
     });
+    if (widget.onlyNew) {
+      _index = -1;
+      _advance();
+    }
   }
 
   String get _language => ParlaScope.of(context).settings.textLanguage;
@@ -90,6 +107,12 @@ class _QuizScreenState extends State<QuizScreen> {
         _selection.remove(option.id);
       } else if (option.exclusive) {
         _selection = {option.id};
+      } else if (q.maxChoices != null &&
+          _selection
+                  .where((id) => !(q.option(id)?.exclusive ?? false))
+                  .length >=
+              q.maxChoices!) {
+        // Already at the limit: the tap does nothing (the hint says why).
       } else {
         _selection
           ..removeWhere((id) => q.option(id)?.exclusive ?? false)
@@ -135,6 +158,10 @@ class _QuizScreenState extends State<QuizScreen> {
       return;
     }
     if (_index == 0) {
+      if (widget.onlyNew) {
+        context.go(Routes.home);
+        return;
+      }
       setState(() => _stage = _Stage.intro);
       return;
     }
@@ -191,7 +218,14 @@ class _QuizScreenState extends State<QuizScreen> {
     setState(() => _busy = true);
     try {
       await ParlaScope.of(context).api.saveQuizAnswers(_answers);
-      if (mounted) setState(() => _stage = _Stage.result);
+      if (!mounted) return;
+      if (widget.onlyNew) {
+        // Only part of the answers is known here: Home shows the routine
+        // built from all of them.
+        context.go(Routes.home);
+      } else {
+        setState(() => _stage = _Stage.result);
+      }
     } on Object catch (error) {
       if (mounted) showError(context, errorMessage(l10n, error));
     } finally {
@@ -277,7 +311,19 @@ class _QuizScreenState extends State<QuizScreen> {
         primaryLabel: l10n.redFlagOk,
         onPrimary: _save,
         busy: _busy,
-        children: [Text(l10n.redFlagBody)],
+        children: [
+          Text(l10n.redFlagBody),
+          if (_answers.has('warning_signs', 'swelling')) ...[
+            const SizedBox(height: 16),
+            Text(
+              l10n.redFlagSwelling,
+              key: const ValueKey('red-flag-swelling'),
+              style: Theme.of(
+                context,
+              ).textTheme.bodyLarge?.copyWith(fontWeight: FontWeight.w700),
+            ),
+          ],
+        ],
       ),
       _Stage.result => _ResultView(
         answers: _answers,
@@ -366,7 +412,9 @@ class _QuestionView extends StatelessWidget {
                   if (question.multiple) ...[
                     const SizedBox(height: 8),
                     Text(
-                      l10n.quizMultipleHint,
+                      question.maxChoices == null
+                          ? l10n.quizMultipleHint
+                          : l10n.quizMaxHint(question.maxChoices!),
                       style: text.bodyMedium?.copyWith(
                         color: ParlaColors.muted,
                       ),

@@ -322,6 +322,11 @@ class AppLocalizationsKa extends AppLocalizations {
   String get quizMultipleHint => 'შეგიძლიათ რამდენიმე აირჩიოთ';
 
   @override
+  String quizMaxHint(int count) {
+    return 'აირჩიეთ არაუმეტეს $count';
+  }
+
+  @override
   String get quizNext => 'შემდეგი';
 
   @override
@@ -359,6 +364,10 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get redFlagOk => 'გასაგებია';
+
+  @override
+  String get redFlagSwelling =>
+      'თუ სუნთქვა გაგიჭირდათ ან შეშუპება სწრაფად მატულობს, დაუყოვნებლივ გამოიძახეთ სასწრაფო დახმარება.';
 
   @override
   String get resultTitle => 'თქვენი რუტინა მზადაა';
@@ -439,6 +448,19 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get homeQuizStart => 'ტესტის დაწყება';
+
+  @override
+  String get homeQuizNewTitle => 'ტესტს 4 ახალი კითხვა დაემატა';
+
+  @override
+  String get homeQuizNewBody =>
+      'გაწითლების, ლაქების წარმოქმნისადმი მიდრეკილებისა და მზეზე რეაქციის შესახებ. 1 წუთი სჭირდება და თქვენს რუტინას დააზუსტებს.';
+
+  @override
+  String get homeQuizNewStart => 'პასუხი';
+
+  @override
+  String get homeQuizNewLater => 'მოგვიანებით';
 
   @override
   String get error_consent_health_required =>
@@ -2142,7 +2164,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get supportSent => 'გაიგზავნა.';
 
   @override
-  String get pushTitle => 'შეტყობინებები';
+  String get pushTitle => 'ნოტიფიკაციები';
 
   @override
   String get pushBody =>

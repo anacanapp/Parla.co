@@ -68,6 +68,9 @@ abstract final class Routes {
   static const consents = '/consents'; // M-08
   static const consentRefresh = '/consents/refresh'; // CON-3
   static const quiz = '/quiz'; // M-09 to M-13
+
+  /// Only the questions added since the user last took the quiz.
+  static const quizNew = '/quiz-new';
   static const home = '/home'; // M-14
   static const habits = '/habits'; // M-17, M-18
   static const reminders = '/habits/reminders'; // Part of M-26
@@ -114,6 +117,10 @@ GoRouter buildRouter() => GoRouter(
       builder: (_, _) => const ConsentRefreshScreen(),
     ),
     _page(path: Routes.quiz, builder: (_, _) => const QuizScreen()),
+    _page(
+      path: Routes.quizNew,
+      builder: (_, _) => const QuizScreen(onlyNew: true),
+    ),
     _page(path: Routes.home, builder: (_, _) => const HomeScreen()),
     _page(path: Routes.habits, builder: (_, _) => const HabitsScreen()),
     _page(
