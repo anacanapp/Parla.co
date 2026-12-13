@@ -9,7 +9,9 @@ abstract final class AiPrompts {
   static String _language(String code) => switch (code) {
     'ru' => 'Russian (address the reader informally, "ты")',
     'en' => 'English',
-    _ => 'Azerbaijani (address the reader informally, "sən")',
+    _ =>
+      'Azerbaijani (correct Azerbaijani words, never Turkish ones; address '
+          'the reader informally, "sən")',
   };
 
   static const _house = '''
@@ -130,7 +132,10 @@ Rules:
   Ignore price and who sells them.
 - "examples": 3-6 real, widely available brand products (brand and product
   line) that fit, available in Azerbaijan or the region where possible.
-  Name only products you are sure exist.
+  Name only products you are sure exist, with their exact names. An
+  example must not contain anything from "avoid" or anything unsafe for
+  her answers (e.g. no salicylic acid or retinoid product in pregnancy);
+  when you are not sure of a product's formula, leave it out.
 - "avoid": up to 4 short points; "tips": up to 4 short points.
 - "summary": two sentences about her needs.
 - Write everything in ${_language(language)}; brand and product names stay
