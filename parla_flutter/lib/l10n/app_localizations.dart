@@ -3975,6 +3975,390 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Dark'**
   String get appearanceDark;
+
+  /// No description provided for @consentAiTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'AI personalisation'**
+  String get consentAiTitle;
+
+  /// No description provided for @aiConsentAgree.
+  ///
+  /// In en, this message translates to:
+  /// **'I agree'**
+  String get aiConsentAgree;
+
+  /// No description provided for @aiConsentLater.
+  ///
+  /// In en, this message translates to:
+  /// **'Not now'**
+  String get aiConsentLater;
+
+  /// No description provided for @aiHealthNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'This needs your health data consent first. You can give it in Privacy.'**
+  String get aiHealthNeeded;
+
+  /// No description provided for @aiOpenPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Open Privacy'**
+  String get aiOpenPrivacy;
+
+  /// No description provided for @aiBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Made with AI'**
+  String get aiBadge;
+
+  /// No description provided for @aiDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'This is general advice and does not replace a doctor or specialist. If you feel pain, redness or discomfort, stop and see a doctor.'**
+  String get aiDisclaimer;
+
+  /// No description provided for @aiWorking.
+  ///
+  /// In en, this message translates to:
+  /// **'Working on it, this can take 20–30 seconds…'**
+  String get aiWorking;
+
+  /// No description provided for @aiChooseAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose an answer for every question.'**
+  String get aiChooseAll;
+
+  /// No description provided for @error_ai_consent_required.
+  ///
+  /// In en, this message translates to:
+  /// **'This needs the health data and AI personalisation consents.'**
+  String get error_ai_consent_required;
+
+  /// No description provided for @error_ai_limit.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'ve reached today\'s limit. Try again tomorrow.'**
+  String get error_ai_limit;
+
+  /// No description provided for @error_ai_unavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'The AI isn\'t answering right now. Try again a little later.'**
+  String get error_ai_unavailable;
+
+  /// No description provided for @error_ai_not_allowed.
+  ///
+  /// In en, this message translates to:
+  /// **'We don\'t build an AI plan with a doctor\'s limit, during pregnancy or after giving birth. The standard plan still follows your answers; agree on workouts with your doctor.'**
+  String get error_ai_not_allowed;
+
+  /// No description provided for @coachRowTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'AI coach: a plan made for you'**
+  String get coachRowTitle;
+
+  /// No description provided for @coachRowActive.
+  ///
+  /// In en, this message translates to:
+  /// **'The AI plan is in use'**
+  String get coachRowActive;
+
+  /// No description provided for @coachTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'AI coach'**
+  String get coachTitle;
+
+  /// No description provided for @coachIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'We add a few questions to your sport answers, and the AI builds a 4-week programme from Parla\'s exercises. You\'ll see it before it starts.'**
+  String get coachIntro;
+
+  /// No description provided for @coachNeedsQuiz.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer the sport questions first, then the AI coach can build your plan.'**
+  String get coachNeedsQuiz;
+
+  /// No description provided for @coachExperience.
+  ///
+  /// In en, this message translates to:
+  /// **'How long have you trained regularly?'**
+  String get coachExperience;
+
+  /// No description provided for @coachExpNone.
+  ///
+  /// In en, this message translates to:
+  /// **'I haven\'t started yet'**
+  String get coachExpNone;
+
+  /// No description provided for @coachExpUnder6m.
+  ///
+  /// In en, this message translates to:
+  /// **'Less than 6 months'**
+  String get coachExpUnder6m;
+
+  /// No description provided for @coachExp6to24m.
+  ///
+  /// In en, this message translates to:
+  /// **'6 months – 2 years'**
+  String get coachExp6to24m;
+
+  /// No description provided for @coachExpOver2y.
+  ///
+  /// In en, this message translates to:
+  /// **'More than 2 years'**
+  String get coachExpOver2y;
+
+  /// No description provided for @coachActivity.
+  ///
+  /// In en, this message translates to:
+  /// **'How active are you during the day?'**
+  String get coachActivity;
+
+  /// No description provided for @coachActLow.
+  ///
+  /// In en, this message translates to:
+  /// **'Low: I sit most of the day'**
+  String get coachActLow;
+
+  /// No description provided for @coachActSome.
+  ///
+  /// In en, this message translates to:
+  /// **'Some: I walk a bit every day'**
+  String get coachActSome;
+
+  /// No description provided for @coachActActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Active: I\'m on my feet or walk a lot'**
+  String get coachActActive;
+
+  /// No description provided for @coachEquipment.
+  ///
+  /// In en, this message translates to:
+  /// **'What do you have at home?'**
+  String get coachEquipment;
+
+  /// No description provided for @coachEqMat.
+  ///
+  /// In en, this message translates to:
+  /// **'A mat'**
+  String get coachEqMat;
+
+  /// No description provided for @coachEqChair.
+  ///
+  /// In en, this message translates to:
+  /// **'A sturdy chair'**
+  String get coachEqChair;
+
+  /// No description provided for @coachEqWall.
+  ///
+  /// In en, this message translates to:
+  /// **'A free wall'**
+  String get coachEqWall;
+
+  /// No description provided for @coachEqDumbbells.
+  ///
+  /// In en, this message translates to:
+  /// **'Light dumbbells'**
+  String get coachEqDumbbells;
+
+  /// No description provided for @coachBuild.
+  ///
+  /// In en, this message translates to:
+  /// **'Build my AI plan'**
+  String get coachBuild;
+
+  /// No description provided for @coachPreviewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your AI plan'**
+  String get coachPreviewTitle;
+
+  /// No description provided for @coachWeek.
+  ///
+  /// In en, this message translates to:
+  /// **'Week {week}'**
+  String coachWeek(int week);
+
+  /// No description provided for @coachNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Coach\'s notes'**
+  String get coachNotes;
+
+  /// No description provided for @coachStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start this plan'**
+  String get coachStart;
+
+  /// No description provided for @coachUseRules.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to the standard plan'**
+  String get coachUseRules;
+
+  /// No description provided for @forYouTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Just for you'**
+  String get forYouTitle;
+
+  /// No description provided for @forYouHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer questions on face, make-up, body, hands and feet, and hair, and get product types and brands that suit you.'**
+  String get forYouHint;
+
+  /// No description provided for @forYouFace.
+  ///
+  /// In en, this message translates to:
+  /// **'Face care'**
+  String get forYouFace;
+
+  /// No description provided for @forYouMakeup.
+  ///
+  /// In en, this message translates to:
+  /// **'Make-up'**
+  String get forYouMakeup;
+
+  /// No description provided for @forYouBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Body'**
+  String get forYouBody;
+
+  /// No description provided for @forYouHandsFeet.
+  ///
+  /// In en, this message translates to:
+  /// **'Hands and feet'**
+  String get forYouHandsFeet;
+
+  /// No description provided for @forYouHair.
+  ///
+  /// In en, this message translates to:
+  /// **'Hair'**
+  String get forYouHair;
+
+  /// No description provided for @forYouGet.
+  ///
+  /// In en, this message translates to:
+  /// **'Get my suggestions'**
+  String get forYouGet;
+
+  /// No description provided for @forYouAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer again'**
+  String get forYouAgain;
+
+  /// No description provided for @forYouSteps.
+  ///
+  /// In en, this message translates to:
+  /// **'Your routine'**
+  String get forYouSteps;
+
+  /// No description provided for @forYouMorning.
+  ///
+  /// In en, this message translates to:
+  /// **'Morning'**
+  String get forYouMorning;
+
+  /// No description provided for @forYouEvening.
+  ///
+  /// In en, this message translates to:
+  /// **'Evening'**
+  String get forYouEvening;
+
+  /// No description provided for @forYouBoth.
+  ///
+  /// In en, this message translates to:
+  /// **'Morning and evening'**
+  String get forYouBoth;
+
+  /// No description provided for @forYouWeekly.
+  ///
+  /// In en, this message translates to:
+  /// **'1–2 times a week'**
+  String get forYouWeekly;
+
+  /// No description provided for @forYouAsNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'As needed'**
+  String get forYouAsNeeded;
+
+  /// No description provided for @forYouAvoid.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave out for now'**
+  String get forYouAvoid;
+
+  /// No description provided for @forYouTips.
+  ///
+  /// In en, this message translates to:
+  /// **'Helpful tips'**
+  String get forYouTips;
+
+  /// No description provided for @forYouCatalog.
+  ///
+  /// In en, this message translates to:
+  /// **'Products on Parla'**
+  String get forYouCatalog;
+
+  /// No description provided for @forYouExamples.
+  ///
+  /// In en, this message translates to:
+  /// **'Brand examples'**
+  String get forYouExamples;
+
+  /// No description provided for @forYouExampleNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Examples named by the AI, not ads. Check the ingredients before you buy.'**
+  String get forYouExampleNote;
+
+  /// No description provided for @forYouCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'Check it'**
+  String get forYouCheck;
+
+  /// No description provided for @forYouDoctorTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'See a doctor first'**
+  String get forYouDoctorTitle;
+
+  /// No description provided for @forYouDoctorBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Because of the signs you chose, we don\'t suggest products. Let a dermatologist or doctor check the cause, then come back.'**
+  String get forYouDoctorBody;
+
+  /// No description provided for @forYouSponsored.
+  ///
+  /// In en, this message translates to:
+  /// **'Ad'**
+  String get forYouSponsored;
+
+  /// No description provided for @forYouPrivacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Only your chosen answers, age range and language go to the AI; not your name, email or account number. Results are kept on this phone only.'**
+  String get forYouPrivacy;
+
+  /// Short label for features made with AI.
+  ///
+  /// In en, this message translates to:
+  /// **'AI'**
+  String get aiShort;
 }
 
 class _AppLocalizationsDelegate

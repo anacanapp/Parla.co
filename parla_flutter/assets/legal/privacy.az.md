@@ -29,7 +29,7 @@ Reqlamentini (GDPR) yüksək standart kimi rəhbər tuturuq.
   razılığınızla, şifrələnmiş şəkildə saxlanılır.
 - Vərdiş qeydləri (su, yuxu, hərəkət, rutin qeydləri) və gündəlik heç vaxt
   serverə göndərilmir; onlar yalnız telefonunuzda qalır.
-- Üç razılıq (sağlamlıq, analitika, marketinq) ayrıdır və hamısı əvvəlcədən
+- Dörd razılıq (sağlamlıq, analitika, marketinq, AI) ayrıdır və hamısı əvvəlcədən
   söndürülüb. Onları istənilən vaxt geri götürə bilərsiniz.
 - Biz fərdi məlumatlarınızı satmırıq və reklamçılara vermirik.
 - Məlumatlarınızı tətbiqdən birbaşa yükləyə və hesabınızı dərhal silə
@@ -153,7 +153,7 @@ qalır. Server jurnalları 30 gün saxlanılır.
 
 ## 6. Razılıqlar
 
-Parla üç ayrı razılıq istəyir. Hamısı əvvəlcədən söndürülüb və heç biri
+Parla dörd ayrı razılıq istəyir. Hamısı əvvəlcədən söndürülüb və heç biri
 tətbiqdən istifadə üçün məcburi deyil. Razılığı yalnız onun cari mətn versiyası
 üçün vermək olar; geri götürmək isə həmişə mümkündür. Razılığın geri
 götürülməsi ondan əvvəlki emalın qanuniliyinə təsir etmir.
@@ -211,6 +211,33 @@ Bu razılıq olduqda və bildirişləri yandırmısınızsa, Parla-nın yenilikl
 haqqında push bildirişləri də ala bilərsiniz (bax: bölmə 12).
 
 **Geri götürdükdə:** sizə marketinq bildirişləri və ya məktubları göndərilmir.
+
+### 6.4. Süni intellekt (AI) ilə fərdiləşdirmə razılığı
+
+Cari mətn (versiya `ai-2026-12-draft1`):
+
+> "İdman sorğusuna və qulluq suallarına (üz, makiyaj, bədən, əl və ayaq,
+> saç) verdiyim cavabların, o cümlədən zədələr və dəri vəziyyəti haqqında
+> cavablarımın, həmçinin yaş aralığımın mənə fərdi məşq planı və məhsul
+> tövsiyələri hazırlamaq üçün süni intellekt xidmətinə (Anacan AI, Amazon
+> Web Services-in Frankfurtdakı serverləri) göndərilməsinə açıq razılıq
+> verirəm. Adım, e-poçtum və hesab identifikatorum göndərilmir. Tövsiyələr
+> məlumat xarakterlidir, həkim və ya mütəxəssis məsləhətini əvəz etmir.
+> Razılığı istənilən vaxt Parametrlər → Məxfilik bölməsində geri götürə
+> bilərəm; bundan sonra heç nə göndərilmir."
+
+Bu razılıq qeydiyyat zamanı soruşulmur: AI məşqçini və ya "Sənə özəl"
+bölməsini ilk dəfə açanda tam mətni ilə ayrıca soruşulur. AI-a yalnız
+seçdiyiniz cavabların kodları, yaş aralığı (məsələn, "25–34") və dil
+göndərilir; ad, e-poçt, hesab identifikatoru və sərbəst mətn göndərilmir.
+Həkim məhdudiyyəti, hamiləlik və ya doğuşdan sonrakı dövr seçilibsə, AI məşq
+planı hazırlanmır; xəbərdarlıq əlaməti seçilibsə, AI-a heç nə göndərilmir və
+həkimə müraciət tövsiyə olunur. "Sənə özəl" nəticələri yalnız telefonunuzda
+saxlanır; AI məşq planı idman məlumatlarınızla birlikdə saxlanır (bax: bölmə
+4.5 və 8).
+
+**Geri götürdükdə:** AI-a heç nə göndərilmir; standart (qaydalara əsaslanan)
+plan və tövsiyələr işləməyə davam edir.
 
 ## 7. Sağlamlıq məlumatlarını necə qoruyuruq
 
@@ -407,6 +434,7 @@ identifikatorlarla yazılır.
 | Təminatçı | Nə üçün | Hansı məlumatlar | Harada |
 | --- | --- | --- | --- |
 | Amazon Web Services (AWS) | server, verilənlər bazası, ehtiyat nüsxələr, şəkillər, açarlar (KMS), sirlər, jurnallar, WAF | serverdəki bütün məlumatlar (sağlamlıq məlumatları şifrələnmiş) | Frankfurt, Almaniya (eu-central-1) |
+| Anacan AI (Amazon Web Services üzərində) | AI məşq planı və məhsul tövsiyələri (yalnız AI razılığı ilə) | seçilmiş cavabların kodları, yaş aralığı, dil | Frankfurt, Almaniya (eu-central-1); model provayderi təsdiqlənəcək |
 | anacan.az poçt xidmətinin təminatçısı | info@anacan.az ünvanından giriş kodlarının göndərilməsi | e-poçt ünvanı, giriş kodu | dəqiqləşdirilməlidir |
 | Google (Firebase Cloud Messaging) | push bildirişləri (yalnız yandırdıqda) | push tokeni, bildirişin mətni | dəqiqləşdirilməlidir |
 | Epoint | ödəniş (tətbiqdaxili satış açıldıqda) | sifariş nömrəsi və məbləğ; kart məlumatlarını siz birbaşa Epoint-ə daxil edirsiniz | Azərbaycan (dəqiqləşdirilməlidir) |

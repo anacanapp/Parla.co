@@ -45,6 +45,11 @@ class SecureHabitStore implements HabitStore {
     this._storage = const FlutterSecureStorage(),
   ]) : _kind = 'journal.';
 
+  /// The last "Sənə özəl" advice of each area (AI results, device only).
+  const SecureHabitStore.forYou([
+    this._storage = const FlutterSecureStorage(),
+  ]) : _kind = 'forYou.';
+
   final FlutterSecureStorage _storage;
 
   /// Distinguishes entries of the same account; every key still starts

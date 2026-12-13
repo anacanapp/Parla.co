@@ -34,7 +34,7 @@ standart sifatida amal qilamiz.
   bilan, shifrlangan holda saqlanadi.
 - Odat yozuvlari (suv, uyqu, harakat, tartib belgilari) va kundalik hech
   qachon serverga yuborilmaydi; ular faqat telefoningizda qoladi.
-- Uchta rozilik (sogʻliq, analitika, marketing) alohida va ularning barchasi
+- Toʻrtta rozilik (sogʻliq, analitika, marketing, AI) alohida va ularning barchasi
   sukut boʻyicha oʻchirilgan. Ularni istalgan vaqtda qaytarib olishingiz
   mumkin.
 - Biz shaxsga doir maʼlumotlaringizni sotmaymiz va reklama beruvchilarga
@@ -166,7 +166,7 @@ sonlar qoladi. Server jurnallari 30 kun saqlanadi.
 
 ## 6. Roziliklar
 
-Parla uchta alohida rozilik soʻraydi. Ularning barchasi sukut boʻyicha
+Parla toʻrtta alohida rozilik soʻraydi. Ularning barchasi sukut boʻyicha
 oʻchirilgan va hech biri ilovadan foydalanish uchun majburiy emas. Rozilikni
 faqat uning joriy matn versiyasi uchun berish mumkin; qaytarib olish esa har
 doim mumkin. Rozilikning qaytarib olinishi undan oldingi qayta ishlashning
@@ -230,6 +230,35 @@ yangiliklari haqida push bildirishnomalar ham olishingiz mumkin (qarang:
 
 **Qaytarib olganingizda:** sizga marketing bildirishnomalari yoki xatlari
 yuborilmaydi.
+
+### 6.4. Sunʼiy intellekt (AI) bilan shaxsiylashtirish roziligi
+
+Joriy matn (versiya `ai-2026-12-draft1`):
+
+> "Sport soʻrovnomasi va parvarish savollariga (yuz, makiyaj, tana, qoʻl
+> va oyoq, soch) bergan javoblarim, jumladan jarohatlar va teri holati
+> haqidagi javoblarim, shuningdek yosh guruhim menga shaxsiy mashgʻulot
+> rejasi va mahsulot tavsiyalarini tayyorlash uchun sunʼiy intellekt
+> xizmatiga (Anacan AI, Amazon Web Services’ning Frankfurtdagi serverlari)
+> yuborilishiga aniq rozilik beraman. Ismim, elektron pochtam va hisob
+> identifikatorim yuborilmaydi. Tavsiyalar maʼlumot uchun boʻlib, shifokor
+> yoki mutaxassis maslahatining oʻrnini bosmaydi. Rozilikni istalgan
+> vaqtda Sozlamalar → Maxfiylik boʻlimida qaytarib olishim mumkin; shundan
+> keyin hech narsa yuborilmaydi."
+
+Bu rozilik roʻyxatdan oʻtishda soʻralmaydi: AI murabbiy yoki "Faqat sen
+uchun" boʻlimini birinchi marta ochganingizda toʻliq matni bilan alohida
+soʻraladi. AI’ga faqat tanlangan javoblar kodlari, yosh oraligʻi (masalan,
+"25–34") va til yuboriladi; ism, elektron pochta, hisob identifikatori va
+erkin matn yuborilmaydi. Shifokor cheklovi, homiladorlik yoki tugʻruqdan
+keyingi davrda AI mashgʻulot rejasi tuzilmaydi; ogohlantiruvchi belgi
+tanlansa, AI’ga hech narsa yuborilmaydi va shifokorga murojaat qilish
+tavsiya etiladi. "Faqat sen uchun" natijalari faqat telefoningizda
+saqlanadi; AI mashgʻulot rejasi sport maʼlumotlaringiz bilan birga saqlanadi
+(qarang: 4.5 va 8-boʻlimlar).
+
+**Qaytarib olganingizda:** AI’ga hech narsa yuborilmaydi; oddiy (qoidalarga
+asoslangan) reja va tavsiyalar ishlashda davom etadi.
 
 ## 7. Sogʻliq maʼlumotlarini qanday himoya qilamiz
 
@@ -439,6 +468,7 @@ audit jurnaliga faqat identifikatorlar bilan yoziladi.
 | Taʼminotchi | Nima uchun | Qanday maʼlumotlar | Qayerda |
 | --- | --- | --- | --- |
 | Amazon Web Services (AWS) | server, maʼlumotlar bazasi, zaxira nusxalar, rasmlar, kalitlar (KMS), maxfiy kalitlar va parollar (sirlar), jurnallar, WAF | serverdagi barcha maʼlumotlar (sogʻliq maʼlumotlari shifrlangan) | Frankfurt, Germaniya (eu-central-1) |
+| Anacan AI (Amazon Web Services asosida) | AI mashgʻulot rejasi va mahsulot tavsiyalari (faqat AI roziligi bilan) | tanlangan javoblar kodlari, yosh oraligʻi, til | Frankfurt, Germaniya (eu-central-1); model provayderi aniqlanadi |
 | anacan.az pochta xizmati taʼminotchisi | info@anacan.az manzilidan kirish kodlarini yuborish | e-pochta manzili, kirish kodi | aniqlashtirilishi kerak |
 | Google (Firebase Cloud Messaging) | push bildirishnomalar (faqat yoqilganda) | push tokeni, bildirishnoma matni | aniqlashtirilishi kerak |
 | Epoint | toʻlov (ilova ichidagi savdo ochilganda) | buyurtma raqami va summa; karta maʼlumotlarini siz bevosita Epoint tizimiga kiritasiz | Ozarbayjon (aniqlashtirilishi kerak) |

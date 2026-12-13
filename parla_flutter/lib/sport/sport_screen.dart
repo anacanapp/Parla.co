@@ -236,6 +236,51 @@ class _EditRow extends StatelessWidget {
   }
 }
 
+/// Opens the AI coach (fitness only); says when its plan is in use.
+class _CoachRow extends StatelessWidget {
+  const _CoachRow({required this.active});
+
+  final bool active;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return GlassRow(
+      key: const ValueKey('sport-coach'),
+      padding: const EdgeInsets.fromLTRB(10, 10, 20, 10),
+      onTap: () => context.go(Routes.aiCoach),
+      child: Row(
+        children: [
+          Container(
+            width: 48,
+            height: 48,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: SportNight.ink,
+            ),
+            alignment: Alignment.center,
+            child: const ParlaIcon(
+              ParlaIconName.sparkle,
+              size: 22,
+              color: Color(0xFFFFCE00),
+            ),
+          ),
+          const SizedBox(width: 14),
+          Expanded(
+            child: RowTexts(
+              title: l10n.coachRowTitle,
+              subtitle: active ? l10n.coachRowActive : l10n.aiBadge,
+            ),
+          ),
+          ExcludeSemantics(
+            child: Icon(Icons.chevron_right, color: SportNight.soft),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 class _PlanView extends StatelessWidget {
   const _PlanView({required this.book, required this.section});
 
@@ -255,6 +300,10 @@ class _PlanView extends StatelessWidget {
       // Owner 2026-11-24: retaking the quiz comes after the workouts.
       const SizedBox(height: 18),
       _EditRow(section: section),
+      if (section == 'fitness') ...[
+        const SizedBox(height: 10),
+        _CoachRow(active: book.coach != null),
+      ],
       const SizedBox(height: 14),
       Text(l10n.sportDraftNote, style: muted),
       const SizedBox(height: 6),

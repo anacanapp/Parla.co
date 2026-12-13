@@ -24,7 +24,10 @@ import '../ui/parla_icons.dart';
 /// checked products; M-22 "nothing found". Searches go through our server,
 /// never straight to Open Beauty Facts.
 class ProductSearchScreen extends StatefulWidget {
-  const ProductSearchScreen({super.key});
+  const ProductSearchScreen({super.key, this.initialQuery});
+
+  /// Searched at once when given.
+  final String? initialQuery;
 
   @override
   State<ProductSearchScreen> createState() => _ProductSearchScreenState();
@@ -47,6 +50,12 @@ class _ProductSearchScreenState extends State<ProductSearchScreen> {
     if (_loadedSuggestions) return;
     _loadedSuggestions = true;
     _loadSuggestions();
+    final q = widget.initialQuery?.trim();
+    if (q != null && q.length >= 2) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) _search(q.length > 100 ? q.substring(0, 100) : q);
+      });
+    }
   }
 
   Future<void> _loadSuggestions() async {

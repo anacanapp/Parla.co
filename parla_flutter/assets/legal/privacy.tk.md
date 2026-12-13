@@ -33,7 +33,7 @@ alýarys.
   razylygyňyz bilen we şifrlenen görnüşde saklanýar.
 - Endik ýazgylary (suw, ukı, hereket, tertip ýazgylary) we gündelik hiç haçan
   serwere iberilmeýär; olar diňe telefonyňyzda galýar.
-- Üç razylyk (saglyk, analitika, marketing) aýratyndyr we olaryň hemmesi
+- Dört razylyk (saglyk, analitika, marketing, AI) aýratyndyr we olaryň hemmesi
   deslapdan öçürilendir. Olary islendik wagt yzyna alyp bilersiňiz.
 - Biz şahsy maglumatlaryňyzy satmaýarys we mahabat berijilere bermeýäris.
 - Maglumatlaryňyzy programmadan göni ýükläp alyp we hasabyňyzy derrew
@@ -159,7 +159,7 @@ saklanmaýar; diňe umumy sanlar galýar. Serwer žurnallary 30 gün saklanýar.
 
 ## 6. Razylyklar
 
-Parla üç aýratyn razylyk soraýar. Olaryň hemmesi deslapdan öçürilendir we
+Parla dört aýratyn razylyk soraýar. Olaryň hemmesi deslapdan öçürilendir we
 hiç biri programmany ulanmak üçin hökmany däldir. Razylygy diňe onuň häzirki
 tekst wersiýasy üçin berip bolýar; yzyna almak bolsa hemişe mümkin. Razylygyň
 yzyna alynmagy ondan öňki işläp taýýarlamagyň kanunylygyna täsir etmeýär.
@@ -218,6 +218,34 @@ Bu razylyk bar bolsa we bildirişleri açan bolsaňyz, Parla-nyň täzelikleri
 barada push bildirişlerini hem alyp bilersiňiz (seret: 12-nji bölüm).
 
 **Yzyna alnanda:** size marketing bildirişleri ýa-da hatlary iberilmeýär.
+
+### 6.4. Emeli aň (AI) bilen şahsylaşdyrmak razylygy
+
+Häzirki tekst (wersiýa `ai-2026-12-draft1`):
+
+> "Sport soragnamasyna we ideg soraglaryna (ýüz, makiýaž, beden, el we
+> aýak, saç) beren jogaplarymyň, şol sanda şikesler we deriniň ýagdaýy
+> barada jogaplarymyň, şeýle hem ýaş toparymyň maňa şahsy türgenleşik
+> meýilnamasyny we önüm maslahatlaryny taýýarlamak üçin emeli aň hyzmatyna
+> (Anacan AI, Amazon Web Services-iň Frankfurtdaky serwerleri)
+> iberilmegine aç-açan razylyk berýärin. Adym, e-poçtam we hasap
+> identifikatorym iberilmeýär. Maslahatlar maglumat häsiýetlidir, lukmanyň
+> ýa-da hünärmeniň maslahatynyň ornuny tutmaýar. Razylygy islendik wagt
+> Sazlamalar → Gizlinlik bölüminde yzyna alyp bilerin; şondan soň hiç zat
+> iberilmeýär."
+
+Bu razylyk hasaba alnanda soralmaýar: AI tälimçini ýa-da "Diňe saňa"
+bölümini ilkinji gezek açanyňyzda doly teksti bilen aýratyn soralýar.
+AI-adiňe saýlanan jogaplaryň kodlary, ýaş aralygy (meselem, "25–34") we dil
+iberilýär; at, e-poçta, hasap belgisi we erkin tekst iberilmeýär. Lukman
+çäklendirmesi, göwrelilik ýa-da çaga dogrulandan soňky döwürde AI
+türgenleşik meýilnamasy düzülmeýär; duýduryş alamaty saýlansa, AI-a hiç zat
+iberilmeýär we lukmana ýüz tutmak maslahat berilýär. "Diňe saňa" netijeleri
+diňe telefonyňyzda saklanýar; AI türgenleşik meýilnamasy sport
+maglumatlaryňyz bilen bilelikde saklanýar (seret: 4.5 we 8-nji bölümler).
+
+**Yzyna alnanda:** AI-a hiç zat iberilmeýär; adaty (düzgünlere esaslanýan)
+meýilnama we maslahatlar işlemegini dowam edýär.
 
 ## 7. Saglyk maglumatlaryny nähili goraýarys
 
@@ -418,6 +446,7 @@ identifikatorlar bilen ýazylýar.
 | Üpjün ediji | Näme üçin | Haýsy maglumatlar | Nirede |
 | --- | --- | --- | --- |
 | Amazon Web Services (AWS) | serwer, maglumatlar binýady, ätiýaçlyk nusgalar, suratlar, açarlar (KMS), gizlin maglumatlar, žurnallar, WAF | serwerdäki ähli maglumatlar (saglyk maglumatlary şifrlenen) | Frankfurt, Germaniýa (eu-central-1) |
+| Anacan AI (Amazon Web Services esasynda) | AI türgenleşik meýilnamasy we önüm maslahatlary (diňe AI razylygy bilen) | saýlanan jogaplaryň kodlary, ýaş aralygy, dil | Frankfurt, Germaniýa (eu-central-1); model üpjünçisi tassyklanar |
 | anacan.az poçta hyzmatynyň üpjün edijisi | info@anacan.az salgysyndan giriş kodlarynyň iberilmegi | e-poçta salgysy, giriş kody | takyklanmaly |
 | Google (Firebase Cloud Messaging) | push bildirişleri (diňe açylan ýagdaýynda) | push tokeni, bildirişiň teksti | takyklanmaly |
 | Epoint | töleg (programmanyň içindäki satuw açylanda) | sargyt belgisi we möçberi; kart maglumatlaryny siz göni Epoint-e girizýärsiňiz | Azerbaýjan (takyklanmaly) |

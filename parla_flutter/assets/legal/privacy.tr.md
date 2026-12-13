@@ -32,7 +32,7 @@ bir standart olarak esas alırız.
   şifrelenmiş olarak saklanır.
 - Alışkanlık kayıtları (su, uyku, hareket, rutin kayıtları) ve günlük hiçbir
   zaman sunucuya gönderilmez; bunlar yalnızca telefonunuzda kalır.
-- Üç rıza (sağlık, analitik, pazarlama) birbirinden ayrıdır ve hepsi
+- Dört rıza (sağlık, analitik, pazarlama, AI) birbirinden ayrıdır ve hepsi
   varsayılan olarak kapalıdır. Bunları istediğiniz zaman geri alabilirsiniz.
 - Kişisel verilerinizi satmayız ve reklamverenlere vermeyiz.
 - Verilerinizi doğrudan uygulamadan indirebilir ve hesabınızı hemen
@@ -158,7 +158,7 @@ günlükleri 30 gün saklanır.
 
 ## 6. Rızalar
 
-Parla üç ayrı rıza ister. Hepsi varsayılan olarak kapalıdır ve hiçbiri
+Parla dört ayrı rıza ister. Hepsi varsayılan olarak kapalıdır ve hiçbiri
 uygulamanın kullanılması için zorunlu değildir. Rıza yalnızca rıza metninin
 güncel sürümü için verilebilir; geri alınması ise her zaman mümkündür.
 Rızanın geri alınması, geri alınmadan önceki işlemenin hukuka uygunluğunu
@@ -217,6 +217,32 @@ Bu rıza mevcutsa ve bildirimleri açtıysanız, Parla'nın yenilikleri hakkınd
 push bildirimleri de alabilirsiniz (bkz. bölüm 12).
 
 **Geri aldığınızda:** size pazarlama bildirimleri veya e-postaları gönderilmez.
+
+### 6.4. Yapay zekâ (AI) ile kişiselleştirme rızası
+
+Güncel metin (sürüm `ai-2026-12-draft1`):
+
+> "Spor anketine ve bakım sorularına (yüz, makyaj, vücut, el ve ayak, saç)
+> verdiğim yanıtların, sakatlıklar ve cilt durumu hakkındaki yanıtlarım
+> dahil, ayrıca yaş aralığımın bana kişisel bir antrenman planı ve ürün
+> önerileri hazırlamak amacıyla yapay zekâ hizmetine (Anacan AI, Amazon
+> Web Services’in Frankfurt’taki sunucuları) gönderilmesine açık rıza
+> veriyorum. Adım, e-postam ve hesap kimliğim gönderilmez. Öneriler bilgi
+> amaçlıdır, doktor veya uzman tavsiyesinin yerini tutmaz. Rızamı
+> istediğim zaman Ayarlar → Gizlilik bölümünden geri alabilirim; bundan
+> sonra hiçbir şey gönderilmez."
+
+Bu rıza kayıt sırasında sorulmaz: AI koçu veya "Sana özel" bölümünü ilk kez
+açtığınızda tam metniyle ayrıca sorulur. AI'a yalnızca seçtiğiniz cevapların
+kodları, yaş aralığınız (örneğin "25–34") ve dil gönderilir; ad, e-posta,
+hesap kimliği ve serbest metin gönderilmez. Doktor kısıtlaması, hamilelik
+veya doğum sonrası dönemde AI antrenman planı hazırlanmaz; bir uyarı
+belirtisi seçilirse AI'a hiçbir şey gönderilmez ve doktora başvurmanız
+önerilir. "Sana özel" sonuçları yalnızca telefonunuzda saklanır; AI
+antrenman planı spor verilerinizle birlikte saklanır (bkz. bölüm 4.5 ve 8).
+
+**Geri aldığınızda:** AI'a hiçbir şey gönderilmez; standart (kurallara
+dayalı) plan ve öneriler çalışmaya devam eder.
 
 ## 7. Sağlık verilerini nasıl koruyoruz
 
@@ -414,6 +440,7 @@ kimliklerle yazılır.
 | Sağlayıcı | Ne için | Hangi veriler | Nerede |
 | --- | --- | --- | --- |
 | Amazon Web Services (AWS) | sunucu, veri tabanı, yedekler, görseller, anahtarlar (KMS), gizli bilgiler, günlükler, WAF | sunucudaki tüm veriler (sağlık verileri şifrelenmiş) | Frankfurt, Almanya (eu-central-1) |
+| Anacan AI (Amazon Web Services üzerinde) | AI antrenman planı ve ürün önerileri (yalnızca AI rızasıyla) | seçilen cevapların kodları, yaş aralığı, dil | Frankfurt, Almanya (eu-central-1); model sağlayıcısı teyit edilecek |
 | anacan.az e-posta hizmetinin sağlayıcısı | info@anacan.az adresinden giriş kodlarının gönderilmesi | e-posta adresi, giriş kodu | netleştirilecek |
 | Google (Firebase Cloud Messaging) | push bildirimleri (yalnızca açıldığında) | push token'ı, bildirimin metni | netleştirilecek |
 | Epoint | ödeme (uygulama içi satış açıldığında) | sipariş numarası ve tutar; kart bilgilerini doğrudan Epoint'e siz girersiniz | Azerbaycan (netleştirilecek) |

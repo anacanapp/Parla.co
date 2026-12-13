@@ -2220,4 +2220,210 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get appearanceDark => 'Garaňky';
+
+  @override
+  String get consentAiTitle => 'AI bilen şahsylaşdyrmak';
+
+  @override
+  String get aiConsentAgree => 'Razy';
+
+  @override
+  String get aiConsentLater => 'Häzir däl';
+
+  @override
+  String get aiHealthNeeded =>
+      'Munuň üçin ilki saglyk maglumatlaryna razylyk gerek. Ony Gizlinlik bölüminde berip bilersiň.';
+
+  @override
+  String get aiOpenPrivacy => 'Gizlinlige geç';
+
+  @override
+  String get aiBadge => 'AI bilen taýýarlandy';
+
+  @override
+  String get aiDisclaimer =>
+      'Bu umumy maslahat, lukmanyň ýa-da hünärmeniň pikiriniň ornuny tutmaýar. Agyry, gyzarma ýa-da oňaýsyzlyk bolsa, dur we lukmana ýüz tut.';
+
+  @override
+  String get aiWorking => 'Taýýarlanýar, 20–30 sekunt alyp biler…';
+
+  @override
+  String get aiChooseAll => 'Her soraga jogap saýla.';
+
+  @override
+  String get error_ai_consent_required =>
+      'Munuň üçin saglyk maglumatlaryna we AI bilen şahsylaşdyrmaga razylyk gerek.';
+
+  @override
+  String get error_ai_limit => 'Şu günki çäge ýetdiň. Ertir täzeden synanyş.';
+
+  @override
+  String get error_ai_unavailable =>
+      'AI häzir jogap bermeýär. Biraz soňra täzeden synanyş.';
+
+  @override
+  String get error_ai_not_allowed =>
+      'Lukman çäklendirmesi, göwrelilik ýa-da çaga dogrulandan soňky döwürde AI meýilnamasyny düzmeýäris. Adaty meýilnama jogaplaryňa laýyk galýar; türgenleşikleri lukmanyň bilen ylalaşyp al.';
+
+  @override
+  String get coachRowTitle => 'AI tälimçi: saňa niýetlenen maksatnama';
+
+  @override
+  String get coachRowActive => 'AI meýilnamasy ulanylýar';
+
+  @override
+  String get coachTitle => 'AI tälimçi';
+
+  @override
+  String get coachIntro =>
+      'Sport jogaplaryňa birnäçe sorag goşýarys, AI bolsa Parla hereketlerinden 4 hepdelik maksatnama düzýär. Başlamazdan öň görersiň.';
+
+  @override
+  String get coachNeedsQuiz =>
+      'Ilki sport soraglaryna jogap ber, soň AI tälimçi maksatnama düzer.';
+
+  @override
+  String get coachExperience => 'Näçe wagtdan bäri yzygiderli türgenleşýärsiň?';
+
+  @override
+  String get coachExpNone => 'Entek başlamadym';
+
+  @override
+  String get coachExpUnder6m => '6 aýdan az';
+
+  @override
+  String get coachExp6to24m => '6 aý – 2 ýyl';
+
+  @override
+  String get coachExpOver2y => '2 ýyldan köp';
+
+  @override
+  String get coachActivity => 'Gün dowamynda näçe hereket edýärsiň?';
+
+  @override
+  String get coachActLow => 'Az: köplenç otyrýaryn';
+
+  @override
+  String get coachActSome => 'Orta: her gün biraz ýöreýärin';
+
+  @override
+  String get coachActActive =>
+      'Köp: aýak üstünde işleýärin ýa-da köp ýöreýärin';
+
+  @override
+  String get coachEquipment => 'Öýde näme bar?';
+
+  @override
+  String get coachEqMat => 'Düşekçe';
+
+  @override
+  String get coachEqChair => 'Berk oturgyç';
+
+  @override
+  String get coachEqWall => 'Boş diwar';
+
+  @override
+  String get coachEqDumbbells => 'Ýeňil gantellar';
+
+  @override
+  String get coachBuild => 'Maksatnamany düz';
+
+  @override
+  String get coachPreviewTitle => 'Seniň AI maksatnamaň';
+
+  @override
+  String coachWeek(int week) {
+    return '$week-nji hepde';
+  }
+
+  @override
+  String get coachNotes => 'Tälimçiniň bellikleri';
+
+  @override
+  String get coachStart => 'Maksatnamany başla';
+
+  @override
+  String get coachUseRules => 'Adaty meýilnama gaýt';
+
+  @override
+  String get forYouTitle => 'Diňe saňa';
+
+  @override
+  String get forYouHint =>
+      'Ýüz, makiýaž, beden, el-aýak we saç baradaky soraglara jogap ber, saňa laýyk önüm görnüşlerini we brendleri hödürläliň.';
+
+  @override
+  String get forYouFace => 'Ýüz idegi';
+
+  @override
+  String get forYouMakeup => 'Makiýaž';
+
+  @override
+  String get forYouBody => 'Beden';
+
+  @override
+  String get forYouHandsFeet => 'El we aýak';
+
+  @override
+  String get forYouHair => 'Saç';
+
+  @override
+  String get forYouGet => 'Hödürlemelerimi al';
+
+  @override
+  String get forYouAgain => 'Täzeden jogap ber';
+
+  @override
+  String get forYouSteps => 'Seniň ideg tertibiň';
+
+  @override
+  String get forYouMorning => 'Irden';
+
+  @override
+  String get forYouEvening => 'Agşam';
+
+  @override
+  String get forYouBoth => 'Irden we agşam';
+
+  @override
+  String get forYouWeekly => 'Hepdede 1–2 gezek';
+
+  @override
+  String get forYouAsNeeded => 'Gerek bolanda';
+
+  @override
+  String get forYouAvoid => 'Häzirlikçe goýup dur';
+
+  @override
+  String get forYouTips => 'Peýdaly maslahatlar';
+
+  @override
+  String get forYouCatalog => 'Parla-daky önümler';
+
+  @override
+  String get forYouExamples => 'Brend mysallary';
+
+  @override
+  String get forYouExampleNote =>
+      'AI-yň mysal hökmünde agzan önümleri, mahabat däl. Satyn almazdan öň düzümini barla.';
+
+  @override
+  String get forYouCheck => 'Düzümini barla';
+
+  @override
+  String get forYouDoctorTitle => 'Ilki lukmana görün';
+
+  @override
+  String get forYouDoctorBody =>
+      'Saýlan alamatlaryň sebäpli önüm hödürlemeýäris. Sebäbini dermatolog ýa-da lukman barlasyn, soň yzyna gel.';
+
+  @override
+  String get forYouSponsored => 'Mahabat';
+
+  @override
+  String get forYouPrivacy =>
+      'AI-a diňe saýlan jogaplaryň, ýaş aralygyň we dil iberilýär; adyň, e-poçtaň we hasap belgiň iberilmeýär. Netijeler diňe şu telefonda saklanýar.';
+
+  @override
+  String get aiShort => 'AI';
 }

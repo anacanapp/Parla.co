@@ -33,7 +33,7 @@ Regulation (GDPR) as a high standard.
   explicit health consent, and only encrypted.
 - Habit logs (water, sleep, movement, routine ticks) and the journal are
   never sent to the server; they stay on your phone only.
-- The three consents (health, analytics, marketing) are separate and all are
+- The four consents (health, analytics, marketing, AI) are separate and all are
   off by default. You can withdraw them at any time.
 - We do not sell your personal data and do not give it to advertisers.
 - You can download your data from the app and delete your account
@@ -157,7 +157,7 @@ kept for 30 days.
 
 ## 6. Consents
 
-Parla asks for three separate consents. All are off by default and none is
+Parla asks for four separate consents. All are off by default and none is
 required to use the app. A consent can be given only for its current text
 version; withdrawing always works. Withdrawing a consent does not affect the
 lawfulness of processing before it.
@@ -214,6 +214,32 @@ receive push notifications about Parla news (see section 12).
 
 **When you withdraw it:** no marketing notifications or emails are sent to
 you.
+
+### 6.4. AI personalisation consent
+
+Current text (version `ai-2026-12-draft1`):
+
+> "I give explicit consent to my answers to the fitness questions and the
+> care questions (face, make-up, body, hands and feet, hair), including my
+> answers about injuries and skin conditions, and my age band being sent
+> to an artificial intelligence service (Anacan AI, Amazon Web Services
+> servers in Frankfurt) to prepare a personal workout plan and product
+> suggestions for me. My name, email and account id are not sent. The
+> suggestions are for information and do not replace advice from a doctor
+> or specialist. I can withdraw consent at any time in Settings → Privacy;
+> nothing is sent after that."
+
+This consent is not asked at sign-up: it is asked separately, with its full
+text, the first time you open the AI coach or "Just for you". Only the codes
+of the answers you choose, your age band (for example "25–34") and the
+language are sent to the AI; no name, email, account id or free text. With a
+doctor's limit, pregnancy or the months after birth no AI workout plan is
+made; if you choose a warning sign nothing is sent to the AI and you are
+advised to see a doctor. "Just for you" results are kept on your phone only;
+the AI workout plan is kept with your fitness data (see sections 4.5 and 8).
+
+**When you withdraw it:** nothing is sent to the AI; the standard,
+rule-based plan and suggestions keep working.
 
 ## 7. How we protect health data
 
@@ -407,6 +433,7 @@ action is recorded in the audit log with ids only.
 | Provider | What for | Which data | Where |
 | --- | --- | --- | --- |
 | Amazon Web Services (AWS) | server, database, backups, images, keys (KMS), secrets, logs, WAF | all data on the server (health data encrypted) | Frankfurt, Germany (eu-central-1) |
+| Anacan AI (on Amazon Web Services) | AI workout plan and product suggestions (only with the AI consent) | codes of the chosen answers, age band, language | Frankfurt, Germany (eu-central-1); model provider to be confirmed |
 | The provider of the anacan.az mailbox | sending sign-in codes from info@anacan.az | email address, sign-in code | to be confirmed |
 | Google (Firebase Cloud Messaging) | push notifications (only if turned on) | push token, notification text | to be confirmed |
 | Epoint | payment (once in-app sales are open) | order number and amount; you enter card details directly with Epoint | Azerbaijan (to be confirmed) |

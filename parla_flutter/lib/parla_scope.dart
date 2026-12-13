@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/widgets.dart';
 import 'package:parla_shared/parla_shared.dart';
 
+import 'ai/for_you_screens.dart';
 import 'habits/habit_tracker.dart';
 import 'discover/saved_recipes.dart';
 import 'reminders/reminder_controller.dart';
@@ -129,6 +130,7 @@ class ParlaScope extends InheritedWidget {
 
   /// Account deletion: deletes the account's on-device data.
   Future<void> eraseAccountData() async {
+    if (api.accountId case final id?) await ForYouStore.erase(id);
     await habits.erase();
     habits.detach();
     await routines.erase();

@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
 import 'package:parla/services/parla_api.dart';
 import 'package:parla_shared/parla_shared.dart';
@@ -347,4 +349,28 @@ class FakeApi implements ParlaApi {
     },
     child: const Text('fake sign in'),
   );
+
+  /// What the fake AI answers (decoded JSON), or the error code it throws.
+  Object? aiCoachAnswer;
+  Object? aiForYouAnswer;
+  String? aiError;
+  final aiCalls = <(String, String)>[];
+
+  @override
+  Future<String> aiCoachPlan(String requestJson, String language) async {
+    aiCalls.add(('coach', requestJson));
+    if (aiError != null) throw ApiError(aiError!);
+    return jsonEncode(aiCoachAnswer);
+  }
+
+  @override
+  Future<String> aiForYou(
+    String section,
+    String answersJson,
+    String language,
+  ) async {
+    aiCalls.add((section, answersJson));
+    if (aiError != null) throw ApiError(aiError!);
+    return jsonEncode(aiForYouAnswer);
+  }
 }

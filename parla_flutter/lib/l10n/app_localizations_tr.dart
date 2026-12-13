@@ -2217,4 +2217,209 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get appearanceDark => 'Koyu';
+
+  @override
+  String get consentAiTitle => 'AI ile kişiselleştirme';
+
+  @override
+  String get aiConsentAgree => 'Kabul ediyorum';
+
+  @override
+  String get aiConsentLater => 'Şimdi değil';
+
+  @override
+  String get aiHealthNeeded =>
+      'Bunun için önce sağlık verileri onayı gerekir. Gizlilik bölümünden verebilirsin.';
+
+  @override
+  String get aiOpenPrivacy => 'Gizliliğe git';
+
+  @override
+  String get aiBadge => 'AI ile hazırlandı';
+
+  @override
+  String get aiDisclaimer =>
+      'Bu genel bir öneridir, doktor ya da uzman görüşünün yerini tutmaz. Ağrı, kızarıklık ya da rahatsızlık olursa dur ve doktora başvur.';
+
+  @override
+  String get aiWorking => 'Hazırlanıyor, 20–30 saniye sürebilir…';
+
+  @override
+  String get aiChooseAll => 'Her soru için bir cevap seç.';
+
+  @override
+  String get error_ai_consent_required =>
+      'Bunun için sağlık verileri ve AI ile kişiselleştirme onayları gerekir.';
+
+  @override
+  String get error_ai_limit => 'Bugünkü sınıra ulaştın. Yarın tekrar dene.';
+
+  @override
+  String get error_ai_unavailable =>
+      'AI şu anda yanıt vermiyor. Biraz sonra tekrar dene.';
+
+  @override
+  String get error_ai_not_allowed =>
+      'Doktor kısıtlaması, hamilelik veya doğum sonrası dönemde AI programı oluşturmuyoruz. Standart plan cevaplarına uygun kalır; antrenmanları doktorunla konuş.';
+
+  @override
+  String get coachRowTitle => 'AI koç: sana özel program';
+
+  @override
+  String get coachRowActive => 'AI planı kullanılıyor';
+
+  @override
+  String get coachTitle => 'AI koç';
+
+  @override
+  String get coachIntro =>
+      'Spor cevaplarına birkaç soru ekliyoruz, AI da Parla hareketlerinden 4 haftalık program hazırlıyor. Başlamadan önce göreceksin.';
+
+  @override
+  String get coachNeedsQuiz =>
+      'Önce spor sorularını cevapla, sonra AI koç programını hazırlasın.';
+
+  @override
+  String get coachExperience => 'Ne zamandır düzenli antrenman yapıyorsun?';
+
+  @override
+  String get coachExpNone => 'Henüz başlamadım';
+
+  @override
+  String get coachExpUnder6m => '6 aydan az';
+
+  @override
+  String get coachExp6to24m => '6 ay – 2 yıl';
+
+  @override
+  String get coachExpOver2y => '2 yıldan fazla';
+
+  @override
+  String get coachActivity => 'Gün içinde ne kadar hareket ediyorsun?';
+
+  @override
+  String get coachActLow => 'Az: çoğunlukla oturuyorum';
+
+  @override
+  String get coachActSome => 'Orta: her gün biraz yürüyorum';
+
+  @override
+  String get coachActActive => 'Çok: ayakta çalışıyorum ya da çok yürüyorum';
+
+  @override
+  String get coachEquipment => 'Evde neler var?';
+
+  @override
+  String get coachEqMat => 'Mat';
+
+  @override
+  String get coachEqChair => 'Sağlam bir sandalye';
+
+  @override
+  String get coachEqWall => 'Boş bir duvar';
+
+  @override
+  String get coachEqDumbbells => 'Hafif dambıllar';
+
+  @override
+  String get coachBuild => 'Programımı hazırla';
+
+  @override
+  String get coachPreviewTitle => 'AI programın';
+
+  @override
+  String coachWeek(int week) {
+    return '$week. hafta';
+  }
+
+  @override
+  String get coachNotes => 'Koçun notları';
+
+  @override
+  String get coachStart => 'Programı başlat';
+
+  @override
+  String get coachUseRules => 'Standart plana dön';
+
+  @override
+  String get forYouTitle => 'Sana özel';
+
+  @override
+  String get forYouHint =>
+      'Yüz, makyaj, vücut, el-ayak ve saç için soruları cevapla, sana uygun ürün türleri ve markalar önerelim.';
+
+  @override
+  String get forYouFace => 'Yüz bakımı';
+
+  @override
+  String get forYouMakeup => 'Makyaj';
+
+  @override
+  String get forYouBody => 'Vücut';
+
+  @override
+  String get forYouHandsFeet => 'El ve ayak';
+
+  @override
+  String get forYouHair => 'Saç';
+
+  @override
+  String get forYouGet => 'Önerilerimi al';
+
+  @override
+  String get forYouAgain => 'Cevapları yenile';
+
+  @override
+  String get forYouSteps => 'Rutinin';
+
+  @override
+  String get forYouMorning => 'Sabah';
+
+  @override
+  String get forYouEvening => 'Akşam';
+
+  @override
+  String get forYouBoth => 'Sabah ve akşam';
+
+  @override
+  String get forYouWeekly => 'Haftada 1–2 kez';
+
+  @override
+  String get forYouAsNeeded => 'Gerektiğinde';
+
+  @override
+  String get forYouAvoid => 'Şimdilik uzak dur';
+
+  @override
+  String get forYouTips => 'Faydalı ipuçları';
+
+  @override
+  String get forYouCatalog => 'Parla\'daki ürünler';
+
+  @override
+  String get forYouExamples => 'Marka örnekleri';
+
+  @override
+  String get forYouExampleNote =>
+      'AI\'ın örnek olarak verdiği ürünlerdir, reklam değildir. Almadan önce içeriğini kontrol et.';
+
+  @override
+  String get forYouCheck => 'İçeriğini kontrol et';
+
+  @override
+  String get forYouDoctorTitle => 'Önce doktora görün';
+
+  @override
+  String get forYouDoctorBody =>
+      'Seçtiğin belirtiler nedeniyle ürün önermiyoruz. Bir dermatolog ya da doktor nedenini kontrol etsin, sonra geri dönebilirsin.';
+
+  @override
+  String get forYouSponsored => 'Reklam';
+
+  @override
+  String get forYouPrivacy =>
+      'AI\'a yalnızca seçtiğin cevaplar, yaş aralığın ve dil gider; adın, e-postan ve hesap numaran gitmez. Sonuçlar yalnızca bu telefonda saklanır.';
+
+  @override
+  String get aiShort => 'AI';
 }
