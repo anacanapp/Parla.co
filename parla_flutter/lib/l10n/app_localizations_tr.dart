@@ -12,7 +12,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get appTitle => 'Parla';
 
   @override
-  String get languageTitle => 'Dili seçin';
+  String get languageTitle => 'Dili seç';
 
   @override
   String get languageName_az => 'Azərbaycanca';
@@ -27,15 +27,15 @@ class AppLocalizationsTr extends AppLocalizations {
   String get continueButton => 'Devam et';
 
   @override
-  String get welcomeTitle => 'Kişisel bakım rehberiniz';
+  String get welcomeTitle => 'Kişisel bakım rehberin';
 
   @override
   String get welcomeBody1 =>
-      'Cildiniz, saçınız ve vücudunuz için uzmanların kontrol ettiği rutinler.';
+      'Cildin, saçın ve vücudun için uzmanların kontrol ettiği rutinler.';
 
   @override
   String get welcomeBody2 =>
-      'Ürünü tarayın ve her içeriğin ne işe yaradığını resmi kaynaklarla görün.';
+      'Ürünü tara ve her içeriğin ne işe yaradığını resmi kaynaklarla gör.';
 
   @override
   String get welcomeBody3 =>
@@ -51,7 +51,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get welcomeSignIn => 'Zaten hesabım var';
 
   @override
-  String get ageTitle => 'Hangi yıl doğdunuz?';
+  String get ageTitle => 'Hangi yıl doğdun?';
 
   @override
   String get ageWhy =>
@@ -61,10 +61,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get ageYearLabel => 'Doğum yılı';
 
   @override
-  String get ageInvalid => '1900 ile bu yıl arasında bir yıl girin.';
+  String get ageInvalid => '1900 ile bu yıl arasında bir yıl gir.';
 
   @override
-  String get ageBirthdayQuestion => 'Bu yıl doğum gününüz geçti mi?';
+  String get ageBirthdayQuestion => 'Bu yıl doğum günün geçti mi?';
 
   @override
   String get yes => 'Evet';
@@ -77,31 +77,31 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get underageBody =>
-      'Parla yalnızca 18 yaş ve üzeri kişiler tarafından kullanılabilir. Girdiğiniz hiçbir bilgi saklanmadı.';
+      'Parla yalnızca 18 yaş ve üzeri kişiler tarafından kullanılabilir. Girdiğin hiçbir bilgi saklanmadı.';
 
   @override
   String get close => 'Kapat';
 
   @override
-  String get signInTitle => 'Giriş yapın veya hesap oluşturun';
+  String get signInTitle => 'Giriş yap veya hesap oluştur';
 
   @override
   String get signInBody =>
-      'E-postanıza tek kullanımlık bir kod göndereceğiz. Şifre gerekmez.';
+      'E-postana tek kullanımlık bir kod göndereceğiz. Şifre gerekmez.';
 
   @override
-  String get signInFailed => 'Giriş yapılamadı. Tekrar deneyin.';
+  String get signInFailed => 'Giriş yapılamadı. Tekrar dene.';
 
   @override
   String get signInLegalNote =>
-      'Hesap oluşturarak Kullanım koşullarını kabul etmiş olursunuz. Verilerinizin nasıl işlendiği Gizlilik politikasında açıklanır.';
+      'Hesap oluşturarak Kullanım koşullarını kabul etmiş olursun. Verilerinin nasıl işlendiği Gizlilik politikasında açıklanır.';
 
   @override
-  String get countryTitle => 'Nerede yaşıyorsunuz?';
+  String get countryTitle => 'Nerede yaşıyorsun?';
 
   @override
   String get countryWhy =>
-      'Verileriniz ülkenizin bölgesinde saklanır. Parla önce Azerbaycan\'da açılıyor.';
+      'Verilerin ülkenin bölgesinde saklanır. Parla önce Azerbaycan\'da açılıyor.';
 
   @override
   String get countryComingSoon => 'Yakında';
@@ -119,11 +119,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get countryName_UZ => 'Özbekistan';
 
   @override
-  String get consentTitle => 'Tercihleriniz';
+  String get consentTitle => 'Tercihlerin';
 
   @override
   String get consentIntro =>
-      'Her onay ayrıdır ve varsayılan olarak kapalıdır. Uygulama onlar olmadan da çalışır. Bunları istediğiniz zaman Ayarlar → Gizlilik bölümünden değiştirebilirsiniz.';
+      'Her onay ayrıdır ve varsayılan olarak kapalıdır. Uygulama onlar olmadan da çalışır. Bunları istediğin zaman Ayarlar → Gizlilik bölümünden değiştirebilirsin.';
 
   @override
   String get consentHealthTitle => 'Sağlıkla ilgili yanıtlar';
@@ -151,17 +151,17 @@ class AppLocalizationsTr extends AppLocalizations {
       'Ürün arama ve tarama bir sonraki sürümde eklenecek.';
 
   @override
-  String get errorGeneric => 'Bir hata oluştu. Tekrar deneyin.';
+  String get errorGeneric => 'Bir hata oluştu. Tekrar dene.';
 
   @override
   String get error_age_minor =>
       'Parla yalnızca 18 yaş ve üzeri kişiler tarafından kullanılabilir.';
 
   @override
-  String get error_age_needs_confirmation => 'Doğum günü sorusunu yanıtlayın.';
+  String get error_age_needs_confirmation => 'Doğum günü sorusunu yanıtla.';
 
   @override
-  String get error_age_invalid => 'Geçerli bir doğum yılı girin.';
+  String get error_age_invalid => 'Geçerli bir doğum yılı gir.';
 
   @override
   String get error_country_closed => 'Parla bu ülkede henüz açılmadı.';
@@ -170,11 +170,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get error_language_unsupported => 'Bu dil henüz desteklenmiyor.';
 
   @override
-  String get error_profile_exists => 'Profiliniz zaten var.';
+  String get error_profile_exists => 'Profilin zaten var.';
 
   @override
   String get error_consent_outdated_version =>
-      'Onay metni değişti. Lütfen tekrar gözden geçirin.';
+      'Onay metni değişti. Lütfen tekrar gözden geçir.';
 
   @override
   String get homeGreetingMorning => 'Günaydın!';
@@ -304,7 +304,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get quizIntroBody =>
-      'Cildiniz, saçınız ve günlük ritminiz hakkında birkaç soru. Yaklaşık 3 dakika sürer.';
+      'Cildin, saçın ve günlük ritmin hakkında birkaç soru. Yaklaşık 3 dakika sürer.';
 
   @override
   String get quizStart => 'Başlayalım';
@@ -318,11 +318,11 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get quizMultipleHint => 'Birden fazla seçebilirsiniz';
+  String get quizMultipleHint => 'Birden fazla seçebilirsin';
 
   @override
   String quizMaxHint(int count) {
-    return 'En fazla $count seçin';
+    return 'En fazla $count seç';
   }
 
   @override
@@ -342,7 +342,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get healthGateBody =>
-      'Sonraki sorular cilt teşhisleri, alerjiler, hamilelik ve ilaçlarla ilgili. Rutininizi güvenli hale getirmeye yardımcı olurlar. Yanıtlarınız şifrelenir ve yalnızca onayınızla saklanır.';
+      'Sonraki sorular cilt teşhisleri, alerjiler, hamilelik ve ilaçlarla ilgili. Rutinini güvenli hale getirmeye yardımcı olurlar. Yanıtların şifrelenir ve yalnızca onayınla saklanır.';
 
   @override
   String get healthGateAgree => 'Onaylıyorum, devam et';
@@ -352,24 +352,24 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get healthGateSkipNote =>
-      'Atlarsanız rutininiz daha temkinli oluşturulur.';
+      'Atlarsan rutinin daha temkinli oluşturulur.';
 
   @override
-  String get redFlagTitle => 'Bunu bir doktora gösterin';
+  String get redFlagTitle => 'Bunu bir doktora göster';
 
   @override
   String get redFlagBody =>
-      'Belirttiğiniz belirti doktor muayenesi gerektirebilir. Parla teşhis koymaz ve doktorun yerini tutmaz. Bir dermatoloğa başvurmanızı öneririz.';
+      'Belirttiğin belirti doktor muayenesi gerektirebilir. Parla teşhis koymaz ve doktorun yerini tutmaz. Bir dermatoloğa başvurmanı öneririz.';
 
   @override
   String get redFlagOk => 'Anladım';
 
   @override
   String get redFlagSwelling =>
-      'Nefes almak zorlaşırsa veya şişlik hızla artarsa hemen acil yardımı arayın.';
+      'Nefes almak zorlaşırsa veya şişlik hızla artarsa hemen acil yardımı ara.';
 
   @override
-  String get resultTitle => 'Rutininiz hazır';
+  String get resultTitle => 'Rutinin hazır';
 
   @override
   String get resultSkin => 'Cilt';
@@ -439,10 +439,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get homeLater => 'Devamı';
 
   @override
-  String get homeQuizTitle => 'Rutininizi kişiselleştirelim';
+  String get homeQuizTitle => 'Rutinini kişiselleştirelim';
 
   @override
-  String get homeQuizBody => '3 dakikalık test — ve rutin size uyum sağlar.';
+  String get homeQuizBody => '3 dakikalık test — ve rutin sana uyum sağlar.';
 
   @override
   String get homeQuizStart => 'Teste başla';
@@ -452,7 +452,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get homeQuizNewBody =>
-      'Kızarma, leke eğilimi ve güneşe tepki hakkında. 1 dakika sürer ve rutininizi netleştirir.';
+      'Kızarma, leke eğilimi ve güneşe tepki hakkında. 1 dakika sürer ve rutinini netleştirir.';
 
   @override
   String get homeQuizNewStart => 'Yanıtla';
@@ -493,12 +493,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get privacyConsentsTitle => 'Onaylar';
 
   @override
-  String get privacyHealthWithdrawTitle =>
-      'Sağlık onayını geri çekiyor musunuz?';
+  String get privacyHealthWithdrawTitle => 'Sağlık onayını geri çekiyor musun?';
 
   @override
   String get privacyHealthWithdrawBody =>
-      'Sağlık yanıtlarınız ve kendi rutinlerinizin sunucudaki kopyası hemen silinecek, rutininiz daha temkinli oluşturulacak. Kendi rutinleriniz bu telefonda kalır. Onayı daha sonra yeniden verebilirsiniz.';
+      'Sağlık yanıtların ve kendi rutinlerinin sunucudaki kopyası hemen silinecek, rutinin daha temkinli oluşturulacak. Kendi rutinlerin bu telefonda kalır. Onayı daha sonra yeniden verebilirsin.';
 
   @override
   String get privacyWithdraw => 'Geri çek ve sil';
@@ -511,7 +510,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get privacyExportBody =>
-      'Parla\'nın sizinle ilgili sakladığı her şey, ayrıca bu telefondaki alışkanlık kayıtları, kendi rutinleriniz ve günlüğünüz, tek bir dosyada. Dosya şimdi oluşturulur ve sunucularımızda saklanmaz.';
+      'Parla\'nın seninle ilgili sakladığı her şey, ayrıca bu telefondaki alışkanlık kayıtları, kendi rutinlerin ve günlüğün, tek bir dosyada. Dosya şimdi oluşturulur ve sunucularımızda saklanmaz.';
 
   @override
   String get privacyExportButton => 'Dosya oluştur';
@@ -526,22 +525,22 @@ class AppLocalizationsTr extends AppLocalizations {
   String get privacyDeleteTitle => 'Hesabı sil';
 
   @override
-  String get deleteTitle => 'Hesabınız silinsin mi?';
+  String get deleteTitle => 'Hesabın silinsin mi?';
 
   @override
   String get deleteWhatGoes =>
-      'Hemen silinir: profiliniz, test ve sağlık yanıtlarınız, sunucuda saklanan kendi rutinleriniz, alışveriş listeniz, spor ve tabak kayıtlarınız (şifreleme anahtarıyla birlikte), destek yazışmalarınız ve giriş hesabınız. Bu telefondaki alışkanlık kayıtları, günlük ve kaydedilen tarifler de silinir.';
+      'Hemen silinir: profilin, test ve sağlık yanıtların, sunucuda saklanan kendi rutinlerin, alışveriş listen, spor ve tabak kayıtların (şifreleme anahtarıyla birlikte), destek yazışmaların ve giriş hesabın. Bu telefondaki alışkanlık kayıtları, günlük ve kaydedilen tarifler de silinir.';
 
   @override
   String get deleteWhatStays =>
-      'E-postanız olmadan ve hesabınızla bağlantısı olmadan kalır: kanıt olarak onay geçmişi (3 yıl) ve güvenlik kayıtları (1 yıl), muhasebe için ise siparişleriniz (varsa).';
+      'E-postan olmadan ve hesabınla bağlantısı olmadan kalır: kanıt olarak onay geçmişi (3 yıl) ve güvenlik kayıtları (1 yıl), muhasebe için ise siparişlerin (varsa).';
 
   @override
   String get deleteExportFirst => 'Önce verilerimi indir';
 
   @override
   String deleteConfirmLabel(String word) {
-    return 'Onaylamak için $word yazın';
+    return 'Onaylamak için $word yaz';
   }
 
   @override
@@ -551,11 +550,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get deleteButton => 'Hesabımı sil';
 
   @override
-  String get deletedTitle => 'Hesabınız silindi';
+  String get deletedTitle => 'Hesabın silindi';
 
   @override
   String get deletedBody =>
-      'Bizimle olduğunuz için teşekkür ederiz. Her zaman geri dönebilirsiniz.';
+      'Bizimle olduğun için teşekkür ederiz. Her zaman geri dönebilirsin.';
 
   @override
   String get legalTitle => 'Yasal belgeler';
@@ -565,7 +564,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get legalMedicalBody =>
-      'Parla bir bakım rehberidir. Teşhis koymaz, tedavi etmez ve doktorun yerini tutmaz. Cilt hastalıkları veya endişe verici belirtiler için bir dermatoloğa başvurun.';
+      'Parla bir bakım rehberidir. Teşhis koymaz, tedavi etmez ve doktorun yerini tutmaz. Cilt hastalıkları veya endişe verici belirtiler için bir dermatoloğa başvur.';
 
   @override
   String get legalPolicyTitle => 'Gizlilik politikası ve kullanım koşulları';
@@ -587,10 +586,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get habitEdit => 'Değiştir';
 
   @override
-  String get habitSleepSheetTitle => 'Dün gece ne kadar uyudunuz?';
+  String get habitSleepSheetTitle => 'Dün gece ne kadar uyudun?';
 
   @override
-  String get habitMoveSheetTitle => 'Bugün ne kadar hareket ettiniz?';
+  String get habitMoveSheetTitle => 'Bugün ne kadar hareket ettin?';
 
   @override
   String habitSleepHours(String hours) {
@@ -618,7 +617,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get habitsScreenTitle => 'Rutin';
 
   @override
-  String get habitsScreenIntro => 'Küçük adımlar, kendi temponuzda.';
+  String get habitsScreenIntro => 'Küçük adımlar, kendi temponda.';
 
   @override
   String get habitsToday => 'Bugün';
@@ -627,7 +626,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get habitsWeekTitle => 'Son 7 gün';
 
   @override
-  String get habitsWeekCare => 'Rutininize zaman ayırdığınız günler';
+  String get habitsWeekCare => 'Rutinine zaman ayırdığın günler';
 
   @override
   String habitsWeekCareValue(int days) {
@@ -654,14 +653,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get habitsPrivacyNote =>
-      'Alışkanlık kayıtlarınız yalnızca bu telefonda saklanır ve sunucuya gönderilmez. 90 günden eski kayıtlar otomatik olarak silinir.';
+      'Alışkanlık kayıtların yalnızca bu telefonda saklanır ve sunucuya gönderilmez. 90 günden eski kayıtlar otomatik olarak silinir.';
 
   @override
   String get privacyHabitsTitle => 'Bu telefondaki alışkanlık kayıtları';
 
   @override
   String get privacyHabitsBody =>
-      'Su, uyku, hareket ve rutin kayıtları yalnızca bu telefonda saklanır. Bunları istediğiniz zaman silebilirsiniz.';
+      'Su, uyku, hareket ve rutin kayıtları yalnızca bu telefonda saklanır. Bunları istediğin zaman silebilirsin.';
 
   @override
   String get privacyHabitsDelete => 'Kayıtları sil';
@@ -671,7 +670,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get privacyHabitsDeleteBody =>
-      'Bu telefondaki tüm su, uyku, hareket ve rutin kayıtlarınız silinecek. Bu işlem geri alınamaz.';
+      'Bu telefondaki tüm su, uyku, hareket ve rutin kayıtların silinecek. Bu işlem geri alınamaz.';
 
   @override
   String get privacyHabitsDeleted => 'Alışkanlık kayıtları silindi.';
@@ -681,7 +680,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get remindersIntro =>
-      'Bildirimleri telefonunuz kendisi gösterir, sunucuya hiçbir şey gönderilmez. İstediğiniz zaman kapatabilirsiniz.';
+      'Bildirimleri telefonun kendisi gösterir, sunucuya hiçbir şey gönderilmez. İstediğin zaman kapatabilirsin.';
 
   @override
   String get remindersOpen => 'Ayarla';
@@ -710,7 +709,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get reminderEveningBody => 'Akşam rutini zamanı.';
 
   @override
-  String get reminderSleepBody => 'Dün geceyi kaydetmek ister misiniz?';
+  String get reminderSleepBody => 'Dün geceyi kaydetmek ister misin?';
 
   @override
   String reminderAt(String time) {
@@ -725,7 +724,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get reminderPermissionDenied =>
-      'Bildirim izni verilmedi. Telefonunuzun ayarlarından açabilirsiniz.';
+      'Bildirim izni verilmedi. Telefonunun ayarlarından açabilirsin.';
 
   @override
   String get remindersNote =>
@@ -736,7 +735,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get productsIntro =>
-      'Ürünün adını veya markasını yazın ve içeriğine bakın.';
+      'Ürünün adını veya markasını yaz ve içeriğine bak.';
 
   @override
   String get productsSearchLabel => 'Ürün adı veya marka';
@@ -745,14 +744,14 @@ class AppLocalizationsTr extends AppLocalizations {
   String get productsSearchButton => 'Ara';
 
   @override
-  String get productsQueryTooShort => 'En az 2 harf yazın.';
+  String get productsQueryTooShort => 'En az 2 harf yaz.';
 
   @override
   String get productsNotFoundTitle => 'Hiçbir şey bulunamadı';
 
   @override
   String get productsNotFoundBody =>
-      'Farklı bir yazımla veya marka adıyla deneyin. Veritabanında henüz her ürün yok.';
+      'Farklı bir yazımla veya marka adıyla dene. Veritabanında henüz her ürün yok.';
 
   @override
   String get productsSourceObf => 'Open Beauty Facts';
@@ -765,14 +764,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get error_product_source_unavailable =>
-      'Ürün veritabanı şu anda yanıt vermiyor. Biraz sonra tekrar deneyin.';
+      'Ürün veritabanı şu anda yanıt vermiyor. Biraz sonra tekrar dene.';
 
   @override
   String get productIngredientsTitle => 'İçerik';
 
   @override
   String get productNoIngredients =>
-      'Bu ürün için içerik listesi yok. Ambalajdaki listeye bakın.';
+      'Bu ürün için içerik listesi yok. Ambalajdaki listeye bak.';
 
   @override
   String productIngredientCount(int count) {
@@ -790,7 +789,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get productDataNotice =>
-      'İçerik listesi bir topluluk veritabanından gelir ve hatalar içerebilir. Ambalajdaki listeyle karşılaştırın.';
+      'İçerik listesi bir topluluk veritabanından gelir ve hatalar içerebilir. Ambalajdaki listeyle karşılaştır.';
 
   @override
   String productLegalNotice(String date) {
@@ -1398,7 +1397,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get sportFaceYogaSafetyBody =>
-      'Ellerinizi yıkayın, cildinize yalnızca hafifçe dokunun, cildinizi germeyin. Ağrı veya rahatsızlık olursa durun. Yakın zamanda kozmetik bir işlem (botoks, dolgu) yaptırdıysanız, çene ekleminizde veya cildinizde bir sorun varsa önce doktora başvurun.';
+      'Ellerini yıka, cildine yalnızca hafifçe dokun, cildini germe. Ağrı veya rahatsızlık olursa dur. Yakın zamanda kozmetik bir işlem (botoks, dolgu) yaptırdıysan, çene ekleminde veya cildinde bir sorun varsa önce doktora başvur.';
 
   @override
   String get sportQLevel => 'Seviyen nasıl?';

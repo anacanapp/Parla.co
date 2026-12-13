@@ -12,7 +12,7 @@ class AppLocalizationsTk extends AppLocalizations {
   String get appTitle => 'Parla';
 
   @override
-  String get languageTitle => 'Dili saýlaň';
+  String get languageTitle => 'Dili saýla';
 
   @override
   String get languageName_az => 'Azərbaycanca';
@@ -27,15 +27,15 @@ class AppLocalizationsTk extends AppLocalizations {
   String get continueButton => 'Dowam et';
 
   @override
-  String get welcomeTitle => 'Şahsy ideg gollanmaňyz';
+  String get welcomeTitle => 'Şahsy ideg gollanmaň';
 
   @override
   String get welcomeBody1 =>
-      'Deriňiz, saçyňyz we bedeniňiz üçin hünärmenler tarapyndan barlanan tertipler.';
+      'Deriň, saçyň we bedeniň üçin hünärmenler tarapyndan barlanan tertipler.';
 
   @override
   String get welcomeBody2 =>
-      'Önümi skanirläň we her düzüm maddasynyň näme edýändigini resmi çeşmeler bilen görüň.';
+      'Önümi skanirle we her düzüm maddasynyň näme edýändigini resmi çeşmeler bilen gör.';
 
   @override
   String get welcomeBody3 => 'Ukı, suw we hereket: kiçi endikler bir ýerde.';
@@ -50,7 +50,7 @@ class AppLocalizationsTk extends AppLocalizations {
   String get welcomeSignIn => 'Meniň hasabym bar';
 
   @override
-  String get ageTitle => 'Haýsy ýylda doguldyňyz?';
+  String get ageTitle => 'Haýsy ýylda doguldyň?';
 
   @override
   String get ageWhy =>
@@ -60,10 +60,10 @@ class AppLocalizationsTk extends AppLocalizations {
   String get ageYearLabel => 'Doglan ýyly';
 
   @override
-  String get ageInvalid => '1900 bilen şu ýylyň arasyndaky bir ýyly giriziň.';
+  String get ageInvalid => '1900 bilen şu ýylyň arasyndaky bir ýyly giriz.';
 
   @override
-  String get ageBirthdayQuestion => 'Şu ýyl doglan günüňiz eýýäm geçdimi?';
+  String get ageBirthdayQuestion => 'Şu ýyl doglan günüň eýýäm geçdimi?';
 
   @override
   String get yes => 'Hawa';
@@ -76,31 +76,31 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get underageBody =>
-      'Parla diňe 18 ýaşdan uly adamlar üçin elýeterli. Girizen maglumatlaryňyzyň hiç biri saklanmady.';
+      'Parla diňe 18 ýaşdan uly adamlar üçin elýeterli. Girizen maglumatlaryňyň hiç biri saklanmady.';
 
   @override
   String get close => 'Ýap';
 
   @override
-  String get signInTitle => 'Giriň ýa-da hasap dörediň';
+  String get signInTitle => 'Gir ýa-da hasap döret';
 
   @override
   String get signInBody =>
-      'E-poçtaňyza birwagtlaýyn kod ibereris. Açar söz gerek däl.';
+      'E-poçtaňa birwagtlaýyn kod ibereris. Açar söz gerek däl.';
 
   @override
-  String get signInFailed => 'Girip bolmady. Gaýtadan synanyşyň.';
+  String get signInFailed => 'Girip bolmady. Gaýtadan synanyş.';
 
   @override
   String get signInLegalNote =>
-      'Hasap döretmek bilen Ulanyş şertlerini kabul edýärsiňiz. Maglumatlaryňyzyň nähili işlenýändigi Gizlinlik syýasatynda beýan edilýär.';
+      'Hasap döretmek bilen Ulanyş şertlerini kabul edýärsiň. Maglumatlaryňyň nähili işlenýändigi Gizlinlik syýasatynda beýan edilýär.';
 
   @override
-  String get countryTitle => 'Nirede ýaşaýarsyňyz?';
+  String get countryTitle => 'Nirede ýaşaýarsyň?';
 
   @override
   String get countryWhy =>
-      'Maglumatlaryňyz ýurduňyzyň sebitinde saklanýar. Parla ilki Azerbaýjanda açylýar.';
+      'Maglumatlaryň ýurduňyň sebitinde saklanýar. Parla ilki Azerbaýjanda açylýar.';
 
   @override
   String get countryComingSoon => 'Ýakynda';
@@ -118,11 +118,11 @@ class AppLocalizationsTk extends AppLocalizations {
   String get countryName_UZ => 'Özbegistan';
 
   @override
-  String get consentTitle => 'Saýlawlaryňyz';
+  String get consentTitle => 'Saýlawlaryň';
 
   @override
   String get consentIntro =>
-      'Her razylyk aýratyn we deslapdan öçürilen. Programma olarsyz hem işleýär. Olary islän wagtyňyz Sazlamalar → Gizlinlik bölüminde üýtgedip bilersiňiz.';
+      'Her razylyk aýratyn we deslapdan öçürilen. Programma olarsyz hem işleýär. Olary islän wagtyň Sazlamalar → Gizlinlik bölüminde üýtgedip bilersiň.';
 
   @override
   String get consentHealthTitle => 'Saglyk bilen bagly jogaplar';
@@ -151,7 +151,7 @@ class AppLocalizationsTk extends AppLocalizations {
       'Önüm gözlegi we skanirlemek indiki wersiýada goşular.';
 
   @override
-  String get errorGeneric => 'Ýalňyşlyk ýüze çykdy. Gaýtadan synanyşyň.';
+  String get errorGeneric => 'Ýalňyşlyk ýüze çykdy. Gaýtadan synanyş.';
 
   @override
   String get error_age_minor =>
@@ -159,10 +159,10 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get error_age_needs_confirmation =>
-      'Doglan gün baradaky soraga jogap beriň.';
+      'Doglan gün baradaky soraga jogap ber.';
 
   @override
-  String get error_age_invalid => 'Dogry doglan ýyly giriziň.';
+  String get error_age_invalid => 'Dogry doglan ýyly giriz.';
 
   @override
   String get error_country_closed => 'Parla bu ýurtda entek açylmady.';
@@ -171,20 +171,20 @@ class AppLocalizationsTk extends AppLocalizations {
   String get error_language_unsupported => 'Bu dil entek goldanmaýar.';
 
   @override
-  String get error_profile_exists => 'Profiliňiz eýýäm bar.';
+  String get error_profile_exists => 'Profiliň eýýäm bar.';
 
   @override
   String get error_consent_outdated_version =>
-      'Razylyk teksti üýtgedi. Haýyş, ony täzeden gözden geçiriň.';
+      'Razylyk teksti üýtgedi. Haýyş, ony täzeden gözden geçir.';
 
   @override
-  String get homeGreetingMorning => 'Ertiriňiz haýyrly!';
+  String get homeGreetingMorning => 'Ertiriň haýyrly!';
 
   @override
-  String get homeGreetingAfternoon => 'Günüňiz haýyrly!';
+  String get homeGreetingAfternoon => 'Günüň haýyrly!';
 
   @override
-  String get homeGreetingEvening => 'Agşamyňyz haýyrly!';
+  String get homeGreetingEvening => 'Agşamyň haýyrly!';
 
   @override
   String get homeTagline => 'Her gün biraz has-da sen.';
@@ -305,7 +305,7 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get quizIntroBody =>
-      'Deriňiz, saçyňyz we gündelik ritmiňiz barada birnäçe sorag. Takmynan 3 minut alýar.';
+      'Deriň, saçyň we gündelik ritmiň barada birnäçe sorag. Takmynan 3 minut alýar.';
 
   @override
   String get quizStart => 'Başlalyň';
@@ -319,11 +319,11 @@ class AppLocalizationsTk extends AppLocalizations {
   }
 
   @override
-  String get quizMultipleHint => 'Birnäçesini saýlap bilersiňiz';
+  String get quizMultipleHint => 'Birnäçesini saýlap bilersiň';
 
   @override
   String quizMaxHint(int count) {
-    return 'Iň köp $count sanysyny saýlaň';
+    return 'Iň köp $count sanysyny saýla';
   }
 
   @override
@@ -343,7 +343,7 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get healthGateBody =>
-      'Indiki soraglar deri diagnozlary, allergiýa, göwrelilik we dermanlar barada. Olar tertibi howpsuz etmäge kömek edýär. Jogaplaryňyz şifrlenýär we diňe razylygyňyz bilen saklanýar.';
+      'Indiki soraglar deri diagnozlary, allergiýa, göwrelilik we dermanlar barada. Olar tertibi howpsuz etmäge kömek edýär. Jogaplaryň şifrlenýär we diňe razylygyň bilen saklanýar.';
 
   @override
   String get healthGateAgree => 'Razy, dowam et';
@@ -352,24 +352,24 @@ class AppLocalizationsTk extends AppLocalizations {
   String get healthGateSkip => 'Bu bölümi geç';
 
   @override
-  String get healthGateSkipNote => 'Geçseňiz, tertip has seresaply düzüler.';
+  String get healthGateSkipNote => 'Geçseň, tertip has seresaply düzüler.';
 
   @override
-  String get redFlagTitle => 'Muny lukmana görkeziň';
+  String get redFlagTitle => 'Muny lukmana görkez';
 
   @override
   String get redFlagBody =>
-      'Bellän alamatyňyz lukman barlagyny talap edip biler. Parla diagnoz goýmaýar we lukmanyň ornuny tutmaýar. Dermatologa ýüz tutmagy maslahat berýäris.';
+      'Bellän alamatyň lukman barlagyny talap edip biler. Parla diagnoz goýmaýar we lukmanyň ornuny tutmaýar. Dermatologa ýüz tutmagy maslahat berýäris.';
 
   @override
   String get redFlagOk => 'Düşündim';
 
   @override
   String get redFlagSwelling =>
-      'Dem almak kynlaşsa ýa-da çişme çalt artsa, derrew tiz kömege jaň ediň.';
+      'Dem almak kynlaşsa ýa-da çişme çalt artsa, derrew tiz kömege jaň et.';
 
   @override
-  String get resultTitle => 'Tertibiňiz taýýar';
+  String get resultTitle => 'Tertibiň taýýar';
 
   @override
   String get resultSkin => 'Deri';
@@ -440,10 +440,10 @@ class AppLocalizationsTk extends AppLocalizations {
   String get homeLater => 'Dowamy';
 
   @override
-  String get homeQuizTitle => 'Tertibiňizi özüňize laýyklaşdyralyň';
+  String get homeQuizTitle => 'Tertibiňi özüňe laýyklaşdyralyň';
 
   @override
-  String get homeQuizBody => '3 minutlyk test — we tertip size laýyklaşýar.';
+  String get homeQuizBody => '3 minutlyk test — we tertip saňa laýyklaşýar.';
 
   @override
   String get homeQuizStart => 'Teste başla';
@@ -453,7 +453,7 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get homeQuizNewBody =>
-      'Gyzarma, tegmil galmaga meýil we güne täsir barada. 1 minut alýar we tertibiňizi takyklaýar.';
+      'Gyzarma, tegmil galmaga meýil we güne täsir barada. 1 minut alýar we tertibiňi takyklaýar.';
 
   @override
   String get homeQuizNewStart => 'Jogap ber';
@@ -495,11 +495,11 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get privacyHealthWithdrawTitle =>
-      'Saglyk razylygyny yzyna alýarsyňyzmy?';
+      'Saglyk razylygyny yzyna alýarsyňmy?';
 
   @override
   String get privacyHealthWithdrawBody =>
-      'Saglyk jogaplaryňyz we öz tertipleriňiziň serwerdäki nusgasy derrew pozular, tertip has seresaply düzüler. Öz tertipleriňiz bu telefonda galýar. Razylygy soňra täzeden berip bilersiňiz.';
+      'Saglyk jogaplaryň we öz tertipleriňiň serwerdäki nusgasy derrew pozular, tertip has seresaply düzüler. Öz tertipleriň bu telefonda galýar. Razylygy soňra täzeden berip bilersiň.';
 
   @override
   String get privacyWithdraw => 'Yzyna al we poz';
@@ -512,7 +512,7 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get privacyExportBody =>
-      'Parla-nyň siziň barada saklaýan ähli zady, üstesine bu telefondaky endik ýazgylary, öz tertipleriňiz we gündeligiňiz, bir faýlda. Faýl häzir döredilýär we serwerlerimizde saklanmaýar.';
+      'Parla-nyň seniň barada saklaýan ähli zady, üstesine bu telefondaky endik ýazgylary, öz tertipleriň we gündeligiň, bir faýlda. Faýl häzir döredilýär we serwerlerimizde saklanmaýar.';
 
   @override
   String get privacyExportButton => 'Faýl döret';
@@ -527,22 +527,22 @@ class AppLocalizationsTk extends AppLocalizations {
   String get privacyDeleteTitle => 'Hasaby poz';
 
   @override
-  String get deleteTitle => 'Hasabyňyz pozulsynmy?';
+  String get deleteTitle => 'Hasabyň pozulsynmy?';
 
   @override
   String get deleteWhatGoes =>
-      'Derrew pozulýar: profiliňiz, test we saglyk jogaplaryňyz, serwerde saklanýan öz tertipleriňiz, söwda sanawyňyz, sport we tabak ýazgylaryňyz (şifr açary bilen bilelikde), goldaw ýazyşmalaryňyz we giriş hasabyňyz. Bu telefondaky endik ýazgylary, gündelik we saklanan reseptler hem pozulýar.';
+      'Derrew pozulýar: profiliň, test we saglyk jogaplaryň, serwerde saklanýan öz tertipleriň, söwda sanawyň, sport we tabak ýazgylaryň (şifr açary bilen bilelikde), goldaw ýazyşmalaryň we giriş hasabyň. Bu telefondaky endik ýazgylary, gündelik we saklanan reseptler hem pozulýar.';
 
   @override
   String get deleteWhatStays =>
-      'E-poçtaňyzsyz we hasabyňyz bilen baglanyşyksyz galýar: razylyk taryhy (3 ýyl) we howpsuzlyk ýazgylary (1 ýyl) subutnama hökmünde, sargytlaryňyz (bar bolsa) bolsa buhgalteriýa üçin.';
+      'E-poçtaňsyz we hasabyň bilen baglanyşyksyz galýar: razylyk taryhy (3 ýyl) we howpsuzlyk ýazgylary (1 ýyl) subutnama hökmünde, sargytlaryň (bar bolsa) bolsa buhgalteriýa üçin.';
 
   @override
   String get deleteExportFirst => 'Ilki maglumatlarymy ýükle';
 
   @override
   String deleteConfirmLabel(String word) {
-    return 'Tassyklamak üçin $word ýazyň';
+    return 'Tassyklamak üçin $word ýaz';
   }
 
   @override
@@ -552,11 +552,11 @@ class AppLocalizationsTk extends AppLocalizations {
   String get deleteButton => 'Hasabymy poz';
 
   @override
-  String get deletedTitle => 'Hasabyňyz pozuldy';
+  String get deletedTitle => 'Hasabyň pozuldy';
 
   @override
   String get deletedBody =>
-      'Biziň bilen bolanyňyz üçin sag boluň. Islän wagtyňyz yzyna gaýdyp bilersiňiz.';
+      'Biziň bilen bolanyň üçin sag bol. Islän wagtyň yzyna gaýdyp bilersiň.';
 
   @override
   String get legalTitle => 'Hukuk resminamalary';
@@ -566,7 +566,7 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get legalMedicalBody =>
-      'Parla ideg gollanmasydyr. Diagnoz goýmaýar, bejermeýär we lukmanyň ornuny tutmaýar. Deri keselleri ýa-da alada döredýän alamatlar üçin dermatologa ýüz tutuň.';
+      'Parla ideg gollanmasydyr. Diagnoz goýmaýar, bejermeýär we lukmanyň ornuny tutmaýar. Deri keselleri ýa-da alada döredýän alamatlar üçin dermatologa ýüz tut.';
 
   @override
   String get legalPolicyTitle => 'Gizlinlik syýasaty we ulanyş şertleri';
@@ -588,10 +588,10 @@ class AppLocalizationsTk extends AppLocalizations {
   String get habitEdit => 'Üýtget';
 
   @override
-  String get habitSleepSheetTitle => 'Geçen gije näçe ukladyňyz?';
+  String get habitSleepSheetTitle => 'Geçen gije näçe ukladyň?';
 
   @override
-  String get habitMoveSheetTitle => 'Şu gün näçe hereket etdiňiz?';
+  String get habitMoveSheetTitle => 'Şu gün näçe hereket etdiň?';
 
   @override
   String habitSleepHours(String hours) {
@@ -619,7 +619,7 @@ class AppLocalizationsTk extends AppLocalizations {
   String get habitsScreenTitle => 'Tertip';
 
   @override
-  String get habitsScreenIntro => 'Kiçi ädimler, öz depgiňizde.';
+  String get habitsScreenIntro => 'Kiçi ädimler, öz depgiňde.';
 
   @override
   String get habitsToday => 'Şu gün';
@@ -628,7 +628,7 @@ class AppLocalizationsTk extends AppLocalizations {
   String get habitsWeekTitle => 'Soňky 7 gün';
 
   @override
-  String get habitsWeekCare => 'Tertibe wagt bölen günleriňiz';
+  String get habitsWeekCare => 'Tertibe wagt bölen günleriň';
 
   @override
   String habitsWeekCareValue(int days) {
@@ -655,14 +655,14 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get habitsPrivacyNote =>
-      'Endik ýazgylaryňyz diňe bu telefonda saklanýar we serwere iberilmeýär. 90 günden köne ýazgylar awtomatik pozulýar.';
+      'Endik ýazgylaryň diňe bu telefonda saklanýar we serwere iberilmeýär. 90 günden köne ýazgylar awtomatik pozulýar.';
 
   @override
   String get privacyHabitsTitle => 'Bu telefondaky endik ýazgylary';
 
   @override
   String get privacyHabitsBody =>
-      'Suw, ukı, hereket we tertip ýazgylary diňe bu telefonda saklanýar. Olary islän wagtyňyz pozup bilersiňiz.';
+      'Suw, ukı, hereket we tertip ýazgylary diňe bu telefonda saklanýar. Olary islän wagtyň pozup bilersiň.';
 
   @override
   String get privacyHabitsDelete => 'Ýazgylary poz';
@@ -672,7 +672,7 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get privacyHabitsDeleteBody =>
-      'Bu telefondaky ähli suw, ukı, hereket we tertip ýazgylaryňyz pozular. Muny yzyna gaýtaryp bolmaýar.';
+      'Bu telefondaky ähli suw, ukı, hereket we tertip ýazgylaryň pozular. Muny yzyna gaýtaryp bolmaýar.';
 
   @override
   String get privacyHabitsDeleted => 'Endik ýazgylary pozuldy.';
@@ -682,7 +682,7 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get remindersIntro =>
-      'Bildirişleri telefonyňyzyň özi görkezýär, hiç zat serwere iberilmeýär. Islän wagtyňyz öçürip bilersiňiz.';
+      'Bildirişleri telefonyňyň özi görkezýär, hiç zat serwere iberilmeýär. Islän wagtyň öçürip bilersiň.';
 
   @override
   String get remindersOpen => 'Sazla';
@@ -711,7 +711,7 @@ class AppLocalizationsTk extends AppLocalizations {
   String get reminderEveningBody => 'Agşam tertibiniň wagty.';
 
   @override
-  String get reminderSleepBody => 'Geçen gijäni bellemek isleýärsiňizmi?';
+  String get reminderSleepBody => 'Geçen gijäni bellemek isleýärsiňmi?';
 
   @override
   String reminderAt(String time) {
@@ -726,7 +726,7 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get reminderPermissionDenied =>
-      'Bildiriş rugsady berilmedi. Ony telefonyň sazlamalarynda açyp bilersiňiz.';
+      'Bildiriş rugsady berilmedi. Ony telefonyň sazlamalarynda açyp bilersiň.';
 
   @override
   String get remindersNote =>
@@ -737,7 +737,7 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get productsIntro =>
-      'Önümiň adyny ýa-da brendini ýazyň we düzümine serediň.';
+      'Önümiň adyny ýa-da brendini ýaz we düzümine seret.';
 
   @override
   String get productsSearchLabel => 'Önümiň ady ýa-da brendi';
@@ -746,14 +746,14 @@ class AppLocalizationsTk extends AppLocalizations {
   String get productsSearchButton => 'Gözle';
 
   @override
-  String get productsQueryTooShort => 'Iň bolmanda 2 harp ýazyň.';
+  String get productsQueryTooShort => 'Iň bolmanda 2 harp ýaz.';
 
   @override
   String get productsNotFoundTitle => 'Hiç zat tapylmady';
 
   @override
   String get productsNotFoundBody =>
-      'Başga ýazylyşda ýa-da brendiň ady bilen synap görüň. Bazada entek ähli önüm ýok.';
+      'Başga ýazylyşda ýa-da brendiň ady bilen synap gör. Bazada entek ähli önüm ýok.';
 
   @override
   String get productsSourceObf => 'Open Beauty Facts';
@@ -766,14 +766,14 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get error_product_source_unavailable =>
-      'Önüm bazasy häzir jogap bermeýär. Biraz soňra gaýtadan synanyşyň.';
+      'Önüm bazasy häzir jogap bermeýär. Biraz soňra gaýtadan synanyş.';
 
   @override
   String get productIngredientsTitle => 'Düzümi';
 
   @override
   String get productNoIngredients =>
-      'Bu önüm üçin düzüm sanawy ýok. Gapdaky sanawa serediň.';
+      'Bu önüm üçin düzüm sanawy ýok. Gapdaky sanawa seret.';
 
   @override
   String productIngredientCount(int count) {
@@ -791,7 +791,7 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get productDataNotice =>
-      'Düzüm sanawy jemgyýetçilik bazasyndan gelýär we ýalňyşlyklar bolup biler. Gapdaky sanaw bilen deňeşdiriň.';
+      'Düzüm sanawy jemgyýetçilik bazasyndan gelýär we ýalňyşlyklar bolup biler. Gapdaky sanaw bilen deňeşdir.';
 
   @override
   String productLegalNotice(String date) {
@@ -1399,7 +1399,7 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get sportFaceYogaSafetyBody =>
-      'Elleriňizi ýuwuň, derä diňe ýeňil degiň, derini dartmaň. Agyry ýa-da oňaýsyzlyk bolsa, bes ediň. Ýakynda kosmetik prosedura (botoks, filler) geçen bolsaňyz, eňek bognunda ýa-da deride mesele bar bolsa, ilki lukmana ýüz tutuň.';
+      'Elleriňi ýuw, derä diňe ýeňil deg, derini dartma. Agyry ýa-da oňaýsyzlyk bolsa, bes et. Ýakynda kosmetik prosedura (botoks, filler) geçen bolsaň, eňek bognunda ýa-da deride mesele bar bolsa, ilki lukmana ýüz tut.';
 
   @override
   String get sportQLevel => 'Derejäň nähili?';
