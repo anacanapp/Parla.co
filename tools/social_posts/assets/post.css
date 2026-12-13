@@ -5,7 +5,7 @@
 @font-face{font-family:Onest;src:url(../../../parla_flutter/assets/fonts/Onest-ExtraBold.ttf);font-weight:800}
 @font-face{font-family:Playfair;src:url(../../../parla_flutter/assets/fonts/PlayfairDisplay-MediumItalic.ttf);font-style:italic;font-weight:500}
 @font-face{font-family:Geo;src:url(../../../parla_flutter/assets/fonts/NotoSansGeorgian-Medium.ttf)}
-:root{--page:#F7F3F1;--ink:#16130F;--muted:#4A423B;--sun:#FFCE00;--butter:#FFF6CF;--night:#17120E;--cream:#F5F1EC;--gold:#8A6A00}
+:root{--page:#F7F3F1;--ink:#16130F;--muted:#645B53;--sun:#FFCE00;--butter:#FFF6CF;--night:#17120E;--cream:#F5F1EC;--gold:#7A5600}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1350px;overflow:hidden;background:var(--page)}
 body{font-family:Onest,Geo,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
@@ -22,7 +22,7 @@ em .sm{position:absolute;left:4%;width:92%;bottom:-.2em;height:.28em;overflow:vi
 .t1{background:var(--sun)}
 .t1 .kick{position:absolute;left:72px;top:80px}
 .t1 .pg{background:#16130F14}
-.t1::before{content:'';position:absolute;right:-220px;bottom:-260px;width:820px;height:820px;border-radius:50%;background:#FFDF52}
+.t1::before{content:'';position:absolute;right:-220px;bottom:-260px;width:820px;height:820px;border-radius:50%;background:#FFE97A}
 .t1 h1{position:absolute;left:72px;right:72px;top:230px;font-size:136px;line-height:1.08;font-weight:800;letter-spacing:-.035em}
 .t1 h1 em{font-size:1.04em}
 .t1 .sub{position:absolute;left:72px;right:120px;font-size:46px;line-height:1.4;font-weight:500}
@@ -74,7 +74,7 @@ em .sm{position:absolute;left:4%;width:92%;bottom:-.2em;height:.28em;overflow:vi
 .t6{background:var(--sun)}
 .t6 .verb{position:absolute;left:0;right:0;top:110px;text-align:center;font-size:132px;font-weight:800;letter-spacing:-.03em}
 .t6 .desc{position:absolute;left:90px;right:90px;top:270px;text-align:center;font-size:46px;font-weight:600;line-height:1.25}
-.t6 .phone{position:absolute;left:50%;top:430px;transform:translateX(-50%);width:600px;background:#0C0B0A;border-radius:86px;padding:18px;box-shadow:0 50px 90px -40px #7a5200aa}
+.t6 .phone{position:absolute;left:50%;top:430px;transform:translateX(-50%);width:600px;background:#16130F;border-radius:86px;padding:18px;box-shadow:0 50px 90px -40px #7A5600aa}
 .t6 .phone img{display:block;width:100%;border-radius:70px}
 .t6 .island{position:absolute;left:50%;top:40px;transform:translateX(-50%);width:170px;height:48px;border-radius:30px;background:#000}
 .t6 .pg{background:#16130F14}
