@@ -12,7 +12,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get appTitle => 'Parla';
 
   @override
-  String get languageTitle => 'Выберите язык';
+  String get languageTitle => 'Выбери язык';
 
   @override
   String get languageName_az => 'Azərbaycanca';
@@ -27,7 +27,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get continueButton => 'Продолжить';
 
   @override
-  String get welcomeTitle => 'Ваш персональный гид по уходу';
+  String get welcomeTitle => 'Твой персональный гид по уходу';
 
   @override
   String get welcomeBody1 =>
@@ -35,7 +35,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get welcomeBody2 =>
-      'Отсканируйте продукт и узнайте, что делает каждый ингредиент, с официальными источниками.';
+      'Отсканируй продукт и узнай, что делает каждый ингредиент, с официальными источниками.';
 
   @override
   String get welcomeBody3 =>
@@ -51,7 +51,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get welcomeSignIn => 'У меня уже есть аккаунт';
 
   @override
-  String get ageTitle => 'В каком году вы родились?';
+  String get ageTitle => 'В каком году ты родилась?';
 
   @override
   String get ageWhy =>
@@ -61,10 +61,10 @@ class AppLocalizationsRu extends AppLocalizations {
   String get ageYearLabel => 'Год рождения';
 
   @override
-  String get ageInvalid => 'Введите год от 1900 до текущего.';
+  String get ageInvalid => 'Введи год от 1900 до текущего.';
 
   @override
-  String get ageBirthdayQuestion => 'У вас уже был день рождения в этом году?';
+  String get ageBirthdayQuestion => 'У тебя уже был день рождения в этом году?';
 
   @override
   String get yes => 'Да';
@@ -77,31 +77,31 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get underageBody =>
-      'Parla доступна только людям от 18 лет. Введённые вами данные не сохранены.';
+      'Parla доступна только людям от 18 лет. Введённые тобой данные не сохранены.';
 
   @override
   String get close => 'Закрыть';
 
   @override
-  String get signInTitle => 'Войдите или создайте аккаунт';
+  String get signInTitle => 'Войди или создай аккаунт';
 
   @override
   String get signInBody =>
-      'Мы отправим одноразовый код на вашу почту. Пароль не нужен.';
+      'Мы отправим одноразовый код на твою почту. Пароль не нужен.';
 
   @override
-  String get signInFailed => 'Не удалось войти. Попробуйте ещё раз.';
+  String get signInFailed => 'Не удалось войти. Попробуй ещё раз.';
 
   @override
   String get signInLegalNote =>
-      'Создавая аккаунт, вы принимаете Условия использования. Как обрабатываются ваши данные, описано в Политике конфиденциальности.';
+      'Создавая аккаунт, ты принимаешь Условия использования. Как обрабатываются твои данные, описано в Политике конфиденциальности.';
 
   @override
-  String get countryTitle => 'Где вы живёте?';
+  String get countryTitle => 'Где ты живёшь?';
 
   @override
   String get countryWhy =>
-      'Ваши данные хранятся в регионе вашей страны. Сначала Parla открывается в Азербайджане.';
+      'Твои данные хранятся в регионе твоей страны. Сначала Parla открывается в Азербайджане.';
 
   @override
   String get countryComingSoon => 'Скоро';
@@ -119,7 +119,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get countryName_UZ => 'Узбекистан';
 
   @override
-  String get consentTitle => 'Ваш выбор';
+  String get consentTitle => 'Твой выбор';
 
   @override
   String get consentIntro =>
@@ -151,17 +151,17 @@ class AppLocalizationsRu extends AppLocalizations {
       'Поиск и сканирование продуктов появятся в следующей версии.';
 
   @override
-  String get errorGeneric => 'Что-то пошло не так. Попробуйте ещё раз.';
+  String get errorGeneric => 'Что-то пошло не так. Попробуй ещё раз.';
 
   @override
   String get error_age_minor => 'Parla доступна только людям от 18 лет.';
 
   @override
   String get error_age_needs_confirmation =>
-      'Ответьте, пожалуйста, на вопрос о дне рождения.';
+      'Ответь, пожалуйста, на вопрос о дне рождения.';
 
   @override
-  String get error_age_invalid => 'Введите корректный год рождения.';
+  String get error_age_invalid => 'Введи корректный год рождения.';
 
   @override
   String get error_country_closed => 'Parla пока не работает в этой стране.';
@@ -170,11 +170,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get error_language_unsupported => 'Этот язык пока не поддерживается.';
 
   @override
-  String get error_profile_exists => 'Ваш профиль уже существует.';
+  String get error_profile_exists => 'Твой профиль уже существует.';
 
   @override
   String get error_consent_outdated_version =>
-      'Текст согласия изменился. Пожалуйста, просмотрите его ещё раз.';
+      'Текст согласия изменился. Пожалуйста, просмотри его ещё раз.';
 
   @override
   String get homeGreetingMorning => 'Доброе утро!';
@@ -306,11 +306,11 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get quizIntroTitle => 'Давайте познакомимся.';
+  String get quizIntroTitle => 'Давай познакомимся.';
 
   @override
   String get quizIntroBody =>
-      'Несколько вопросов о коже, волосах и вашем ритме дня. Это займёт около 3 минут.';
+      'Несколько вопросов о коже, волосах и твоём ритме дня. Это займёт около 3 минут.';
 
   @override
   String get quizStart => 'Начнём';
@@ -328,7 +328,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String quizMaxHint(int count) {
-    return 'Выберите не больше $count';
+    return 'Выбери не больше $count';
   }
 
   @override
@@ -348,7 +348,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get healthGateBody =>
-      'Следующие вопросы — о диагнозах кожи, аллергиях, беременности и лекарствах. Они помогают сделать уход безопасным. Ответы шифруются и хранятся только с вашего согласия.';
+      'Следующие вопросы — о диагнозах кожи, аллергиях, беременности и лекарствах. Они помогают сделать уход безопасным. Ответы шифруются и хранятся только с твоего согласия.';
 
   @override
   String get healthGateAgree => 'Даю согласие, продолжить';
@@ -361,7 +361,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Если пропустить, уход будет подобран осторожнее.';
 
   @override
-  String get redFlagTitle => 'Покажите это врачу';
+  String get redFlagTitle => 'Покажи это врачу';
 
   @override
   String get redFlagBody =>
@@ -372,10 +372,10 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get redFlagSwelling =>
-      'Если стало трудно дышать или отёк быстро нарастает, немедленно вызовите скорую помощь.';
+      'Если стало трудно дышать или отёк быстро нарастает, немедленно вызови скорую помощь.';
 
   @override
-  String get resultTitle => 'Ваш уход готов';
+  String get resultTitle => 'Твой уход готов';
 
   @override
   String get resultSkin => 'Кожа';
@@ -446,10 +446,10 @@ class AppLocalizationsRu extends AppLocalizations {
   String get homeLater => 'Дальше';
 
   @override
-  String get homeQuizTitle => 'Давайте настроим уход под вас';
+  String get homeQuizTitle => 'Давай настроим уход под тебя';
 
   @override
-  String get homeQuizBody => 'Тест на 3 минуты — и уход подстроится под вас.';
+  String get homeQuizBody => 'Тест на 3 минуты — и уход подстроится под тебя.';
 
   @override
   String get homeQuizStart => 'Начать тест';
@@ -459,7 +459,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get homeQuizNewBody =>
-      'О покраснении, склонности к пятнам и реакции на солнце. Займёт 1 минуту и уточнит ваш уход.';
+      'О покраснении, склонности к пятнам и реакции на солнце. Займёт 1 минуту и уточнит твой уход.';
 
   @override
   String get homeQuizNewStart => 'Ответить';
@@ -476,10 +476,10 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get privacyIntro =>
-      'Ваши данные — ваш выбор. Каждое право — в одно касание.';
+      'Твои данные — твой выбор. Каждое право — в одно касание.';
 
   @override
-  String get profileAccountTitle => 'Ваш аккаунт';
+  String get profileAccountTitle => 'Твой аккаунт';
 
   @override
   String get profileAccountNote => 'Имя не спрашиваем · только e-mail';
@@ -505,7 +505,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get privacyHealthWithdrawBody =>
-      'Ваши ответы о здоровье и копия ваших рутин на сервере будут сразу удалены, а уход будет подобран осторожнее. Ваши рутины останутся на этом телефоне. Согласие можно дать снова позже.';
+      'Твои ответы о здоровье и копия твоих рутин на сервере будут сразу удалены, а уход будет подобран осторожнее. Твои рутины останутся на этом телефоне. Согласие можно дать снова позже.';
 
   @override
   String get privacyWithdraw => 'Отозвать и удалить';
@@ -518,7 +518,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get privacyExportBody =>
-      'Всё, что Parla хранит о вас, а также записи о привычках, ваши собственные рутины и дневник с этого телефона, в одном файле. Файл создаётся сейчас и не хранится на наших серверах.';
+      'Всё, что Parla хранит о тебе, а также записи о привычках, твои собственные рутины и дневник с этого телефона, в одном файле. Файл создаётся сейчас и не хранится на наших серверах.';
 
   @override
   String get privacyExportButton => 'Создать файл';
@@ -537,18 +537,18 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get deleteWhatGoes =>
-      'Сразу удаляются: профиль, ответы теста и ответы о здоровье, ваши рутины на сервере, список покупок, записи о тренировках и тарелке (вместе с ключом шифрования), переписка с поддержкой и аккаунт для входа. Записи о привычках, дневник и сохранённые рецепты на этом телефоне тоже удаляются.';
+      'Сразу удаляются: профиль, ответы теста и ответы о здоровье, твои рутины на сервере, список покупок, записи о тренировках и тарелке (вместе с ключом шифрования), переписка с поддержкой и аккаунт для входа. Записи о привычках, дневник и сохранённые рецепты на этом телефоне тоже удаляются.';
 
   @override
   String get deleteWhatStays =>
-      'Остаются без вашей почты и без связи с аккаунтом: история согласий (3 года) и записи безопасности (1 год) как доказательство, а ваши заказы (если были) — для бухгалтерии.';
+      'Остаются без твоей почты и без связи с аккаунтом: история согласий (3 года) и записи безопасности (1 год) как доказательство, а твои заказы (если были) — для бухгалтерии.';
 
   @override
   String get deleteExportFirst => 'Сначала скачать мои данные';
 
   @override
   String deleteConfirmLabel(String word) {
-    return 'Введите $word для подтверждения';
+    return 'Введи $word для подтверждения';
   }
 
   @override
@@ -562,7 +562,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get deletedBody =>
-      'Спасибо, что были с нами. Вы всегда можете вернуться.';
+      'Спасибо, что была с нами. Ты всегда можешь вернуться.';
 
   @override
   String get legalTitle => 'Юридические документы';
@@ -572,7 +572,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get legalMedicalBody =>
-      'Parla — гид по уходу. Она не ставит диагнозы, не лечит и не заменяет врача. При заболеваниях кожи или тревожных признаках обратитесь к дерматологу.';
+      'Parla — гид по уходу. Она не ставит диагнозы, не лечит и не заменяет врача. При заболеваниях кожи или тревожных признаках обратись к дерматологу.';
 
   @override
   String get legalPolicyTitle => 'Политика конфиденциальности и условия';
@@ -594,10 +594,10 @@ class AppLocalizationsRu extends AppLocalizations {
   String get habitEdit => 'Изменить';
 
   @override
-  String get habitSleepSheetTitle => 'Сколько вы спали прошлой ночью?';
+  String get habitSleepSheetTitle => 'Сколько ты спала прошлой ночью?';
 
   @override
-  String get habitMoveSheetTitle => 'Сколько вы сегодня двигались?';
+  String get habitMoveSheetTitle => 'Сколько ты сегодня двигалась?';
 
   @override
   String habitSleepHours(String hours) {
@@ -625,7 +625,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get habitsScreenTitle => 'Рутина';
 
   @override
-  String get habitsScreenIntro => 'Маленькие шаги в вашем темпе.';
+  String get habitsScreenIntro => 'Маленькие шаги в твоём темпе.';
 
   @override
   String get habitsToday => 'Сегодня';
@@ -634,7 +634,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get habitsWeekTitle => 'Последние 7 дней';
 
   @override
-  String get habitsWeekCare => 'Дни, когда вы уделили время уходу';
+  String get habitsWeekCare => 'Дни, когда ты уделила время уходу';
 
   @override
   String habitsWeekCareValue(int days) {
@@ -668,7 +668,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get privacyHabitsBody =>
-      'Записи о воде, сне, движении и уходе хранятся только на этом телефоне. Вы можете удалить их в любой момент.';
+      'Записи о воде, сне, движении и уходе хранятся только на этом телефоне. Ты можешь удалить их в любой момент.';
 
   @override
   String get privacyHabitsDelete => 'Удалить записи';
@@ -717,7 +717,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get reminderEveningBody => 'Время вечернего ухода.';
 
   @override
-  String get reminderSleepBody => 'Хотите записать прошлую ночь?';
+  String get reminderSleepBody => 'Хочешь записать прошлую ночь?';
 
   @override
   String reminderAt(String time) {
@@ -742,7 +742,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get productsTitle => 'Проверить продукт';
 
   @override
-  String get productsIntro => 'Введите название или бренд и посмотрите состав.';
+  String get productsIntro => 'Введи название или бренд и посмотри состав.';
 
   @override
   String get productsSearchLabel => 'Название или бренд';
@@ -751,14 +751,14 @@ class AppLocalizationsRu extends AppLocalizations {
   String get productsSearchButton => 'Найти';
 
   @override
-  String get productsQueryTooShort => 'Введите хотя бы 2 буквы.';
+  String get productsQueryTooShort => 'Введи хотя бы 2 буквы.';
 
   @override
   String get productsNotFoundTitle => 'Ничего не найдено';
 
   @override
   String get productsNotFoundBody =>
-      'Попробуйте другое написание или название бренда. В базе пока есть не все продукты.';
+      'Попробуй другое написание или название бренда. В базе пока есть не все продукты.';
 
   @override
   String get productsSourceObf => 'Open Beauty Facts';
@@ -772,14 +772,14 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get error_product_source_unavailable =>
-      'База продуктов сейчас не отвечает. Попробуйте чуть позже.';
+      'База продуктов сейчас не отвечает. Попробуй чуть позже.';
 
   @override
   String get productIngredientsTitle => 'Состав';
 
   @override
   String get productNoIngredients =>
-      'Для этого продукта нет списка ингредиентов. Посмотрите состав на упаковке.';
+      'Для этого продукта нет списка ингредиентов. Посмотри состав на упаковке.';
 
   @override
   String productIngredientCount(int count) {
@@ -811,7 +811,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get productDataNotice =>
-      'Список ингредиентов взят из открытой базы и может содержать ошибки. Сверьте его с упаковкой.';
+      'Список ингредиентов взят из открытой базы и может содержать ошибки. Сверь его с упаковкой.';
 
   @override
   String productLegalNotice(String date) {
@@ -1421,7 +1421,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get sportFaceYogaSafetyBody =>
-      'Вымойте руки, касайтесь кожи легко и не растягивайте её. При боли или дискомфорте остановитесь. Если недавно были косметические процедуры (ботокс, филлеры) или есть проблемы с челюстным суставом или кожей, сначала посоветуйтесь с врачом.';
+      'Вымой руки, касайся кожи легко и не растягивай её. При боли или дискомфорте остановись. Если недавно были косметические процедуры (ботокс, филлеры) или есть проблемы с челюстным суставом или кожей, сначала посоветуйся с врачом.';
 
   @override
   String get sportQLevel => 'Какой у тебя уровень?';
@@ -1537,7 +1537,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String sportWeekdaysHint(int count) {
-    return 'Выберите дней: $count. Дни между ними — для отдыха.';
+    return 'Выбери дней: $count. Дни между ними — для отдыха.';
   }
 
   @override
@@ -1563,7 +1563,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String sportPickWeekdays(int count) {
-    return 'Выберите дней: ровно $count.';
+    return 'Выбери дней: ровно $count.';
   }
 
   @override

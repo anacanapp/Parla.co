@@ -56,7 +56,7 @@ void main() {
     await tester.pumpAndSettle();
     await _tapText(tester, 'Continue');
 
-    expect(find.text('Fərdi qulluq bələdçiniz'), findsOneWidget);
+    expect(find.text('Fərdi qulluq bələdçin'), findsOneWidget);
     final prefs = await SharedPreferences.getInstance();
     expect(prefs.getString('language'), 'az');
   });
@@ -191,7 +191,7 @@ void main() {
         'ru',
       ),
     ]);
-    expect(find.text('Давайте познакомимся.'), findsOneWidget);
+    expect(find.text('Давай познакомимся.'), findsOneWidget);
   });
 
   testWidgets('a signed-in user with a profile opens on the home screen', (

@@ -12,7 +12,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get appTitle => 'Parla';
 
   @override
-  String get languageTitle => 'აირჩიეთ ენა';
+  String get languageTitle => 'აირჩიე ენა';
 
   @override
   String get languageName_az => 'Azərbaycanca';
@@ -27,15 +27,15 @@ class AppLocalizationsKa extends AppLocalizations {
   String get continueButton => 'გაგრძელება';
 
   @override
-  String get welcomeTitle => 'თქვენი პირადი მოვლის გზამკვლევი';
+  String get welcomeTitle => 'შენი პირადი მოვლის გზამკვლევი';
 
   @override
   String get welcomeBody1 =>
-      'ექსპერტების მიერ შემოწმებული რუტინები თქვენი კანის, თმისა და სხეულისთვის.';
+      'ექსპერტების მიერ შემოწმებული რუტინები შენი კანის, თმისა და სხეულისთვის.';
 
   @override
   String get welcomeBody2 =>
-      'დაასკანერეთ პროდუქტი და ნახეთ, რას აკეთებს თითოეული ინგრედიენტი, ოფიციალური წყაროების მიხედვით.';
+      'დაასკანერე პროდუქტი და ნახე, რას აკეთებს თითოეული ინგრედიენტი, ოფიციალური წყაროების მიხედვით.';
 
   @override
   String get welcomeBody3 =>
@@ -51,7 +51,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get welcomeSignIn => 'უკვე მაქვს ანგარიში';
 
   @override
-  String get ageTitle => 'რომელ წელს დაიბადეთ?';
+  String get ageTitle => 'რომელ წელს დაიბადე?';
 
   @override
   String get ageWhy =>
@@ -61,10 +61,10 @@ class AppLocalizationsKa extends AppLocalizations {
   String get ageYearLabel => 'დაბადების წელი';
 
   @override
-  String get ageInvalid => 'შეიყვანეთ წელი 1900-სა და მიმდინარე წელს შორის.';
+  String get ageInvalid => 'შეიყვანე წელი 1900-სა და მიმდინარე წელს შორის.';
 
   @override
-  String get ageBirthdayQuestion => 'წელს დაბადების დღე უკვე გქონდათ?';
+  String get ageBirthdayQuestion => 'წელს დაბადების დღე უკვე გქონდა?';
 
   @override
   String get yes => 'დიახ';
@@ -77,31 +77,31 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get underageBody =>
-      'Parla ხელმისაწვდომია მხოლოდ 18 წლისა და უფროსი ასაკის პირებისთვის. თქვენ მიერ შეყვანილი არცერთი მონაცემი არ შენახულა.';
+      'Parla ხელმისაწვდომია მხოლოდ 18 წლისა და უფროსი ასაკის პირებისთვის. შენ მიერ შეყვანილი არცერთი მონაცემი არ შენახულა.';
 
   @override
   String get close => 'დახურვა';
 
   @override
-  String get signInTitle => 'შედით ან შექმენით ანგარიში';
+  String get signInTitle => 'შედი ან შექმენი ანგარიში';
 
   @override
   String get signInBody =>
-      'თქვენს ელფოსტაზე ერთჯერად კოდს გამოგიგზავნით. პაროლი არ არის საჭირო.';
+      'შენს ელფოსტაზე ერთჯერად კოდს გამოგიგზავნით. პაროლი არ არის საჭირო.';
 
   @override
-  String get signInFailed => 'შესვლა ვერ მოხერხდა. სცადეთ ხელახლა.';
+  String get signInFailed => 'შესვლა ვერ მოხერხდა. სცადე ხელახლა.';
 
   @override
   String get signInLegalNote =>
-      'ანგარიშის შექმნით თქვენ ეთანხმებით გამოყენების პირობებს. როგორ მუშავდება თქვენი მონაცემები, აღწერილია კონფიდენციალურობის პოლიტიკაში.';
+      'ანგარიშის შექმნით შენ ეთანხმები გამოყენების პირობებს. როგორ მუშავდება შენი მონაცემები, აღწერილია კონფიდენციალურობის პოლიტიკაში.';
 
   @override
-  String get countryTitle => 'სად ცხოვრობთ?';
+  String get countryTitle => 'სად ცხოვრობ?';
 
   @override
   String get countryWhy =>
-      'თქვენი მონაცემები ინახება თქვენი ქვეყნის რეგიონში. Parla ჯერ აზერბაიჯანში იხსნება.';
+      'შენი მონაცემები ინახება შენი ქვეყნის რეგიონში. Parla ჯერ აზერბაიჯანში იხსნება.';
 
   @override
   String get countryComingSoon => 'მალე';
@@ -119,11 +119,11 @@ class AppLocalizationsKa extends AppLocalizations {
   String get countryName_UZ => 'უზბეკეთი';
 
   @override
-  String get consentTitle => 'თქვენი არჩევანი';
+  String get consentTitle => 'შენი არჩევანი';
 
   @override
   String get consentIntro =>
-      'თითოეული თანხმობა ცალკეა და ნაგულისხმევად გამორთულია. აპი მათ გარეშეც მუშაობს. მათი შეცვლა ნებისმიერ დროს შეგიძლიათ განყოფილებაში პარამეტრები → კონფიდენციალურობა.';
+      'თითოეული თანხმობა ცალკეა და ნაგულისხმევად გამორთულია. აპი მათ გარეშეც მუშაობს. მათი შეცვლა ნებისმიერ დროს შეგიძლია განყოფილებაში პარამეტრები → კონფიდენციალურობა.';
 
   @override
   String get consentHealthTitle => 'ჯანმრთელობასთან დაკავშირებული პასუხები';
@@ -151,7 +151,7 @@ class AppLocalizationsKa extends AppLocalizations {
       'პროდუქტის ძიება და სკანირება შემდეგ ვერსიაში დაემატება.';
 
   @override
-  String get errorGeneric => 'მოხდა შეცდომა. სცადეთ ხელახლა.';
+  String get errorGeneric => 'მოხდა შეცდომა. სცადე ხელახლა.';
 
   @override
   String get error_age_minor =>
@@ -159,10 +159,10 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get error_age_needs_confirmation =>
-      'უპასუხეთ კითხვას დაბადების დღის შესახებ.';
+      'უპასუხე კითხვას დაბადების დღის შესახებ.';
 
   @override
-  String get error_age_invalid => 'შეიყვანეთ სწორი დაბადების წელი.';
+  String get error_age_invalid => 'შეიყვანე სწორი დაბადების წელი.';
 
   @override
   String get error_country_closed => 'Parla ამ ქვეყანაში ჯერ არ გახსნილა.';
@@ -171,11 +171,11 @@ class AppLocalizationsKa extends AppLocalizations {
   String get error_language_unsupported => 'ეს ენა ჯერ არ არის მხარდაჭერილი.';
 
   @override
-  String get error_profile_exists => 'თქვენი პროფილი უკვე არსებობს.';
+  String get error_profile_exists => 'შენი პროფილი უკვე არსებობს.';
 
   @override
   String get error_consent_outdated_version =>
-      'თანხმობის ტექსტი შეიცვალა. გთხოვთ, ხელახლა გადახედოთ.';
+      'თანხმობის ტექსტი შეიცვალა. გთხოვ, ხელახლა გადახედე.';
 
   @override
   String get homeGreetingMorning => 'დილა მშვიდობისა!';
@@ -305,7 +305,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get quizIntroBody =>
-      'რამდენიმე კითხვა თქვენი კანის, თმისა და ყოველდღიური რიტმის შესახებ. დაახლოებით 3 წუთი სჭირდება.';
+      'რამდენიმე კითხვა შენი კანის, თმისა და ყოველდღიური რიტმის შესახებ. დაახლოებით 3 წუთი სჭირდება.';
 
   @override
   String get quizStart => 'დავიწყოთ';
@@ -319,11 +319,11 @@ class AppLocalizationsKa extends AppLocalizations {
   }
 
   @override
-  String get quizMultipleHint => 'შეგიძლიათ რამდენიმე აირჩიოთ';
+  String get quizMultipleHint => 'შეგიძლია რამდენიმე აირჩიო';
 
   @override
   String quizMaxHint(int count) {
-    return 'აირჩიეთ არაუმეტეს $count';
+    return 'აირჩიე არაუმეტეს $count';
   }
 
   @override
@@ -343,7 +343,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get healthGateBody =>
-      'შემდეგი კითხვები ეხება კანის დიაგნოზებს, ალერგიას, ორსულობასა და მედიკამენტებს. ისინი რუტინის უსაფრთხოდ შედგენაში გვეხმარება. თქვენი პასუხები დაშიფრულია და ინახება მხოლოდ თქვენი თანხმობით.';
+      'შემდეგი კითხვები ეხება კანის დიაგნოზებს, ალერგიას, ორსულობასა და მედიკამენტებს. ისინი რუტინის უსაფრთხოდ შედგენაში გვეხმარება. შენი პასუხები დაშიფრულია და ინახება მხოლოდ შენი თანხმობით.';
 
   @override
   String get healthGateAgree => 'ვეთანხმები, გაგრძელება';
@@ -353,24 +353,24 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get healthGateSkipNote =>
-      'თუ გამოტოვებთ, რუტინა უფრო ფრთხილად შედგება.';
+      'თუ გამოტოვებ, რუტინა უფრო ფრთხილად შედგება.';
 
   @override
-  String get redFlagTitle => 'აჩვენეთ ეს ექიმს';
+  String get redFlagTitle => 'აჩვენე ეს ექიმს';
 
   @override
   String get redFlagBody =>
-      'თქვენ მიერ მონიშნული ნიშანი შეიძლება ექიმის გასინჯვას საჭიროებდეს. Parla არ სვამს დიაგნოზს და არ ცვლის ექიმს. გირჩევთ, მიმართოთ დერმატოლოგს.';
+      'შენ მიერ მონიშნული ნიშანი შეიძლება ექიმის გასინჯვას საჭიროებდეს. Parla არ სვამს დიაგნოზს და არ ცვლის ექიმს. გირჩევთ, მიმართო დერმატოლოგს.';
 
   @override
   String get redFlagOk => 'გასაგებია';
 
   @override
   String get redFlagSwelling =>
-      'თუ სუნთქვა გაგიჭირდათ ან შეშუპება სწრაფად მატულობს, დაუყოვნებლივ გამოიძახეთ სასწრაფო დახმარება.';
+      'თუ სუნთქვა გაგიჭირდა ან შეშუპება სწრაფად მატულობს, დაუყოვნებლივ გამოიძახე სასწრაფო დახმარება.';
 
   @override
-  String get resultTitle => 'თქვენი რუტინა მზადაა';
+  String get resultTitle => 'შენი რუტინა მზადაა';
 
   @override
   String get resultSkin => 'კანი';
@@ -441,10 +441,10 @@ class AppLocalizationsKa extends AppLocalizations {
   String get homeLater => 'მეტი';
 
   @override
-  String get homeQuizTitle => 'მოვარგოთ რუტინა თქვენ';
+  String get homeQuizTitle => 'მოვარგოთ რუტინა შენ';
 
   @override
-  String get homeQuizBody => '3-წუთიანი ტესტი — და რუტინა თქვენზე მოერგება.';
+  String get homeQuizBody => '3-წუთიანი ტესტი — და რუტინა შენზე მოერგება.';
 
   @override
   String get homeQuizStart => 'ტესტის დაწყება';
@@ -454,7 +454,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get homeQuizNewBody =>
-      'გაწითლების, ლაქების წარმოქმნისადმი მიდრეკილებისა და მზეზე რეაქციის შესახებ. 1 წუთი სჭირდება და თქვენს რუტინას დააზუსტებს.';
+      'გაწითლების, ლაქების წარმოქმნისადმი მიდრეკილებისა და მზეზე რეაქციის შესახებ. 1 წუთი სჭირდება და შენს რუტინას დააზუსტებს.';
 
   @override
   String get homeQuizNewStart => 'პასუხი';
@@ -496,11 +496,11 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get privacyHealthWithdrawTitle =>
-      'იხმობთ ჯანმრთელობის მონაცემებზე თანხმობას?';
+      'იხმობ ჯანმრთელობის მონაცემებზე თანხმობას?';
 
   @override
   String get privacyHealthWithdrawBody =>
-      'თქვენი ჯანმრთელობის პასუხები და საკუთარი რუტინების ასლი სერვერზე დაუყოვნებლივ წაიშლება, რუტინა კი უფრო ფრთხილად შედგება. საკუთარი რუტინები ამ ტელეფონზე რჩება. თანხმობის ხელახლა მიცემა მოგვიანებით შეგიძლიათ.';
+      'შენი ჯანმრთელობის პასუხები და საკუთარი რუტინების ასლი სერვერზე დაუყოვნებლივ წაიშლება, რუტინა კი უფრო ფრთხილად შედგება. საკუთარი რუტინები ამ ტელეფონზე რჩება. თანხმობის ხელახლა მიცემა მოგვიანებით შეგიძლია.';
 
   @override
   String get privacyWithdraw => 'გამოხმობა და წაშლა';
@@ -513,7 +513,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get privacyExportBody =>
-      'ყველაფერი, რასაც Parla თქვენ შესახებ ინახავს, ასევე ამ ტელეფონზე არსებული ჩვევების ჩანაწერები, საკუთარი რუტინები და დღიური, ერთ ფაილში. ფაილი ახლა იქმნება და ჩვენს სერვერებზე არ ინახება.';
+      'ყველაფერი, რასაც Parla შენ შესახებ ინახავს, ასევე ამ ტელეფონზე არსებული ჩვევების ჩანაწერები, საკუთარი რუტინები და დღიური, ერთ ფაილში. ფაილი ახლა იქმნება და ჩვენს სერვერებზე არ ინახება.';
 
   @override
   String get privacyExportButton => 'ფაილის შექმნა';
@@ -528,22 +528,22 @@ class AppLocalizationsKa extends AppLocalizations {
   String get privacyDeleteTitle => 'ანგარიშის წაშლა';
 
   @override
-  String get deleteTitle => 'წავშალოთ თქვენი ანგარიში?';
+  String get deleteTitle => 'წავშალოთ შენი ანგარიში?';
 
   @override
   String get deleteWhatGoes =>
-      'დაუყოვნებლივ იშლება: თქვენი პროფილი, ტესტისა და ჯანმრთელობის პასუხები, სერვერზე შენახული საკუთარი რუტინები, საყიდლების სია, სპორტისა და თეფშის ჩანაწერები (დაშიფვრის გასაღებთან ერთად), მხარდაჭერასთან მიმოწერა და შესვლის ანგარიში. ამ ტელეფონზე არსებული ჩვევების ჩანაწერები, დღიური და შენახული რეცეპტებიც იშლება.';
+      'დაუყოვნებლივ იშლება: შენი პროფილი, ტესტისა და ჯანმრთელობის პასუხები, სერვერზე შენახული საკუთარი რუტინები, საყიდლების სია, სპორტისა და თეფშის ჩანაწერები (დაშიფვრის გასაღებთან ერთად), მხარდაჭერასთან მიმოწერა და შესვლის ანგარიში. ამ ტელეფონზე არსებული ჩვევების ჩანაწერები, დღიური და შენახული რეცეპტებიც იშლება.';
 
   @override
   String get deleteWhatStays =>
-      'თქვენს ელფოსტასა და ანგარიშთან კავშირის გარეშე რჩება: თანხმობების ისტორია (3 წელი) და უსაფრთხოების ჩანაწერები (1 წელი) მტკიცებულებად, ხოლო თქვენი შეკვეთები (ასეთის არსებობის შემთხვევაში) ბუღალტერიისთვის.';
+      'შენს ელფოსტასა და ანგარიშთან კავშირის გარეშე რჩება: თანხმობების ისტორია (3 წელი) და უსაფრთხოების ჩანაწერები (1 წელი) მტკიცებულებად, ხოლო შენი შეკვეთები (ასეთის არსებობის შემთხვევაში) ბუღალტერიისთვის.';
 
   @override
   String get deleteExportFirst => 'ჯერ ჩემი მონაცემების ჩამოტვირთვა';
 
   @override
   String deleteConfirmLabel(String word) {
-    return 'დასადასტურებლად ჩაწერეთ $word';
+    return 'დასადასტურებლად ჩაწერე $word';
   }
 
   @override
@@ -553,11 +553,11 @@ class AppLocalizationsKa extends AppLocalizations {
   String get deleteButton => 'ჩემი ანგარიშის წაშლა';
 
   @override
-  String get deletedTitle => 'თქვენი ანგარიში წაიშალა';
+  String get deletedTitle => 'შენი ანგარიში წაიშალა';
 
   @override
   String get deletedBody =>
-      'გმადლობთ, რომ ჩვენთან იყავით. ნებისმიერ დროს შეგიძლიათ დაბრუნდეთ.';
+      'გმადლობ, რომ ჩვენთან იყავი. ნებისმიერ დროს შეგიძლია დაბრუნდე.';
 
   @override
   String get legalTitle => 'იურიდიული დოკუმენტები';
@@ -567,7 +567,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get legalMedicalBody =>
-      'Parla მოვლის გზამკვლევია. ის არ სვამს დიაგნოზს, არ მკურნალობს და არ ცვლის ექიმს. კანის დაავადებების ან შემაშფოთებელი ნიშნების შემთხვევაში მიმართეთ დერმატოლოგს.';
+      'Parla მოვლის გზამკვლევია. ის არ სვამს დიაგნოზს, არ მკურნალობს და არ ცვლის ექიმს. კანის დაავადებების ან შემაშფოთებელი ნიშნების შემთხვევაში მიმართე დერმატოლოგს.';
 
   @override
   String get legalPolicyTitle =>
@@ -590,10 +590,10 @@ class AppLocalizationsKa extends AppLocalizations {
   String get habitEdit => 'შეცვლა';
 
   @override
-  String get habitSleepSheetTitle => 'რამდენი გეძინათ გუშინ ღამით?';
+  String get habitSleepSheetTitle => 'რამდენი გეძინა გუშინ ღამით?';
 
   @override
-  String get habitMoveSheetTitle => 'რამდენი იმოძრავეთ დღეს?';
+  String get habitMoveSheetTitle => 'რამდენი იმოძრავე დღეს?';
 
   @override
   String habitSleepHours(String hours) {
@@ -621,7 +621,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get habitsScreenTitle => 'რუტინა';
 
   @override
-  String get habitsScreenIntro => 'პატარა ნაბიჯები, თქვენი ტემპით.';
+  String get habitsScreenIntro => 'პატარა ნაბიჯები, შენი ტემპით.';
 
   @override
   String get habitsToday => 'დღეს';
@@ -630,7 +630,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get habitsWeekTitle => 'ბოლო 7 დღე';
 
   @override
-  String get habitsWeekCare => 'დღეები, როცა რუტინას დრო დაუთმეთ';
+  String get habitsWeekCare => 'დღეები, როცა რუტინას დრო დაუთმე';
 
   @override
   String habitsWeekCareValue(int days) {
@@ -664,7 +664,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get privacyHabitsBody =>
-      'წყლის, ძილის, მოძრაობისა და რუტინის ჩანაწერები მხოლოდ ამ ტელეფონზე ინახება. მათი წაშლა ნებისმიერ დროს შეგიძლიათ.';
+      'წყლის, ძილის, მოძრაობისა და რუტინის ჩანაწერები მხოლოდ ამ ტელეფონზე ინახება. მათი წაშლა ნებისმიერ დროს შეგიძლია.';
 
   @override
   String get privacyHabitsDelete => 'ჩანაწერების წაშლა';
@@ -684,7 +684,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get remindersIntro =>
-      'შეტყობინებებს თავად თქვენი ტელეფონი აჩვენებს, სერვერზე არაფერი იგზავნება. გამორთვა ნებისმიერ დროს შეგიძლიათ.';
+      'შეტყობინებებს თავად შენი ტელეფონი აჩვენებს, სერვერზე არაფერი იგზავნება. გამორთვა ნებისმიერ დროს შეგიძლია.';
 
   @override
   String get remindersOpen => 'მორგება';
@@ -713,7 +713,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get reminderEveningBody => 'საღამოს რუტინის დროა.';
 
   @override
-  String get reminderSleepBody => 'გსურთ გასული ღამის ჩაწერა?';
+  String get reminderSleepBody => 'გსურს გასული ღამის ჩაწერა?';
 
   @override
   String reminderAt(String time) {
@@ -728,7 +728,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get reminderPermissionDenied =>
-      'შეტყობინებების ნებართვა არ არის მიცემული. მისი ჩართვა ტელეფონის პარამეტრებში შეგიძლიათ.';
+      'შეტყობინებების ნებართვა არ არის მიცემული. მისი ჩართვა ტელეფონის პარამეტრებში შეგიძლია.';
 
   @override
   String get remindersNote =>
@@ -739,7 +739,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get productsIntro =>
-      'ჩაწერეთ პროდუქტის სახელი ან ბრენდი და ნახეთ შემადგენლობა.';
+      'ჩაწერე პროდუქტის სახელი ან ბრენდი და ნახე შემადგენლობა.';
 
   @override
   String get productsSearchLabel => 'პროდუქტის სახელი ან ბრენდი';
@@ -748,14 +748,14 @@ class AppLocalizationsKa extends AppLocalizations {
   String get productsSearchButton => 'ძიება';
 
   @override
-  String get productsQueryTooShort => 'ჩაწერეთ მინიმუმ 2 ასო.';
+  String get productsQueryTooShort => 'ჩაწერე მინიმუმ 2 ასო.';
 
   @override
   String get productsNotFoundTitle => 'ვერაფერი მოიძებნა';
 
   @override
   String get productsNotFoundBody =>
-      'სცადეთ სხვა მართლწერით ან ბრენდის სახელით. ბაზაში ჯერ ყველა პროდუქტი არ არის.';
+      'სცადე სხვა მართლწერით ან ბრენდის სახელით. ბაზაში ჯერ ყველა პროდუქტი არ არის.';
 
   @override
   String get productsSourceObf => 'Open Beauty Facts';
@@ -768,14 +768,14 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get error_product_source_unavailable =>
-      'პროდუქტების ბაზა ახლა არ პასუხობს. ცოტა ხანში სცადეთ ხელახლა.';
+      'პროდუქტების ბაზა ახლა არ პასუხობს. ცოტა ხანში სცადე ხელახლა.';
 
   @override
   String get productIngredientsTitle => 'შემადგენლობა';
 
   @override
   String get productNoIngredients =>
-      'ამ პროდუქტის შემადგენლობის სია არ გვაქვს. ნახეთ სია შეფუთვაზე.';
+      'ამ პროდუქტის შემადგენლობის სია არ გვაქვს. ნახე სია შეფუთვაზე.';
 
   @override
   String productIngredientCount(int count) {
@@ -793,7 +793,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get productDataNotice =>
-      'შემადგენლობის სია საზოგადოების ბაზიდან მოდის და შეიძლება შეცდომებს შეიცავდეს. შეადარეთ შეფუთვაზე არსებულ სიას.';
+      'შემადგენლობის სია საზოგადოების ბაზიდან მოდის და შეიძლება შეცდომებს შეიცავდეს. შეადარე შეფუთვაზე არსებულ სიას.';
 
   @override
   String productLegalNotice(String date) {
@@ -1401,7 +1401,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get sportFaceYogaSafetyBody =>
-      'დაიბანეთ ხელები, კანს მხოლოდ მსუბუქად შეეხეთ, ნუ გაჭიმავთ. ტკივილის ან დისკომფორტის შემთხვევაში შეწყვიტეთ. თუ ახლახან კოსმეტიკური პროცედურა (ბოტოქსი, ფილერი) გაიკეთეთ, ან ყბის სახსრის ან კანის პრობლემა გაქვთ, ჯერ ექიმს მიმართეთ.';
+      'დაიბანე ხელები, კანს მხოლოდ მსუბუქად შეეხე, ნუ გაჭიმავ. ტკივილის ან დისკომფორტის შემთხვევაში შეწყვიტე. თუ ახლახან კოსმეტიკური პროცედურა (ბოტოქსი, ფილერი) გაიკეთე, ან ყბის სახსრის ან კანის პრობლემა გაქვს, ჯერ ექიმს მიმართე.';
 
   @override
   String get sportQLevel => 'როგორია შენი დონე?';
