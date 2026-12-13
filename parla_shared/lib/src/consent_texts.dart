@@ -14,9 +14,18 @@ import 'package:crypto/crypto.dart';
 
 import 'markets.dart';
 
-/// The three separate consents (checklist CON-1). Names must match the
-/// server's `ConsentType` enum.
-enum ConsentKind { health, analytics, marketing }
+/// The separate consents (checklist CON-1). Names must match the server's
+/// `ConsentType` enum. [ai] (2026-12-13) lets health and care answers go
+/// to the AI provider for the AI coach and "Sənə özəl"; it is asked when
+/// those are first used, not during onboarding ([onboardingConsentKinds]).
+enum ConsentKind { health, analytics, marketing, ai }
+
+/// The consents asked on the onboarding screen (M-08).
+const onboardingConsentKinds = [
+  ConsentKind.health,
+  ConsentKind.analytics,
+  ConsentKind.marketing,
+];
 
 /// One version of a consent text in every supported language.
 class ConsentText {
@@ -347,6 +356,32 @@ const List<ConsentText> consentTextHistory = [
           'Parla жаңылыктары жана кеңештери тууралуу электрондук каттарды алууга макулмун. Каалаган каттагы шилтеме аркылуу жазылуудан баш тарта алам.',
       'ka':
           'ვეთანხმები, რომ ელფოსტით მივიღო წერილები Parla-ს სიახლეებისა და რჩევების შესახებ. გამოწერის გაუქმება შემიძლია ნებისმიერ წერილში მოცემული ბმულით.',
+    },
+  ),
+  // AI personalisation (owner decision, 2026-12-13). DRAFT, NOT REVIEWED
+  // by a lawyer: provider, region and retention must be confirmed.
+  ConsentText(
+    kind: ConsentKind.ai,
+    version: 'ai-2026-12-draft1',
+    bodies: {
+      'az':
+          'İdman sorğusuna və qulluq suallarına (üz, makiyaj, bədən, əl və ayaq, saç) verdiyim cavabların, o cümlədən zədələr və dəri vəziyyəti haqqında cavablarımın, həmçinin yaş aralığımın mənə fərdi məşq planı və məhsul tövsiyələri hazırlamaq üçün süni intellekt xidmətinə (Anacan AI, Amazon Web Services-in Frankfurtdakı serverləri) göndərilməsinə açıq razılıq verirəm. Adım, e-poçtum və hesab identifikatorum göndərilmir. Tövsiyələr məlumat xarakterlidir, həkim və ya mütəxəssis məsləhətini əvəz etmir. Razılığı istənilən vaxt Parametrlər → Məxfilik bölməsində geri götürə bilərəm; bundan sonra heç nə göndərilmir.',
+      'tr':
+          'Spor anketine ve bakım sorularına (yüz, makyaj, vücut, el ve ayak, saç) verdiğim yanıtların, sakatlıklar ve cilt durumu hakkındaki yanıtlarım dahil, ayrıca yaş aralığımın bana kişisel bir antrenman planı ve ürün önerileri hazırlamak amacıyla yapay zekâ hizmetine (Anacan AI, Amazon Web Services’in Frankfurt’taki sunucuları) gönderilmesine açık rıza veriyorum. Adım, e-postam ve hesap kimliğim gönderilmez. Öneriler bilgi amaçlıdır, doktor veya uzman tavsiyesinin yerini tutmaz. Rızamı istediğim zaman Ayarlar → Gizlilik bölümünden geri alabilirim; bundan sonra hiçbir şey gönderilmez.',
+      'ru':
+          'Я даю явное согласие на передачу моих ответов в спортивной анкете и в вопросах об уходе (лицо, макияж, тело, руки и ноги, волосы), включая ответы о травмах и состоянии кожи, а также моей возрастной группы сервису искусственного интеллекта (Anacan AI, серверы Amazon Web Services во Франкфурте) для составления персонального плана тренировок и рекомендаций по средствам. Моё имя, e-mail и идентификатор аккаунта не передаются. Рекомендации носят информационный характер и не заменяют консультацию врача или специалиста. Я могу отозвать согласие в любой момент в разделе Настройки → Конфиденциальность; после этого ничего не передаётся.',
+      'en':
+          'I give explicit consent to my answers to the fitness questions and the care questions (face, make-up, body, hands and feet, hair), including my answers about injuries and skin conditions, and my age band being sent to an artificial intelligence service (Anacan AI, Amazon Web Services servers in Frankfurt) to prepare a personal workout plan and product suggestions for me. My name, email and account id are not sent. The suggestions are for information and do not replace advice from a doctor or specialist. I can withdraw consent at any time in Settings → Privacy; nothing is sent after that.',
+      'kk':
+          'Спорт сауалнамасына және күтім сұрақтарына (бет, макияж, дене, қол мен аяқ, шаш) берген жауаптарымның, соның ішінде жарақаттар мен тері жағдайы туралы жауаптарымның, сондай-ақ жас тобымның маған жеке жаттығу жоспарын және өнім ұсыныстарын дайындау үшін жасанды интеллект қызметіне (Anacan AI, Amazon Web Services-тің Франкфурттағы серверлері) жіберілуіне айқын келісім беремін. Атым, электрондық поштам және аккаунт идентификаторым жіберілмейді. Ұсыныстар ақпараттық сипатта, дәрігердің немесе маманның кеңесін алмастырмайды. Келісімді кез келген уақытта Баптаулар → Құпиялық бөлімінде кері қайтарып ала аламын; содан кейін ештеңе жіберілмейді.',
+      'uz':
+          'Sport soʻrovnomasi va parvarish savollariga (yuz, makiyaj, tana, qoʻl va oyoq, soch) bergan javoblarim, jumladan jarohatlar va teri holati haqidagi javoblarim, shuningdek yosh guruhim menga shaxsiy mashgʻulot rejasi va mahsulot tavsiyalarini tayyorlash uchun sunʼiy intellekt xizmatiga (Anacan AI, Amazon Web Services’ning Frankfurtdagi serverlari) yuborilishiga aniq rozilik beraman. Ismim, elektron pochtam va hisob identifikatorim yuborilmaydi. Tavsiyalar maʼlumot uchun boʻlib, shifokor yoki mutaxassis maslahatining oʻrnini bosmaydi. Rozilikni istalgan vaqtda Sozlamalar → Maxfiylik boʻlimida qaytarib olishim mumkin; shundan keyin hech narsa yuborilmaydi.',
+      'tk':
+          'Sport soragnamasyna we ideg soraglaryna (ýüz, makiýaž, beden, el we aýak, saç) beren jogaplarymyň, şol sanda şikesler we deriniň ýagdaýy barada jogaplarymyň, şeýle hem ýaş toparymyň maňa şahsy türgenleşik meýilnamasyny we önüm maslahatlaryny taýýarlamak üçin emeli aň hyzmatyna (Anacan AI, Amazon Web Services-iň Frankfurtdaky serwerleri) iberilmegine aç-açan razylyk berýärin. Adym, e-poçtam we hasap identifikatorym iberilmeýär. Maslahatlar maglumat häsiýetlidir, lukmanyň ýa-da hünärmeniň maslahatynyň ornuny tutmaýar. Razylygy islendik wagt Sazlamalar → Gizlinlik bölüminde yzyna alyp bilerin; şondan soň hiç zat iberilmeýär.',
+      'ky':
+          'Спорттук сурамжылоого жана кам көрүү суроолоруна (бет, макияж, дене, кол жана бут, чач) берген жоопторумду, анын ичинде жаракаттар жана теринин абалы тууралуу жоопторумду, ошондой эле жаш тобумду мага жеке машыгуу планын жана продукт сунуштарын даярдоо үчүн жасалма интеллект кызматына (Anacan AI, Amazon Web Services’тин Франкфурттагы серверлери) жөнөтүүгө ачык макулдук берем. Атым, электрондук почтам жана аккаунт идентификаторум жөнөтүлбөйт. Сунуштар маалымат үчүн гана, дарыгердин же адистин кеңешин алмаштырбайт. Макулдукту каалаган убакта Жөндөөлөр → Купуялык бөлүмүндө кайтарып ала алам; андан кийин эч нерсе жөнөтүлбөйт.',
+      'ka':
+          'ვაძლევ აშკარა თანხმობას, რომ სპორტულ კითხვარსა და მოვლის კითხვებზე (სახე, მაკიაჟი, სხეული, ხელები და ფეხები, თმა) ჩემი პასუხები, მათ შორის პასუხები ტრავმებისა და კანის მდგომარეობის შესახებ, ასევე ჩემი ასაკობრივი ჯგუფი გადაეცეს ხელოვნური ინტელექტის სერვისს (Anacan AI, Amazon Web Services-ის სერვერები ფრანკფურტში), რათა მომზადდეს ჩემთვის პერსონალური ვარჯიშის გეგმა და პროდუქტების რეკომენდაციები. ჩემი სახელი, ელფოსტა და ანგარიშის იდენტიფიკატორი არ იგზავნება. რეკომენდაციები საინფორმაციო ხასიათისაა და არ ცვლის ექიმის ან სპეციალისტის რჩევას. თანხმობის გამოხმობა ნებისმიერ დროს შემიძლია განყოფილებაში პარამეტრები → კონფიდენციალურობა; ამის შემდეგ აღარაფერი იგზავნება.',
     },
   ),
 ];

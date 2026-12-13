@@ -12,6 +12,7 @@ library;
 
 import 'dart:convert';
 
+import 'ai_rules.dart';
 import 'pregnancy_recheck.dart';
 
 /// Question option ids.
@@ -855,7 +856,7 @@ WorkoutItem _dose(
 abstract final class SportRules {
   static const format = 1;
   static const keepLogDays = 90;
-  static const maxBytes = 32 * 1024;
+  static const maxBytes = 64 * 1024;
 
   /// Finished workouts a day can hold (all sections and sessions).
   static const maxPerDay = 12;
@@ -881,6 +882,7 @@ abstract final class SportRules {
       'log',
       'sound',
       'videoSound',
+      'coach',
     };
     if (!json.keys.every(keys.contains)) {
       return false;
@@ -893,6 +895,10 @@ abstract final class SportRules {
 
     final answers = json['answers'];
     if (answers != null && !_answersValid(answers)) return false;
+
+    // The AI coach's plan for the fitness section (see ai_rules.dart).
+    final coach = json['coach'];
+    if (coach != null && CoachPlan.fromJson(coach) == null) return false;
 
     // Answers of the other planned sections; fitness stays in "answers"
     // so older documents keep working.
