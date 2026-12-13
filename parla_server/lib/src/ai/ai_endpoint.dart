@@ -27,7 +27,8 @@ abstract final class Ai {
 
   static AiGateway? _anacan(Session session) {
     final key = session.passwords['anacanAiKey'];
-    if (key == null || key.isEmpty) return null;
+    // "unset" is the placeholder prod starts with (deploy/aws/prod).
+    if (key == null || !key.startsWith('sk-')) return null;
     if (_cached == null || _cachedKey != key) {
       _cached = AnacanAiGateway(
         key: key,

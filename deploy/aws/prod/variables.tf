@@ -132,11 +132,12 @@ variable "shop_sales_open" {
 variable "enable_ai" {
   description = <<-EOT
     Pass the Anacan AI gateway key to the server (AI coach, "Sənə özəl").
-    Set to true only after deploy/aws/put-prod-ai-secret.sh has stored it;
-    otherwise the server task cannot start.
+    On by default (owner, 2026-12-13): the secret starts as the placeholder
+    "unset", which the server treats as no key, so the task always starts;
+    the features work once deploy/aws/put-prod-ai-secret.sh stores the key.
   EOT
   type        = bool
-  default     = false
+  default     = true
 }
 
 variable "enable_push" {

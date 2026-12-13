@@ -59,3 +59,15 @@ resource "aws_secretsmanager_secret" "ai" {
   kms_key_id              = aws_kms_key.main.arn
   recovery_window_in_days = 7
 }
+
+# A placeholder, so the task can start before the real key is stored. Not
+# a secret; the server treats "unset" as no key. Terraform never touches
+# the value again (the script replaces it).
+resource "aws_secretsmanager_secret_version" "ai_placeholder" {
+  secret_id     = aws_secretsmanager_secret.ai.id
+  secret_string = "unset"
+
+  lifecycle {
+    ignore_changes = [secret_string]
+  }
+}

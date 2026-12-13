@@ -91,7 +91,7 @@ locals {
     ] : [],
     var.enable_ai ? [{
       name      = "SERVERPOD_PASSWORD_anacanAiKey"
-      valueFrom = aws_secretsmanager_secret.ai.arn
+      valueFrom = aws_secretsmanager_secret_version.ai_placeholder.arn
     }] : [],
   )
 }

@@ -11,12 +11,16 @@ set -euo pipefail
 secret=parla-prod/ai
 region=eu-central-1
 
-if [[ "${1:-}" != "--rotate" ]] && aws secretsmanager get-secret-value \
-  --secret-id "$secret" --region "$region" --query VersionId \
-  --output text >/dev/null 2>&1; then
-  echo "$secret already has a value; use --rotate to replace it." >&2
+# Terraform creates the secret with the placeholder "unset"; anything else
+# is a stored key. The value is compared here and never printed.
+current=$(aws secretsmanager get-secret-value --secret-id "$secret" \
+  --region "$region" --query SecretString --output text 2>/dev/null || true)
+if [[ "${1:-}" != "--rotate" && -n "$current" && "$current" != "unset" ]]; then
+  unset current
+  echo "$secret already has a key; use --rotate to replace it." >&2
   exit 1
 fi
+unset current
 
 read -r -s -p "Anacan AI key for Parla: " key
 echo
@@ -25,4 +29,7 @@ echo
 aws secretsmanager put-secret-value --secret-id "$secret" --region "$region" \
   --secret-string "$key" >/dev/null
 unset key
-echo "stored $secret. Set enable_ai = true and apply, or restart the service after --rotate."
+# The server reads the key when it starts: restart it so it picks it up.
+aws ecs update-service --cluster parla-prod --service parla-prod-server \
+  --region "$region" --force-new-deployment >/dev/null
+echo "stored $secret; the server restarts with it in a few minutes."

@@ -415,9 +415,11 @@ The server alone talks to it (`lib/src/ai/`); the app never does.
   model never sees which product is sponsored; a sponsored catalogue
   product still shows its "Reklam" label.
 - **Secrets:** the key is the server password `anacanAiKey`; in prod it
-  comes from Secrets Manager `parla-prod/ai` (`put-prod-ai-secret.sh`) and
-  is wired only when `enable_ai = true`. Without the key both endpoints
-  answer `ai.unavailable`. The gateway client logs only status codes.
+  comes from Secrets Manager `parla-prod/ai`. AI is on by default
+  (`enable_ai = true`, owner 2026-12-13): Terraform creates the secret with
+  the placeholder `unset`, which the server treats as no key, so the task
+  always starts; `put-prod-ai-secret.sh` stores the real key and restarts
+  the service. Without a key both endpoints answer `ai.unavailable`. The gateway client logs only status codes.
 
 ## Admin panel (`parla_admin`)
 
