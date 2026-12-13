@@ -88,6 +88,10 @@ locals {
         valueFrom = "${aws_secretsmanager_secret.epoint.arn}:${key}::"
       }
     ] : [],
+    var.enable_ai ? [{
+      name      = "SERVERPOD_PASSWORD_anacanAiKey"
+      valueFrom = aws_secretsmanager_secret.ai.arn
+    }] : [],
   )
 }
 

@@ -12,12 +12,13 @@
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 import 'package:serverpod/serverpod.dart' as _is;
 
-/// The three separate consents (privacy checklist CON-1).
+/// The separate consents (privacy checklist CON-1); ai since 2026-12-13.
 /// Names must match `ConsentKind` in parla_shared.
 enum ConsentType implements _is.SerializableModel {
   health,
   analytics,
-  marketing;
+  marketing,
+  ai;
 
   static ConsentType fromJson(String name) {
     switch (name) {
@@ -27,6 +28,8 @@ enum ConsentType implements _is.SerializableModel {
         return ConsentType.analytics;
       case 'marketing':
         return ConsentType.marketing;
+      case 'ai':
+        return ConsentType.ai;
       default:
         throw ArgumentError(
           'Value "$name" cannot be converted to "ConsentType"',

@@ -11,6 +11,7 @@ String _consentLabel(ConsentType t) => switch (t) {
   ConsentType.health => 'Sağlamlıq məlumatı',
   ConsentType.analytics => 'Analitika',
   ConsentType.marketing => 'Marketinq',
+  ConsentType.ai => 'AI ilə fərdiləşdirmə',
 };
 
 /// App accounts (admins only): exact-email look-up, block, delete on the

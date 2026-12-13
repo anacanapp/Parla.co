@@ -1,4 +1,4 @@
-### The three separate consents (privacy checklist CON-1).
+### The separate consents (privacy checklist CON-1); ai since 2026-12-13.
 ### Names must match `ConsentKind` in parla_shared.
 enum: ConsentType
 serialized: byName
@@ -6,3 +6,4 @@ values:
   - health
   - analytics
   - marketing
+  - ai

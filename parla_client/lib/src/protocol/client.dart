@@ -168,6 +168,49 @@ class EndpointAdAdmin extends _isc.EndpointRef {
       );
 }
 
+/// The AI coach and "Sənə özəl" (see `ai_rules.dart` in parla_shared).
+///
+/// Needs the health consent and the AI consent. Only fixed answer ids, an
+/// age band and the content language go to the provider; nothing is
+/// stored or logged here: the app keeps the result (the coach plan in the
+/// encrypted sport document).
+/// {@category Endpoint}
+class EndpointAi extends _isc.EndpointRef {
+  EndpointAi(_isc.EndpointCaller caller) : super(caller);
+
+  @override
+  String get name => 'ai';
+
+  /// A four-week coach plan (JSON, see `CoachPlan`) for [requestJson] (see
+  /// `CoachRequest`), in the content language for [language].
+  _ida.Future<String> coachPlan(
+    String requestJson,
+    String language,
+  ) => caller.callServerEndpoint<String>(
+    'ai',
+    'coachPlan',
+    {
+      'requestJson': requestJson,
+      'language': language,
+    },
+  );
+
+  /// Advice for one "Sənə özəl" [section] (JSON, see `ForYouAdvice`).
+  _ida.Future<String> forYou(
+    String section,
+    String answersJson,
+    String language,
+  ) => caller.callServerEndpoint<String>(
+    'ai',
+    'forYou',
+    {
+      'section': section,
+      'answersJson': answersJson,
+      'language': language,
+    },
+  );
+}
+
 /// The audit log, read-only, for admins (checklist AUD-1..AUD-4).
 ///
 /// The rows hold ids only; nothing here resolves an id to an email or a
@@ -1569,6 +1612,7 @@ class Client extends _isc.ServerpodClientShared {
        ) {
     account = EndpointAccount(this);
     adAdmin = EndpointAdAdmin(this);
+    ai = EndpointAi(this);
     auditAdmin = EndpointAuditAdmin(this);
     emailIdp = EndpointEmailIdp(this);
     jwtRefresh = EndpointJwtRefresh(this);
@@ -1601,6 +1645,8 @@ class Client extends _isc.ServerpodClientShared {
   late final EndpointAccount account;
 
   late final EndpointAdAdmin adAdmin;
+
+  late final EndpointAi ai;
 
   late final EndpointAuditAdmin auditAdmin;
 
@@ -1660,6 +1706,7 @@ class Client extends _isc.ServerpodClientShared {
   Map<String, _isc.EndpointRef> get endpointRefLookup => {
     'account': account,
     'adAdmin': adAdmin,
+    'ai': ai,
     'auditAdmin': auditAdmin,
     'emailIdp': emailIdp,
     'jwtRefresh': jwtRefresh,
