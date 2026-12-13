@@ -39,6 +39,10 @@ const _answers = QuizAnswers(
     'skin_type': ['combination'],
     'sensitivity': ['never'],
     'routine_level': ['standard'],
+    // The questions added in quiz v2, so Home shows no "new questions" card.
+    'flushing': ['never'],
+    'marks_tendency': ['no'],
+    'sun_reaction': ['tans'],
   },
 );
 
