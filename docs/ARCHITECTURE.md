@@ -342,7 +342,7 @@ wording rules and open legal questions: `docs/INGREDIENTS.md`.
   to ask the doctor, and a doctor's limit builds no plan at all. Goals
   speak of tone and strength, never of slimming one body part, because
   spot reduction is not possible and the app says so.
-- **Content**: 45 exercises with names and how-tos in az/ru/en
+- **Content**: 75 exercises with names and how-tos in az/ru/en
   (`lib/sport/exercise_text.dart`). They are drafts, marked as not
   reviewed by a trainer or physiotherapist. Each move shows its video
   (see "Exercise videos"), else its photo, else a coloured card.
@@ -373,6 +373,51 @@ wording rules and open legal questions: `docs/INGREDIENTS.md`.
   and the phone always keeps an encrypted copy. The export, consent
   withdrawal and account deletion work as for own routines (`sport`,
   `deviceSport`).
+
+## AI coach and "Sənə özəl" (owner, 2026-12-13)
+
+Two features use a language model (Claude Sonnet 4.6) through the
+**Anacan AI gateway** (OpenAI-compatible, AWS Lambda in eu-central-1).
+The server alone talks to it (`lib/src/ai/`); the app never does.
+
+- **Consent:** a fourth consent, `ConsentKind.ai` (text
+  `ai-2026-12-draft1`, 9 languages). It is not asked in onboarding
+  (`onboardingConsentKinds`); the app asks it just in time, with the full
+  text, the first time the AI coach or "Sənə özəl" is used. Both features
+  also need the health consent. The server refuses without either
+  (`ai.consent_required`).
+- **What is sent:** only fixed answer ids (validated strictly:
+  `CoachRequest.isValid`, `ForYouRules.answersValid`), an age band worked
+  out on the server from the birth year, and the content language. Never
+  the account id, email, name, birth year or free text. "Sənə özəl" also
+  sends the published catalogue products of the area (id, brand, name,
+  short description; never price, seller or sponsor).
+- **Safety gates before the AI:** no coach plan with a doctor's limit,
+  pregnancy or after birth (`ai.not_allowed`; the rule-based plan stays). A
+  warning-sign answer in "Sənə özəl" gives the "see a doctor" result and
+  nothing is sent.
+- **Checking the answer:** the coach may only use catalogue exercise ids
+  that fit the level, dumbbells, injuries and hidden list (enforced in the
+  JSON schema and again by `CoachPlan.fromAi`, which also clamps sets,
+  reps, seconds and rest). `AiText.clean` drops any text with banned words
+  (harmful, diagnosis, treatment, scores). Invalid output → `ai.invalid`.
+- **Limits:** per account per day, coach 3 and "Sənə özəl" 10 (in memory
+  on the server).
+- **Storage:** the coach plan lives in the encrypted sport document under
+  `coach` (same rules as the fitness answers) and is used only while it
+  matches the current fitness answers; "Standart plana qayıt" removes it.
+  "Sənə özəl" results stay on the phone only (secure storage, deleted with
+  the account).
+- **Brands (changes the Shop rule above for this feature only):** Parla's
+  own catalogue products are suggested first; then brand examples written
+  by the AI, labelled as examples, each with a "Tərkibini yoxla" link to
+  the ingredient search. Sponsorship never changes the choice, and the
+  model never sees which product is sponsored; a sponsored catalogue
+  product still shows its "Reklam" label.
+- **Secrets:** the key is the server password `anacanAiKey`; in prod it
+  comes from Secrets Manager `parla-prod/ai` (`put-prod-ai-secret.sh`) and
+  is wired only when `enable_ai = true`. Without the key both endpoints
+  answer `ai.unavailable`. The gateway client logs only status codes.
 
 ## Admin panel (`parla_admin`)
 
@@ -1259,6 +1304,8 @@ idempotent).
 | Expert consent form to cover the profile photo; permission wording for people shown in content images | — | Lawyer, before publishing expert photos |
 | Restricted database role for the server (no DDL; triggers stay owned by an admin role) | AUD-2 | With the production database setup |
 | Retire the KEK: once all health keys are `kekVersion` 2 and the last support message without a key version has expired (12 months after 2026-11-26), or after re-encrypting those messages | ENC-3 | Later |
+| AI features: lawyer check of the AI consent text, DPIA, Anacan AI as processor (DPA, does the gateway log prompts, which model provider and region serve the calls), privacy policy section 6.4, EU AI Act transparency label, brand examples by the AI (advertising and consumer law) | — | Lawyer, before `enable_ai` in prod |
+| AI coach prompt and safety rules (`ai_prompts.dart`, `ai_rules.dart`): trainer or physiotherapist review; "Sənə özəl" questions and prompts (`for_you.dart`): dermatologist and make-up artist review; native-speaker review of the new texts in tr, kk, uz, tk, ky, ka | — | Before `enable_ai` in prod |
 | Barcode scanning | — | Later step |
 
 ## Known environment issue
