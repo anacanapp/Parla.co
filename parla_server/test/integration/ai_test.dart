@@ -4,7 +4,6 @@ import 'package:parla_server/src/ai/ai_endpoint.dart';
 import 'package:parla_server/src/ai/ai_gateway.dart';
 import 'package:parla_server/src/generated/protocol.dart';
 import 'package:parla_shared/parla_shared.dart';
-import 'package:serverpod/serverpod.dart';
 import 'package:test/test.dart';
 
 import 'test_tools/serverpod_test_tools.dart';
