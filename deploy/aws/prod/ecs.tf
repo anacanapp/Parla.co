@@ -43,6 +43,7 @@ data "aws_iam_policy_document" "execution_secrets" {
       aws_secretsmanager_secret.app.arn,
       aws_secretsmanager_secret.fcm.arn,
       aws_secretsmanager_secret.epoint.arn,
+      aws_secretsmanager_secret.ai.arn,
       aws_db_instance.main.master_user_secret[0].secret_arn,
     ]
   }

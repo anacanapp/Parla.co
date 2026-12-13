@@ -48,3 +48,14 @@ resource "aws_secretsmanager_secret" "epoint" {
   kms_key_id              = aws_kms_key.main.arn
   recovery_window_in_days = 7
 }
+
+# The Anacan AI gateway key for the AI coach and "Sənə özəl". Created
+# empty; deploy/aws/put-prod-ai-secret.sh stores it once, so the key never
+# passes through Terraform or its state. The server reads it only when
+# var.enable_ai is true.
+resource "aws_secretsmanager_secret" "ai" {
+  name                    = "${var.name}/ai"
+  description             = "Anacan AI gateway key (SERVERPOD_PASSWORD_anacanAiKey)"
+  kms_key_id              = aws_kms_key.main.arn
+  recovery_window_in_days = 7
+}
