@@ -1,5 +1,5 @@
-/// Password lengths for email sign-in. The server stores only an Argon2
-/// hash of the password (Serverpod's email provider).
+// Password lengths for email sign-in. The server stores only an Argon2
+// hash of the password (Serverpod's email provider).
 
 /// The shortest password an app user may choose.
 const minPasswordLength = 8;
