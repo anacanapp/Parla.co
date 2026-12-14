@@ -269,6 +269,45 @@ void main() {
     });
   });
 
+  test('brand products per step, repeated in the list for older apps', () {
+    final advice = ForYouAdvice.fromJson(
+      {
+        'summary': 'Yumşaq qulluq.',
+        'steps': [
+          {
+            'when': 'morning',
+            'productType': 'Təmizləyici',
+            'ingredients': ['Glycerin'],
+            'why': 'Dərini qurutmadan təmizləyir.',
+            'products': [
+              {'brand': 'CeraVe', 'product': 'Hydrating Cleanser'},
+              {'brand': 'La Roche-Posay', 'product': 'Toleriane Cleanser'},
+              {'brand': 'Bioderma', 'product': 'Sensibio Gel'},
+              {'brand': 'Avène', 'product': 'Extra Gentle Cleanser'},
+              {'brand': '', 'product': 'No brand'},
+            ],
+          },
+        ],
+        'catalog': [],
+      },
+      section: 'face',
+      language: 'az',
+    )!;
+    final step = advice.steps.single;
+    expect(
+      [for (final p in step.products) p.brand],
+      ['CeraVe', 'La Roche-Posay', 'Bioderma'],
+    );
+    expect(step.products.first.productType, 'Təmizləyici');
+    expect(advice.examples, hasLength(3));
+    final back = ForYouAdvice.fromJson(
+      advice.toJson(),
+      section: 'face',
+      language: 'az',
+    )!;
+    expect(back.toJson(), advice.toJson());
+  });
+
   test('the AI consent has a text in every interface language', () {
     final text = currentConsentText(ConsentKind.ai);
     for (final l in interfaceLanguages) {

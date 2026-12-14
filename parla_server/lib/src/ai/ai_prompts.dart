@@ -124,8 +124,17 @@ Rules:
 - "steps": 2-6 steps in the order of use (follow her wish for the number
   of steps; a full routine has at most 6), each with "when" (morning,
   evening, both, weekly or as_needed), "productType", up to 3 key
-  "ingredients" (INCI or common names) and "why" (one short sentence, at
-  most 12 words).
+  "ingredients" (INCI or common names), "why" (one short sentence, at
+  most 12 words) and "products".
+- "products" of a step: 2-3 real, widely available brand products for
+  that step (brand and product line), from different brands, as a
+  dermatologist would name them (for example CeraVe, La Roche-Posay,
+  Bioderma for a cleanser), available in Azerbaijan or the region where
+  possible. Use the product's usual short name, without size or shade.
+  Name only products you are sure exist, with their exact names. A
+  product must not contain anything from "avoid" or anything unsafe for
+  her answers (e.g. no salicylic acid or retinoid product in pregnancy);
+  when you are not sure of a product's formula, leave it out.
 - Pregnancy or breastfeeding: no retinoids, no high-dose salicylic acid, no
   hydroquinone; suggest safe alternatives.
 - Sensitive skin or "fragrance-free": avoid fragrance, essential oils,
@@ -134,12 +143,6 @@ Rules:
 - "catalog": ids of products from "products" in the request that really fit
   her answers, best first (up to 4). Use none rather than a poor fit.
   Ignore price and who sells them.
-- "examples": 3-4 real, widely available brand products (brand and product
-  line) that fit, available in Azerbaijan or the region where possible.
-  Name only products you are sure exist, with their exact names. An
-  example must not contain anything from "avoid" or anything unsafe for
-  her answers (e.g. no salicylic acid or retinoid product in pregnancy);
-  when you are not sure of a product's formula, leave it out.
 - "avoid": up to 3 short points; "tips": up to 3 short points (at most 12
   words each).
 - "summary": one sentence about her needs.
@@ -151,7 +154,7 @@ $_house''';
   static const Map<String, Object?> forYouSchema = {
     'type': 'object',
     'additionalProperties': false,
-    'required': ['summary', 'steps', 'avoid', 'tips', 'catalog', 'examples'],
+    'required': ['summary', 'steps', 'avoid', 'tips', 'catalog'],
     'properties': {
       'summary': {'type': 'string'},
       'steps': {
@@ -159,7 +162,7 @@ $_house''';
         'items': {
           'type': 'object',
           'additionalProperties': false,
-          'required': ['when', 'productType', 'ingredients', 'why'],
+          'required': ['when', 'productType', 'ingredients', 'why', 'products'],
           'properties': {
             'when': {'type': 'string', 'enum': ForYouStep.times},
             'productType': {'type': 'string'},
@@ -168,6 +171,18 @@ $_house''';
               'items': {'type': 'string'},
             },
             'why': {'type': 'string'},
+            'products': {
+              'type': 'array',
+              'items': {
+                'type': 'object',
+                'additionalProperties': false,
+                'required': ['brand', 'product'],
+                'properties': {
+                  'brand': {'type': 'string'},
+                  'product': {'type': 'string'},
+                },
+              },
+            },
           },
         },
       },
@@ -182,19 +197,6 @@ $_house''';
       'catalog': {
         'type': 'array',
         'items': {'type': 'integer'},
-      },
-      'examples': {
-        'type': 'array',
-        'items': {
-          'type': 'object',
-          'additionalProperties': false,
-          'required': ['brand', 'product', 'productType'],
-          'properties': {
-            'brand': {'type': 'string'},
-            'product': {'type': 'string'},
-            'productType': {'type': 'string'},
-          },
-        },
       },
     },
   };

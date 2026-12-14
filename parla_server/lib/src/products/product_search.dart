@@ -60,7 +60,18 @@ class ProductSearch {
     final own = _catalog.where((p) => _matches(p, key)).toList();
     List<ProductSummary> external;
     try {
-      external = parseOpenBeautyFacts(await _fetch(openBeautyFactsUri(q)));
+      external = const [];
+      // Full product names ("Eucerin Hyaluron-Filler Day Cream SPF 30")
+      // often find nothing; shorter forms of the name are tried next, while
+      // there is time (the app waits 20 seconds in older versions).
+      final started = _clock();
+      for (final attempt in shorterQueries(q)) {
+        if (_clock().difference(started) > const Duration(seconds: 9)) break;
+        external = parseOpenBeautyFacts(
+          await _fetch(openBeautyFactsUri(attempt)),
+        );
+        if (external.isNotEmpty) break;
+      }
     } on Object {
       // Our own catalogue still answers when the external source is down.
       if (own.isNotEmpty) return own.take(maxResults).toList();
@@ -75,6 +86,27 @@ class ProductSearch {
     if (_cache.length >= cacheSize) _cache.remove(_cache.keys.first);
     _cache[key] = (now, results);
     return results;
+  }
+
+  /// [query], then at most two shorter forms when it has more than two
+  /// words: without sizes, percentages and signs, then its first two words
+  /// (usually the brand and the product line).
+  static List<String> shorterQueries(String query) {
+    final words = query.split(' ');
+    if (words.length <= 2) return [query];
+    final plain = [
+      for (final w in words)
+        if (!RegExp(r'\d|%|\+|^spf', caseSensitive: false).hasMatch(w)) w,
+    ];
+    final attempts = <String>[
+      query,
+      if (plain.length >= 2) plain.take(3).join(' '),
+      (plain.length >= 2 ? plain : words).take(2).join(' '),
+    ];
+    return [
+      for (final (i, a) in attempts.indexed)
+        if (a.length >= minQuery && !attempts.take(i).contains(a)) a,
+    ];
   }
 
   static bool _matches(ProductSummary p, String key) =>

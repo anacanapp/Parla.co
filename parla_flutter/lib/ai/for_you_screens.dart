@@ -343,6 +343,10 @@ class _AdviceView extends StatelessWidget {
             for (final p in library.items('product'))
               if (p.id == id && shopShows(p)) p,
         ];
+        final steps = [
+          for (final s in advice.steps)
+            if (s.products.isNotEmpty) s,
+        ];
         return ParlaPage(
           eyebrow: l10n.aiBadge,
           title: title,
@@ -375,6 +379,13 @@ class _AdviceView extends StatelessWidget {
                         ),
                       const SizedBox(height: 4),
                       Text(s.why, style: text.bodyMedium),
+                      for (final (i, e) in s.products.indexed)
+                        _StepProduct(
+                          key: ValueKey(
+                            'fy-step-${advice.steps.indexOf(s)}-product-$i',
+                          ),
+                          example: e,
+                        ),
                     ],
                   ),
                 ),
@@ -399,7 +410,16 @@ class _AdviceView extends StatelessWidget {
                   ),
                 ),
             ],
-            if (advice.examples.isNotEmpty) ...[
+            if (steps.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(top: 4),
+                child: Text(
+                  l10n.forYouExampleNote,
+                  style: text.bodySmall?.copyWith(color: ParlaColors.muted),
+                ),
+              ),
+            // Advice saved before products came with the steps.
+            if (steps.isEmpty && advice.examples.isNotEmpty) ...[
               heading(l10n.forYouExamples),
               Text(
                 l10n.forYouExampleNote,
@@ -413,12 +433,7 @@ class _AdviceView extends StatelessWidget {
                     title: Text('${e.brand} — ${e.product}'),
                     subtitle: Text(e.productType),
                     trailing: TextButton(
-                      onPressed: () => context.go(
-                        Uri(
-                          path: Routes.products,
-                          queryParameters: {'q': '${e.brand} ${e.product}'},
-                        ).toString(),
-                      ),
+                      onPressed: () => _checkIngredients(context, e),
                       child: Text(l10n.forYouCheck),
                     ),
                   ),
@@ -445,6 +460,57 @@ class _AdviceView extends StatelessWidget {
           ],
         );
       },
+    );
+  }
+}
+
+/// Opens the ingredient search with the product's name (the server tries
+/// shorter forms of a long name).
+void _checkIngredients(BuildContext context, ForYouExample e) {
+  final q = '${e.brand} ${e.product}';
+  context.go(
+    Uri(
+      path: Routes.products,
+      queryParameters: {'q': q.length > 80 ? q.substring(0, 80) : q},
+    ).toString(),
+  );
+}
+
+/// One brand product under a step, with "Check it".
+class _StepProduct extends StatelessWidget {
+  const _StepProduct({super.key, required this.example});
+
+  final ForYouExample example;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final text = Theme.of(context).textTheme;
+    return Padding(
+      padding: const EdgeInsets.only(top: 8),
+      child: Row(
+        children: [
+          Expanded(
+            child: Text.rich(
+              TextSpan(
+                children: [
+                  TextSpan(
+                    text: example.brand,
+                    style: const TextStyle(fontWeight: FontWeight.w600),
+                  ),
+                  TextSpan(text: ' — ${example.product}'),
+                ],
+              ),
+              style: text.bodyMedium,
+            ),
+          ),
+          TextButton(
+            style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
+            onPressed: () => _checkIngredients(context, example),
+            child: Text(l10n.forYouCheck),
+          ),
+        ],
+      ),
     );
   }
 }

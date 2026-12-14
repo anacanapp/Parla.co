@@ -118,4 +118,47 @@ void main() {
       ),
     );
   });
+
+  test('a long product name that finds nothing is tried shorter', () async {
+    expect(
+      ProductSearch.shorterQueries('Eucerin Hyaluron-Filler Day Cream SPF 30'),
+      [
+        'Eucerin Hyaluron-Filler Day Cream SPF 30',
+        'Eucerin Hyaluron-Filler Day',
+        'Eucerin Hyaluron-Filler',
+      ],
+    );
+    expect(
+      ProductSearch.shorterQueries('The Ordinary Niacinamide 10% + Zinc 1%'),
+      [
+        'The Ordinary Niacinamide 10% + Zinc 1%',
+        'The Ordinary Niacinamide',
+        'The Ordinary',
+      ],
+    );
+    expect(ProductSearch.shorterQueries('CeraVe cleanser'), [
+      'CeraVe cleanser',
+    ]);
+
+    final asked = <String>[];
+    final search = ProductSearch(
+      fetch: (uri) async {
+        final q = uri.queryParameters['search_terms']!;
+        asked.add(q);
+        return _obf([
+          if (q == 'Eucerin Hyaluron-Filler')
+            {
+              'code': 'E1',
+              'product_name': 'Hyaluron-Filler',
+              'brands': 'Eucerin',
+            },
+        ]);
+      },
+    );
+    final found = await search.search(
+      'Eucerin Hyaluron-Filler Day Cream SPF 30',
+    );
+    expect(found.single.code, 'E1');
+    expect(asked, hasLength(3));
+  });
 }

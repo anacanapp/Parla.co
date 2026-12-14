@@ -403,6 +403,15 @@ The server alone talks to it (`lib/src/ai/`); the app never does.
   of 20 seconds cut AI answers off), the server waits up to 55 seconds for
   the gateway (inside the load balancer's 60-second idle timeout), and a
   dropped or timed-out AI call shows "try again later".
+- **Brands per step (owner, 2026-12-14):** every "Sənə özəl" step names
+  2-3 brand products (`ForYouStep.products`, different brands), each with
+  "Check it". The advice's `examples` list repeats them for app versions
+  that only show that list. About 15 seconds with 6 steps.
+- **"Check it"** opens the ingredient search with the brand and product
+  name. Open Beauty Facts often finds nothing for a full name, so the
+  server tries shorter forms when the first finds nothing
+  (`ProductSearch.shorterQueries`: without sizes and percentages, then the
+  first two words), at most three requests within 9 seconds.
 
 - **Consent:** a fourth consent, `ConsentKind.ai` (text
   `ai-2026-12-draft1`, 9 languages). It is not asked in onboarding

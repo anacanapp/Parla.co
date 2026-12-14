@@ -203,6 +203,18 @@ void main() {
           'productType': 'Gentle cleanser',
           'ingredients': ['glycerin'],
           'why': 'Cleans without drying.',
+          'products': [
+            {
+              'brand': 'CeraVe',
+              'product': 'Hydrating Cleanser',
+              'productType': 'Gentle cleanser',
+            },
+            {
+              'brand': 'La Roche-Posay',
+              'product': 'Toleriane Cleanser',
+              'productType': 'Gentle cleanser',
+            },
+          ],
         },
       ],
       'avoid': ['Strong scrubs'],
@@ -232,14 +244,23 @@ void main() {
     expect(api.aiCalls.single.$1, 'face');
     expect(find.text('Gentle care for dry skin.'), findsOneWidget);
     expect(find.text('Gentle cleanser'), findsOneWidget);
-    expect(find.text('CeraVe — Hydrating Cleanser'), findsOneWidget);
+    // Brand products sit under their step; no separate list.
+    expect(
+      find.text('CeraVe — Hydrating Cleanser', findRichText: true),
+      findsOneWidget,
+    );
+    expect(
+      find.text('La Roche-Posay — Toleriane Cleanser', findRichText: true),
+      findsOneWidget,
+    );
+    expect(find.text('Brand examples'), findsNothing);
     expect(find.text('Strong scrubs', skipOffstage: false), findsNothing);
     expect(find.textContaining('Strong scrubs', skipOffstage: false), findsOne);
     final stored = await ForYouStore.store.read('user-1.face');
     expect(jsonDecode(stored!)['summary'], 'Gentle care for dry skin.');
 
     // "Check it" opens the ingredient search with the product name.
-    await _tap(tester, find.text('Check it'));
+    await _tap(tester, find.text('Check it').first);
     expect(find.byType(EditableText), findsWidgets);
     expect(find.text('CeraVe Hydrating Cleanser'), findsOneWidget);
   });

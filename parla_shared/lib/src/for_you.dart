@@ -679,7 +679,16 @@ abstract final class ForYouRules {
 
 /// One step of the suggested routine.
 class ForYouStep {
-  const ForYouStep(this.when, this.productType, this.ingredients, this.why);
+  const ForYouStep(
+    this.when,
+    this.productType,
+    this.ingredients,
+    this.why, [
+    this.products = const [],
+  ]);
+
+  /// The most brand products the AI suggests for one step.
+  static const maxProducts = 3;
 
   static const times = ['morning', 'evening', 'both', 'weekly', 'as_needed'];
 
@@ -688,11 +697,15 @@ class ForYouStep {
   final List<String> ingredients;
   final String why;
 
+  /// Brand products for this step (from different brands where possible).
+  final List<ForYouExample> products;
+
   Map<String, Object?> toJson() => {
     'when': when,
     'productType': productType,
     'ingredients': ingredients,
     'why': why,
+    'products': [for (final p in products) p.toJson()],
   };
 }
 
@@ -785,21 +798,17 @@ class ForYouAdvice {
           type,
           AiText.cleanList(s['ingredients'], count: 5, max: 40),
           why,
+          _examples(s['products'], type).take(ForYouStep.maxProducts).toList(),
         ),
       );
     }
     if (summary == null || steps.isEmpty) return null;
-    final examples = <ForYouExample>[];
-    for (final e
-        in raw['examples'] is List ? raw['examples'] as List : const []) {
-      if (e is! Map) continue;
-      final brand = AiText.clean(e['brand'], max: 40);
-      final product = AiText.clean(e['product'], max: 80);
-      final type = AiText.clean(e['productType'], max: 60);
-      if (brand != null && product != null && type != null) {
-        examples.add(ForYouExample(brand, product, type));
-      }
-    }
+    // Stored advice and older answers have one list; newer ones keep the
+    // products in the steps, and the list repeats them for app versions
+    // that only show the list.
+    final examples = raw['examples'] is List
+        ? _examples(raw['examples'], null)
+        : [for (final s in steps) ...s.products];
     final ids = <int>[];
     for (final id
         in raw['catalog'] is List ? raw['catalog'] as List : const []) {
@@ -816,7 +825,21 @@ class ForYouAdvice {
       avoid: AiText.cleanList(raw['avoid'], count: 5, max: 160),
       tips: AiText.cleanList(raw['tips'], count: 5, max: 200),
       catalog: ids.take(6).toList(),
-      examples: examples.take(8).toList(),
+      examples: examples.take(18).toList(),
     );
   }
+
+  /// Brand products from [raw]; [type] is the step's product type when
+  /// they belong to a step.
+  static List<ForYouExample> _examples(Object? raw, String? type) => [
+    for (final e in raw is List ? raw : const [])
+      if (e is Map)
+        if ((
+              AiText.clean(e['brand'], max: 40),
+              AiText.clean(e['product'], max: 80),
+              type ?? AiText.clean(e['productType'], max: 60),
+            )
+            case (final String b, final String p, final String t))
+          ForYouExample(b, p, t),
+  ];
 }
