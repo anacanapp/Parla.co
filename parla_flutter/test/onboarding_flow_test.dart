@@ -11,6 +11,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'support/fake_api.dart';
 import 'support/fake_reminders.dart';
+import 'support/sign_in_steps.dart';
 
 final _today = DateTime(2026, 11, 11);
 
@@ -138,8 +139,7 @@ void main() {
     await _tapText(tester, 'Get started');
     await _enterYear(tester, '1995');
     await _tapText(tester, 'Continue');
-    await tester.tap(find.byKey(const ValueKey('fake-sign-in')));
-    await tester.pumpAndSettle();
+    await registerOnSignIn(tester);
 
     final turkey = tester.widget<RadioListTile<String>>(
       find.byKey(const ValueKey('country-TR')),
@@ -155,8 +155,7 @@ void main() {
     await _enterYear(tester, '1995');
     await _tapText(tester, 'Продолжить');
 
-    await tester.tap(find.byKey(const ValueKey('fake-sign-in')));
-    await tester.pumpAndSettle();
+    await registerOnSignIn(tester);
 
     await tester.tap(find.byKey(const ValueKey('country-AZ')));
     await tester.pumpAndSettle();
@@ -208,8 +207,7 @@ void main() {
       'age gate', (tester) async {
     await _pumpApp(tester, prefs: {'language': 'en'});
     await _tapText(tester, 'I already have an account');
-    await tester.tap(find.byKey(const ValueKey('fake-sign-in')));
-    await tester.pumpAndSettle();
+    await loginOnSignIn(tester);
     expect(find.text('What year were you born?'), findsOneWidget);
   });
 }

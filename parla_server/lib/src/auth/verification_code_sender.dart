@@ -43,6 +43,9 @@ class DevelopmentCodeSender implements VerificationCodeSender {
   /// The last password reset code, so tests can use it.
   static String? lastStaffPasswordResetCode;
 
+  /// The last sign-in, registration or app reset code, so tests can use it.
+  static String? lastCode;
+
   @override
   Future<void> sendStaffPasswordReset(
     Session session, {
@@ -75,6 +78,7 @@ class DevelopmentCodeSender implements VerificationCodeSender {
     required String email,
     required String code,
   }) async {
+    lastCode = code;
     session.log(
       'Sign-in code (development only): $code',
       level: LogLevel.info,

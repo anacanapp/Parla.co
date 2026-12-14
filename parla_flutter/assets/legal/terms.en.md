@@ -43,8 +43,11 @@ this audience in mind.
 
 ## 3. Account and sign-in
 
-3.1. You sign in with a one-time code sent to your email. There is no
-password. You are therefore responsible for the security of your mailbox.
+3.1. You sign in with your email and a password. When you create an account or
+reset the password, a one-time confirmation code is sent to your email. Do not
+share your password and do not use it for other services. Because the password
+can be reset by email, you are also responsible for the security of your
+mailbox.
 
 3.2. The account is personal. Do not give it to anyone else and do not
 create an account in someone else's name.

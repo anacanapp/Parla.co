@@ -83,11 +83,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get close => 'Kapat';
 
   @override
-  String get signInTitle => 'Giriş yap veya hesap oluştur';
+  String get signInTitle => 'Giriş yap';
 
   @override
-  String get signInBody =>
-      'E-postana tek kullanımlık bir kod göndereceğiz. Şifre gerekmez.';
+  String get signInBody => 'E-postan ve şifrenle giriş yap.';
 
   @override
   String get signInFailed => 'Giriş yapılamadı. Tekrar dene.';
@@ -95,6 +94,87 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get signInLegalNote =>
       'Hesap oluşturarak Kullanım koşullarını kabul etmiş olursun. Verilerinin nasıl işlendiği Gizlilik politikasında açıklanır.';
+
+  @override
+  String get authRegisterTitle => 'Hesap oluştur';
+
+  @override
+  String get authRegisterBody =>
+      'E-postanı yaz. Onay için bir kod göndereceğiz, sonra bir şifre seçeceksin.';
+
+  @override
+  String get authResetTitle => 'Şifreni sıfırla';
+
+  @override
+  String get authResetBody =>
+      'Hesabının e-postasını yaz. Bir kod göndereceğiz, sonra yeni bir şifre seçeceksin.';
+
+  @override
+  String get authEmail => 'E-posta';
+
+  @override
+  String get authPassword => 'Şifre';
+
+  @override
+  String get authNewPassword => 'Yeni şifre';
+
+  @override
+  String get authPasswordRepeat => 'Şifreyi tekrar yaz';
+
+  @override
+  String get authPasswordRule => 'En az 8 karakter';
+
+  @override
+  String get authShowPassword => 'Şifreyi göster';
+
+  @override
+  String get authHidePassword => 'Şifreyi gizle';
+
+  @override
+  String get authSignIn => 'Giriş yap';
+
+  @override
+  String get authForgot => 'Şifreni mi unuttun?';
+
+  @override
+  String get authToRegister => 'Yeni misin? Hesap oluştur';
+
+  @override
+  String get authToLogin => 'Hesabın var mı? Giriş yap';
+
+  @override
+  String get authOldUser =>
+      'Daha önce kodla mı giriş yapıyordun? Şifre belirlemek için bir kez “Şifreni mi unuttun?” seçeneğine dokun.';
+
+  @override
+  String get authSendCode => 'Kodu gönder';
+
+  @override
+  String get authCode => '6 haneli kod';
+
+  @override
+  String authCodeSent(String email) {
+    return '$email adresine bir kod gönderdik. Kod 15 dakika geçerlidir.';
+  }
+
+  @override
+  String get authCodeMissing =>
+      'Kod gelmedi mi? Spam klasörüne bak. Bu e-postayla zaten bir hesap varsa giriş yap veya şifreni sıfırla.';
+
+  @override
+  String get authCheckCode => 'Devam et';
+
+  @override
+  String get authChangeEmail => 'E-postayı değiştir';
+
+  @override
+  String get authCreateAccount => 'Hesabı oluştur';
+
+  @override
+  String get authSavePassword => 'Şifreyi kaydet';
+
+  @override
+  String get authPasswordSaved => 'Şifre kaydedildi. Şimdi onunla giriş yap.';
 
   @override
   String get countryTitle => 'Nerede yaşıyorsun?';
@@ -2257,6 +2337,25 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get error_ai_unavailable =>
       'AI şu anda yanıt vermiyor. Biraz sonra tekrar dene.';
+
+  @override
+  String get error_auth_invalid_credentials => 'E-posta veya şifre yanlış.';
+
+  @override
+  String get error_auth_too_many_attempts =>
+      'Çok fazla deneme oldu. Birkaç dakika sonra tekrar dene.';
+
+  @override
+  String get error_auth_code_invalid => 'Kod yanlış veya süresi dolmuş.';
+
+  @override
+  String get error_auth_password_weak => 'Şifre en az 8 karakter olmalı.';
+
+  @override
+  String get error_auth_password_mismatch => 'Şifreler aynı değil.';
+
+  @override
+  String get error_auth_email_invalid => 'Geçerli bir e-posta adresi yaz.';
 
   @override
   String get error_ai_not_allowed =>

@@ -51,9 +51,24 @@ and expert checks in `docs/RELEASE.md` are done.
   (CON-2).
 - **Audit log (AUD-1, AUD-3).** Profile creation and every consent decision
   write an `audit_log` row with ids only.
-- **Email.** Sign-in uses one-time codes. `VerificationCodeSender` is our own
-  interface: development logs the code (without the email address), and
-  staging/production refuse to start until an approved provider is added.
+- **Sign-in (owner, 2026-12-14).** The app signs in with email and password
+  (`emailIdp.login`). Registration and "Forgot your password?" confirm the
+  address with an emailed code, then the person chooses a password. Rules in
+  `parla_shared` (`password_rules.dart`): 8 to 128 characters; staff need 12,
+  enforced in `EmailIdpEndpoint.login`, which answers a short staff password
+  like a wrong one. The server stores only the Argon2 hash (Serverpod email
+  provider, with the `emailSecretHashPepper`). Serverpod's limits apply: 5
+  failed sign-ins per email in 5 minutes, codes valid 15 minutes with 3
+  tries, 3 reset requests an hour; the WAF rate rule covers `/emailIdp`.
+  Unknown and known emails get the same answers (registration, reset,
+  sign-in). Accounts created with the earlier one-time code sign-in have no
+  password: "Forgot your password?" sets one (a hint on the sign-in screen
+  says so). The server keeps the one-time code sign-in for the admin panel
+  only. Reset codes go to staff with the admin template, to everyone else
+  with the app sign-in code message.
+- **Email.** `VerificationCodeSender` is our own interface: development logs
+  the code (without the email address), and staging/production send through
+  SMTP and refuse to start without its settings.
 - **Secrets.** `config/passwords.yaml` is git-ignored. Locally it is created by
   `tool/create_local_passwords.sh`; deployments use `SERVERPOD_PASSWORD_*`
   environment variables. CI runs gitleaks.

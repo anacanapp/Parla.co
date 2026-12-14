@@ -82,11 +82,10 @@ class AppLocalizationsUz extends AppLocalizations {
   String get close => 'Yopish';
 
   @override
-  String get signInTitle => 'Kir yoki hisob yarat';
+  String get signInTitle => 'Kirish';
 
   @override
-  String get signInBody =>
-      'Elektron pochtangga bir martalik kod yuboramiz. Parol kerak emas.';
+  String get signInBody => 'Pochtang va parolingni kiritib kir.';
 
   @override
   String get signInFailed => 'Kirish amalga oshmadi. Qayta urinib koʻr.';
@@ -94,6 +93,87 @@ class AppLocalizationsUz extends AppLocalizations {
   @override
   String get signInLegalNote =>
       'Hisob yaratish orqali Foydalanish shartlarini qabul qilgan boʻlasan. Maʼlumotlaring qanday qayta ishlanishi Maxfiylik siyosatida tavsiflangan.';
+
+  @override
+  String get authRegisterTitle => 'Hisob yaratish';
+
+  @override
+  String get authRegisterBody =>
+      'Pochtangni yoz. Tasdiqlash uchun kod yuboramiz, keyin parol tanlaysan.';
+
+  @override
+  String get authResetTitle => 'Parolni tiklash';
+
+  @override
+  String get authResetBody =>
+      'Hisobing pochtasini yoz. Kod yuboramiz, keyin yangi parol tanlaysan.';
+
+  @override
+  String get authEmail => 'E-pochta';
+
+  @override
+  String get authPassword => 'Parol';
+
+  @override
+  String get authNewPassword => 'Yangi parol';
+
+  @override
+  String get authPasswordRepeat => 'Parolni qayta yoz';
+
+  @override
+  String get authPasswordRule => 'Kamida 8 ta belgi';
+
+  @override
+  String get authShowPassword => 'Parolni ko‘rsatish';
+
+  @override
+  String get authHidePassword => 'Parolni yashirish';
+
+  @override
+  String get authSignIn => 'Kirish';
+
+  @override
+  String get authForgot => 'Parolni unutdingmi?';
+
+  @override
+  String get authToRegister => 'Yangimisan? Hisob yarat';
+
+  @override
+  String get authToLogin => 'Hisobing bormi? Kir';
+
+  @override
+  String get authOldUser =>
+      'Avval kod bilan kirarmiding? Parol o‘rnatish uchun bir marta “Parolni unutdingmi?” tugmasini bos.';
+
+  @override
+  String get authSendCode => 'Kodni yuborish';
+
+  @override
+  String get authCode => '6 xonali kod';
+
+  @override
+  String authCodeSent(String email) {
+    return '$email manziliga kod yubordik. U 15 daqiqa amal qiladi.';
+  }
+
+  @override
+  String get authCodeMissing =>
+      'Kod kelmadimi? Spam jildini tekshir. Bu pochtada hisob allaqachon bo‘lsa, kir yoki parolni tikla.';
+
+  @override
+  String get authCheckCode => 'Davom etish';
+
+  @override
+  String get authChangeEmail => 'Pochtani o‘zgartirish';
+
+  @override
+  String get authCreateAccount => 'Hisobni yaratish';
+
+  @override
+  String get authSavePassword => 'Parolni saqlash';
+
+  @override
+  String get authPasswordSaved => 'Parol saqlandi. Endi u bilan kir.';
 
   @override
   String get countryTitle => 'Qayerda yashaysan?';
@@ -2266,6 +2346,26 @@ class AppLocalizationsUz extends AppLocalizations {
   @override
   String get error_ai_unavailable =>
       'AI hozir javob bermayapti. Birozdan keyin qayta urinib ko‘r.';
+
+  @override
+  String get error_auth_invalid_credentials => 'Pochta yoki parol noto‘g‘ri.';
+
+  @override
+  String get error_auth_too_many_attempts =>
+      'Juda ko‘p urinish bo‘ldi. Bir necha daqiqadan keyin qayta urinib ko‘r.';
+
+  @override
+  String get error_auth_code_invalid => 'Kod noto‘g‘ri yoki muddati o‘tgan.';
+
+  @override
+  String get error_auth_password_weak =>
+      'Parol kamida 8 ta belgidan iborat bo‘lishi kerak.';
+
+  @override
+  String get error_auth_password_mismatch => 'Parollar bir xil emas.';
+
+  @override
+  String get error_auth_email_invalid => 'To‘g‘ri pochta manzilini yoz.';
 
   @override
   String get error_ai_not_allowed =>

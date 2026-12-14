@@ -82,11 +82,10 @@ class AppLocalizationsAz extends AppLocalizations {
   String get close => 'Bağla';
 
   @override
-  String get signInTitle => 'Daxil ol və ya hesab yarat';
+  String get signInTitle => 'Daxil ol';
 
   @override
-  String get signInBody =>
-      'E-poçtuna birdəfəlik kod göndərəcəyik. Şifrə lazım deyil.';
+  String get signInBody => 'E-poçtun və parolunla daxil ol.';
 
   @override
   String get signInFailed => 'Giriş alınmadı. Yenidən cəhd et.';
@@ -94,6 +93,87 @@ class AppLocalizationsAz extends AppLocalizations {
   @override
   String get signInLegalNote =>
       'Hesab yaratmaqla İstifadə şərtlərini qəbul etmiş olursan. Məlumatlarının necə emal olunduğu Məxfilik siyasətində təsvir olunur.';
+
+  @override
+  String get authRegisterTitle => 'Hesab yarat';
+
+  @override
+  String get authRegisterBody =>
+      'E-poçtunu yaz. Təsdiq üçün kod göndərəcəyik, sonra parol seçəcəksən.';
+
+  @override
+  String get authResetTitle => 'Parolu bərpa et';
+
+  @override
+  String get authResetBody =>
+      'Hesabının e-poçtunu yaz. Kod göndərəcəyik, sonra yeni parol seçəcəksən.';
+
+  @override
+  String get authEmail => 'E-poçt';
+
+  @override
+  String get authPassword => 'Parol';
+
+  @override
+  String get authNewPassword => 'Yeni parol';
+
+  @override
+  String get authPasswordRepeat => 'Parolu təkrar yaz';
+
+  @override
+  String get authPasswordRule => 'Ən azı 8 simvol';
+
+  @override
+  String get authShowPassword => 'Parolu göstər';
+
+  @override
+  String get authHidePassword => 'Parolu gizlət';
+
+  @override
+  String get authSignIn => 'Daxil ol';
+
+  @override
+  String get authForgot => 'Parolu unutmusan?';
+
+  @override
+  String get authToRegister => 'Yenisən? Hesab yarat';
+
+  @override
+  String get authToLogin => 'Hesabın var? Daxil ol';
+
+  @override
+  String get authOldUser =>
+      'Əvvəllər kodla daxil olurdun? Parol təyin etmək üçün bir dəfə “Parolu unutmusan?” düyməsinə toxun.';
+
+  @override
+  String get authSendCode => 'Kodu göndər';
+
+  @override
+  String get authCode => '6 rəqəmli kod';
+
+  @override
+  String authCodeSent(String email) {
+    return '$email ünvanına kod göndərdik. Kod 15 dəqiqə etibarlıdır.';
+  }
+
+  @override
+  String get authCodeMissing =>
+      'Kod gəlmədi? Spam qovluğuna bax. Bu e-poçtla artıq hesab varsa, daxil ol və ya parolu bərpa et.';
+
+  @override
+  String get authCheckCode => 'Davam et';
+
+  @override
+  String get authChangeEmail => 'E-poçtu dəyiş';
+
+  @override
+  String get authCreateAccount => 'Hesabı yarat';
+
+  @override
+  String get authSavePassword => 'Parolu saxla';
+
+  @override
+  String get authPasswordSaved => 'Parol saxlanıldı. İndi onunla daxil ol.';
 
   @override
   String get countryTitle => 'Harada yaşayırsan?';
@@ -2256,6 +2336,25 @@ class AppLocalizationsAz extends AppLocalizations {
   @override
   String get error_ai_unavailable =>
       'AI hazırda cavab vermir. Bir az sonra yenidən yoxla.';
+
+  @override
+  String get error_auth_invalid_credentials => 'E-poçt və ya parol yanlışdır.';
+
+  @override
+  String get error_auth_too_many_attempts =>
+      'Çox cəhd oldu. Bir neçə dəqiqədən sonra yenidən yoxla.';
+
+  @override
+  String get error_auth_code_invalid => 'Kod yanlışdır və ya vaxtı keçib.';
+
+  @override
+  String get error_auth_password_weak => 'Parol ən azı 8 simvol olmalıdır.';
+
+  @override
+  String get error_auth_password_mismatch => 'Parollar eyni deyil.';
+
+  @override
+  String get error_auth_email_invalid => 'Düzgün e-poçt ünvanı yaz.';
 
   @override
   String get error_ai_not_allowed =>

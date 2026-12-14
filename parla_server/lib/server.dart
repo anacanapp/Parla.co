@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:serverpod_auth_idp_server/core.dart';
+import 'package:parla_shared/parla_shared.dart';
 import 'package:serverpod_auth_idp_server/providers/email.dart';
 
 import 'src/account/retention.dart';
@@ -33,14 +34,13 @@ void run(List<String> args) async {
       JwtConfigFromPasswords(),
     ],
     identityProviderBuilders: [
-      // Passwordless sign-in with a one-time code sent by email (PRD US-01).
-      // Codes go through our own SMTP sender, not a hosted email service.
+      // Email and password sign-in (decision of 2026-12-14). Registration
+      // and password reset confirm the address with a code sent by email,
+      // through our own SMTP sender, not a hosted email service. Staff may
+      // also sign in to the panel with a one-time code (2026-11-22).
       EmailIdpConfigFromPasswords(
-        // Passwords are only used by staff for the admin panel; the app
-        // signs in with one-time codes. Staff may also sign in to the panel
-        // with a one-time code (decision of 2026-11-22).
-        passwordValidationFunction: (password) =>
-            password.length >= 12 && password.length <= 128,
+        // 8 to 128 characters; staff need 12 (EmailIdpEndpoint.login).
+        passwordValidationFunction: isAllowedPassword,
         sendOtpLoginVerificationCode:
             (
               session, {
@@ -53,7 +53,7 @@ void run(List<String> args) async {
               email: email,
               code: verificationCode,
             ),
-        // Reset codes go only to active staff (see staff_password_reset).
+        // Only called for an existing account (see staff_password_reset).
         sendPasswordResetVerificationCode:
             (
               session, {
@@ -61,7 +61,7 @@ void run(List<String> args) async {
               required passwordResetRequestId,
               required verificationCode,
               required transaction,
-            }) => sendStaffPasswordResetCode(
+            }) => sendPasswordResetCode(
               session,
               codeSender,
               email: email,

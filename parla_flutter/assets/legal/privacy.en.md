@@ -67,8 +67,13 @@ Parla does not ask for or store:
 
 ### 4.2. Sign-in data
 
-To sign in, a one-time code is sent to your email from info@anacan.az by
-SMTP. The sign-in session and the tokens that renew it are kept on the
+You sign in with your email and a password. The password itself is never
+stored: the server keeps only a one-way Argon2 hash of it, from which the
+password cannot be recovered, so nobody at Parla can see it. When you create
+an account or reset the password, a one-time code is sent to your email from
+info@anacan.az by SMTP to confirm that the address is yours. After several
+wrong attempts, sign-in with that email is paused for a few minutes to protect
+the account. The sign-in session and the tokens that renew it are kept on the
 server; short-lived access tokens expire on their own.
 
 ### 4.3. Consent records

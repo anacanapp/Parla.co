@@ -46,6 +46,7 @@ dependencies:
     path: ../parla_client
   parla_shared:
     path: ../parla_shared
+  serverpod_auth_idp_client: 4.1.1
   serverpod_auth_idp_flutter: 4.1.1
   serverpod_flutter: 4.1.1
   share_plus: ^13.3.1

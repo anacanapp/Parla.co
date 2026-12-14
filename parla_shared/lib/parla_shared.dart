@@ -17,6 +17,7 @@ export 'src/legal_texts.dart';
 export 'src/markets.dart';
 export 'src/media_rules.dart';
 export 'src/nutrition_rules.dart';
+export 'src/password_rules.dart';
 export 'src/pregnancy_recheck.dart';
 export 'src/product_preferences.dart';
 export 'src/quiz.dart';

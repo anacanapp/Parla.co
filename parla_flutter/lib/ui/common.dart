@@ -227,6 +227,11 @@ String errorMessage(AppLocalizations l10n, Object error) {
     'ai.limit' => l10n.error_ai_limit,
     'ai.not_allowed' => l10n.error_ai_not_allowed,
     'ai.unavailable' || 'ai.invalid' => l10n.error_ai_unavailable,
+    'auth.invalid_credentials' => l10n.error_auth_invalid_credentials,
+    'auth.too_many_attempts' => l10n.error_auth_too_many_attempts,
+    'auth.code_invalid' => l10n.error_auth_code_invalid,
+    'auth.password_weak' => l10n.error_auth_password_weak,
+    'auth.failed' => l10n.signInFailed,
     _ => l10n.errorGeneric,
   };
 }

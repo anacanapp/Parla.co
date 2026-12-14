@@ -83,11 +83,10 @@ class AppLocalizationsRu extends AppLocalizations {
   String get close => 'Закрыть';
 
   @override
-  String get signInTitle => 'Войди или создай аккаунт';
+  String get signInTitle => 'Вход';
 
   @override
-  String get signInBody =>
-      'Мы отправим одноразовый код на твою почту. Пароль не нужен.';
+  String get signInBody => 'Войди с помощью почты и пароля.';
 
   @override
   String get signInFailed => 'Не удалось войти. Попробуй ещё раз.';
@@ -95,6 +94,87 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get signInLegalNote =>
       'Создавая аккаунт, ты принимаешь Условия использования. Как обрабатываются твои данные, описано в Политике конфиденциальности.';
+
+  @override
+  String get authRegisterTitle => 'Создать аккаунт';
+
+  @override
+  String get authRegisterBody =>
+      'Введи почту. Мы отправим код для подтверждения, затем ты выберешь пароль.';
+
+  @override
+  String get authResetTitle => 'Восстановить пароль';
+
+  @override
+  String get authResetBody =>
+      'Введи почту своего аккаунта. Мы отправим код, затем ты выберешь новый пароль.';
+
+  @override
+  String get authEmail => 'Эл. почта';
+
+  @override
+  String get authPassword => 'Пароль';
+
+  @override
+  String get authNewPassword => 'Новый пароль';
+
+  @override
+  String get authPasswordRepeat => 'Повтори пароль';
+
+  @override
+  String get authPasswordRule => 'Не меньше 8 символов';
+
+  @override
+  String get authShowPassword => 'Показать пароль';
+
+  @override
+  String get authHidePassword => 'Скрыть пароль';
+
+  @override
+  String get authSignIn => 'Войти';
+
+  @override
+  String get authForgot => 'Забыла пароль?';
+
+  @override
+  String get authToRegister => 'Впервые здесь? Создай аккаунт';
+
+  @override
+  String get authToLogin => 'Уже есть аккаунт? Войди';
+
+  @override
+  String get authOldUser =>
+      'Раньше входила по коду? Нажми «Забыла пароль?» один раз, чтобы задать пароль.';
+
+  @override
+  String get authSendCode => 'Отправить код';
+
+  @override
+  String get authCode => 'Код из 6 цифр';
+
+  @override
+  String authCodeSent(String email) {
+    return 'Мы отправили код на $email. Он действует 15 минут.';
+  }
+
+  @override
+  String get authCodeMissing =>
+      'Код не пришёл? Проверь папку «Спам». Если с этой почтой уже есть аккаунт, войди или восстанови пароль.';
+
+  @override
+  String get authCheckCode => 'Продолжить';
+
+  @override
+  String get authChangeEmail => 'Изменить почту';
+
+  @override
+  String get authCreateAccount => 'Создать аккаунт';
+
+  @override
+  String get authSavePassword => 'Сохранить пароль';
+
+  @override
+  String get authPasswordSaved => 'Пароль сохранён. Теперь войди с ним.';
 
   @override
   String get countryTitle => 'Где ты живёшь?';
@@ -2287,6 +2367,26 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get error_ai_unavailable =>
       'ИИ сейчас не отвечает. Попробуй чуть позже.';
+
+  @override
+  String get error_auth_invalid_credentials => 'Неверная почта или пароль.';
+
+  @override
+  String get error_auth_too_many_attempts =>
+      'Слишком много попыток. Попробуй через несколько минут.';
+
+  @override
+  String get error_auth_code_invalid => 'Код неверный или истёк.';
+
+  @override
+  String get error_auth_password_weak =>
+      'Пароль должен быть не короче 8 символов.';
+
+  @override
+  String get error_auth_password_mismatch => 'Пароли не совпадают.';
+
+  @override
+  String get error_auth_email_invalid => 'Введи правильный адрес почты.';
 
   @override
   String get error_ai_not_allowed =>

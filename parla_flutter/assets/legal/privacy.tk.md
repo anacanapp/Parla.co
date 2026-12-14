@@ -67,8 +67,14 @@ Parla aşakdakylary soramaýar we saklamaýar:
 
 ### 4.2. Giriş maglumatlary
 
-Girişde e-poçtaňyza bir gezeklik kod iberilýär. Kod info@anacan.az salgysyndan
-SMTP arkaly iberilýär. Giriş sessiýasy we ony täzelemek üçin tokenler serwerde
+Giriş üçin e-poçtaňyz we parolyňyz ulanylýar. Parolyň özi hiç haçan
+saklanmaýar: serwerde diňe onuň Argon2 bilen taýýarlanan bir taraplaýyn heşi
+saklanýar, ondan paroly dikeldip bolmaýar, şonuň üçin Parla işgärleri
+parolyňyzy görüp bilmeýär. Hasap döredeniňizde ýa-da paroly dikeldeniňizde
+salgynyň size degişlidigini tassyklamak üçin e-poçtaňyza info@anacan.az
+salgysyndan SMTP arkaly bir gezeklik kod iberilýär. Birnäçe nädogry
+synanyşykdan soň hasaby goramak üçin şol e-poçta bilen giriş birnäçe minutlyk
+togtadylýar. Giriş sessiýasy we ony täzelemek üçin tokenler serwerde
 saklanýar; gysga möhletli giriş tokenleriniň möhleti öz-özünden gutarýar.
 
 ### 4.3. Razylyk ýazgylary

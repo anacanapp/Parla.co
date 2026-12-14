@@ -1,9 +1,9 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/widgets.dart';
 import 'package:parla_client/parla_client.dart';
 import 'package:parla_shared/parla_shared.dart';
+import 'package:serverpod_auth_idp_client/serverpod_auth_idp_client.dart';
 import 'package:serverpod_auth_idp_flutter/serverpod_auth_idp_flutter.dart';
 
 import 'parla_api.dart';
@@ -268,18 +268,92 @@ class ServerpodParlaApi implements ParlaApi {
   }
 
   @override
-  Widget buildSignIn(
-    BuildContext context, {
-    required VoidCallback onSignedIn,
-    required ValueChanged<Object> onError,
-  }) => SignInWidget(
-    client: _client,
-    onAuthenticated: onSignedIn,
-    onError: onError,
-    // Only email one-time codes are configured on the server for now.
-    // Apple and Google need their developer accounts first.
-    disableAnonymousSignInWidget: true,
+  Future<void> signInWithPassword(String email, String password) =>
+      _auth(() async {
+        final success = await _client.emailIdp.login(
+          email: email.trim(),
+          password: password,
+        );
+        await _client.auth.updateSignedInUser(success);
+      });
+
+  @override
+  Future<String> startRegistration(String email) => _auth(() async {
+    final id = await _client.emailIdp.startRegistration(email: email.trim());
+    return id.toString();
+  });
+
+  @override
+  Future<String> verifyRegistrationCode(String requestId, String code) => _auth(
+    () => _client.emailIdp.verifyRegistrationCode(
+      accountRequestId: UuidValue.fromString(requestId),
+      verificationCode: code.trim(),
+    ),
   );
+
+  @override
+  Future<void> finishRegistration(String token, String password) =>
+      _auth(() async {
+        final success = await _client.emailIdp.finishRegistration(
+          registrationToken: token,
+          password: password,
+        );
+        await _client.auth.updateSignedInUser(success);
+      });
+
+  @override
+  Future<String> startPasswordReset(String email) => _auth(() async {
+    final id = await _client.emailIdp.startPasswordReset(email: email.trim());
+    return id.toString();
+  });
+
+  @override
+  Future<String> verifyPasswordResetCode(String requestId, String code) =>
+      _auth(
+        () => _client.emailIdp.verifyPasswordResetCode(
+          passwordResetRequestId: UuidValue.fromString(requestId),
+          verificationCode: code.trim(),
+        ),
+      );
+
+  @override
+  Future<void> finishPasswordReset(String token, String password) => _auth(
+    () => _client.emailIdp.finishPasswordReset(
+      finishPasswordResetToken: token,
+      newPassword: password,
+    ),
+  );
+
+  /// Turns the sign-in errors into [ApiError] codes. The server answers a
+  /// wrong password and an unknown email the same way, and so does this.
+  Future<T> _auth<T>(Future<T> Function() call) async {
+    try {
+      return await call();
+    } on EmailAccountLoginException catch (e) {
+      throw ApiError(switch (e.reason) {
+        EmailAccountLoginExceptionReason.invalidCredentials =>
+          'auth.invalid_credentials',
+        EmailAccountLoginExceptionReason.tooManyAttempts =>
+          'auth.too_many_attempts',
+        _ => 'auth.failed',
+      });
+    } on EmailAccountRequestException catch (e) {
+      throw ApiError(_requestError(e.reason.name));
+    } on EmailAccountPasswordResetException catch (e) {
+      throw ApiError(_requestError(e.reason.name));
+    } on ApiError {
+      rethrow;
+    } on Object {
+      throw const ApiError('auth.failed');
+    }
+  }
+
+  static String _requestError(String reason) => switch (reason) {
+    'expired' || 'invalid' => 'auth.code_invalid',
+    'policyViolation' => 'auth.password_weak',
+    'tooManyAttempts' => 'auth.too_many_attempts',
+    _ => 'auth.failed',
+  };
 
   @override
   Future<bool> shopSalesOpen() => _guard(_client.shop.salesOpen);

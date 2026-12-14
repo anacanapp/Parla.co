@@ -252,17 +252,34 @@ class EndpointAuditAdmin extends _isc.EndpointRef {
 }
 
 /// By extending [EmailOtpIdpBaseEndpoint], the email identity provider
-/// endpoints, including the passwordless sign-in with one-time passwords, are
-/// made available on the server and enable the corresponding sign-in widget on
-/// the client.
-///
-/// Extend [EmailIdpBaseEndpoint] instead for the password based sign-in only.
+/// endpoints are made available: email and password sign-in for the app and
+/// the admin panel, registration and password reset with an emailed code,
+/// and the one-time code sign-in that staff may still use for the panel.
 /// {@category Endpoint}
 class EndpointEmailIdp extends _iaic.EndpointEmailOtpIdpBase {
   EndpointEmailIdp(_isc.EndpointCaller caller) : super(caller);
 
   @override
   String get name => 'emailIdp';
+
+  /// App users need at least [minPasswordLength] characters, staff at
+  /// least [staffMinPasswordLength]. The password rule of the email provider
+  /// does not know the address, so a staff member whose password is shorter
+  /// (set in the app, for example) cannot sign in with it anywhere until it
+  /// is reset in the admin panel. The answer is the same as for a wrong
+  /// password, so it does not reveal who is on the team.
+  @override
+  _ida.Future<_iacc.AuthSuccess> login({
+    required String email,
+    required String password,
+  }) => caller.callServerEndpoint<_iacc.AuthSuccess>(
+    'emailIdp',
+    'login',
+    {
+      'email': email,
+      'password': password,
+    },
+  );
 
   /// Starts a passwordless login by sending a one-time password to [email].
   ///
@@ -358,28 +375,6 @@ class EndpointEmailIdp extends _iaic.EndpointEmailOtpIdpBase {
     'finishOtpRegistration',
     {
       'otpLoginToken': otpLoginToken,
-      'password': password,
-    },
-  );
-
-  /// Logs in the user and returns a new session.
-  ///
-  /// Throws an [EmailAccountLoginException] in case of errors, with reason:
-  /// - [EmailAccountLoginExceptionReason.invalidCredentials] if the email or
-  ///   password is incorrect.
-  /// - [EmailAccountLoginExceptionReason.tooManyAttempts] if there have been
-  ///   too many failed login attempts.
-  ///
-  /// Throws an [AuthUserBlockedException] if the auth user is blocked.
-  @override
-  _ida.Future<_iacc.AuthSuccess> login({
-    required String email,
-    required String password,
-  }) => caller.callServerEndpoint<_iacc.AuthSuccess>(
-    'emailIdp',
-    'login',
-    {
-      'email': email,
       'password': password,
     },
   );

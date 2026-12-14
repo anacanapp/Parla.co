@@ -82,11 +82,10 @@ class AppLocalizationsKk extends AppLocalizations {
   String get close => 'Жабу';
 
   @override
-  String get signInTitle => 'Кір немесе аккаунт аш';
+  String get signInTitle => 'Кіру';
 
   @override
-  String get signInBody =>
-      'Поштаңа бір реттік код жібереміз. Құпиясөз қажет емес.';
+  String get signInBody => 'Поштаң мен құпиясөзіңмен кір.';
 
   @override
   String get signInFailed => 'Кіру сәтсіз аяқталды. Қайталап көр.';
@@ -94,6 +93,87 @@ class AppLocalizationsKk extends AppLocalizations {
   @override
   String get signInLegalNote =>
       'Аккаунт ашу арқылы Пайдалану шарттарын қабылдайсың. Деректеріңнің қалай өңделетіні Құпиялық саясатында сипатталған.';
+
+  @override
+  String get authRegisterTitle => 'Аккаунт ашу';
+
+  @override
+  String get authRegisterBody =>
+      'Поштаңды жаз. Растау үшін код жібереміз, содан кейін құпиясөз таңдайсың.';
+
+  @override
+  String get authResetTitle => 'Құпиясөзді қалпына келтіру';
+
+  @override
+  String get authResetBody =>
+      'Аккаунтыңның поштасын жаз. Код жібереміз, содан кейін жаңа құпиясөз таңдайсың.';
+
+  @override
+  String get authEmail => 'Эл. пошта';
+
+  @override
+  String get authPassword => 'Құпиясөз';
+
+  @override
+  String get authNewPassword => 'Жаңа құпиясөз';
+
+  @override
+  String get authPasswordRepeat => 'Құпиясөзді қайта жаз';
+
+  @override
+  String get authPasswordRule => 'Кемінде 8 таңба';
+
+  @override
+  String get authShowPassword => 'Құпиясөзді көрсету';
+
+  @override
+  String get authHidePassword => 'Құпиясөзді жасыру';
+
+  @override
+  String get authSignIn => 'Кіру';
+
+  @override
+  String get authForgot => 'Құпиясөзді ұмыттың ба?';
+
+  @override
+  String get authToRegister => 'Жаңасың ба? Аккаунт аш';
+
+  @override
+  String get authToLogin => 'Аккаунтың бар ма? Кір';
+
+  @override
+  String get authOldUser =>
+      'Бұрын кодпен кіретін бе едің? Құпиясөз орнату үшін бір рет «Құпиясөзді ұмыттың ба?» түймесін бас.';
+
+  @override
+  String get authSendCode => 'Кодты жіберу';
+
+  @override
+  String get authCode => '6 таңбалы код';
+
+  @override
+  String authCodeSent(String email) {
+    return '$email поштасына код жібердік. Ол 15 минут жарамды.';
+  }
+
+  @override
+  String get authCodeMissing =>
+      'Код келмеді ме? Спам қалтасын тексер. Бұл поштамен аккаунт бар болса, кір немесе құпиясөзді қалпына келтір.';
+
+  @override
+  String get authCheckCode => 'Жалғастыру';
+
+  @override
+  String get authChangeEmail => 'Поштаны өзгерту';
+
+  @override
+  String get authCreateAccount => 'Аккаунтты ашу';
+
+  @override
+  String get authSavePassword => 'Құпиясөзді сақтау';
+
+  @override
+  String get authPasswordSaved => 'Құпиясөз сақталды. Енді онымен кір.';
 
   @override
   String get countryTitle => 'Қай елде тұрасың?';
@@ -2257,6 +2337,26 @@ class AppLocalizationsKk extends AppLocalizations {
   @override
   String get error_ai_unavailable =>
       'AI қазір жауап бермей тұр. Сәл кейін қайта көр.';
+
+  @override
+  String get error_auth_invalid_credentials => 'Пошта немесе құпиясөз қате.';
+
+  @override
+  String get error_auth_too_many_attempts =>
+      'Тым көп әрекет. Бірнеше минуттан кейін қайта көр.';
+
+  @override
+  String get error_auth_code_invalid => 'Код қате немесе мерзімі өтіп кеткен.';
+
+  @override
+  String get error_auth_password_weak =>
+      'Құпиясөз кемінде 8 таңба болуы керек.';
+
+  @override
+  String get error_auth_password_mismatch => 'Құпиясөздер сәйкес емес.';
+
+  @override
+  String get error_auth_email_invalid => 'Дұрыс пошта мекенжайын жаз.';
 
   @override
   String get error_ai_not_allowed =>

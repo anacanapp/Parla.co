@@ -10,6 +10,7 @@ import 'test_tools/serverpod_test_tools.dart';
 /// Records what would be emailed.
 class _RecordingSender implements VerificationCodeSender {
   final resets = <String>[];
+  final codes = <String>[];
 
   @override
   Future<void> sendStaffPasswordReset(
@@ -23,7 +24,7 @@ class _RecordingSender implements VerificationCodeSender {
     Session session, {
     required String email,
     required String code,
-  }) async {}
+  }) async => codes.add('$email:$code');
 
   @override
   Future<void> sendStaffInvite(
@@ -34,7 +35,7 @@ class _RecordingSender implements VerificationCodeSender {
 }
 
 void main() {
-  withServerpod('Given a staff password reset', (sessionBuilder, endpoints) {
+  withServerpod('Given a password reset', (sessionBuilder, endpoints) {
     Future<UuidValue> account(String email) async {
       final db = sessionBuilder.build();
       final user = await const AuthUsers().create(db);
@@ -56,40 +57,55 @@ void main() {
           ),
         );
 
-    test('an active staff member gets the code by email', () async {
+    test('an active staff member gets the admin panel email', () async {
       await staff(await account('editor@example.com'));
       final sender = _RecordingSender();
-      await sendStaffPasswordResetCode(
+      await sendPasswordResetCode(
         sessionBuilder.build(),
         sender,
         email: ' Editor@Example.com ',
         code: '123456',
       );
       expect(sender.resets, [' Editor@Example.com :123456']);
+      expect(sender.codes, isEmpty);
     });
 
-    test(
-      'an app user, a stranger or a deactivated member gets nothing',
-      () async {
-        await account('user@example.com');
-        await staff(await account('gone@example.com'), active: false);
-        final sender = _RecordingSender();
-        for (final email in [
-          'user@example.com',
-          'nobody@example.com',
-          'gone@example.com',
-          '',
-        ]) {
-          await sendStaffPasswordResetCode(
-            sessionBuilder.build(),
-            sender,
-            email: email,
-            code: '123456',
-          );
-        }
-        expect(sender.resets, isEmpty);
-      },
-    );
+    test('an app user or a deactivated member gets the app email', () async {
+      await account('user@example.com');
+      await staff(await account('gone@example.com'), active: false);
+      final sender = _RecordingSender();
+      for (final email in ['user@example.com', 'gone@example.com']) {
+        await sendPasswordResetCode(
+          sessionBuilder.build(),
+          sender,
+          email: email,
+          code: '123456',
+        );
+      }
+      expect(sender.resets, isEmpty);
+      expect(sender.codes, [
+        'user@example.com:123456',
+        'gone@example.com:123456',
+      ]);
+    });
+
+    test('staff cannot sign in with a password under 12 characters', () async {
+      await staff(await account('editor@example.com'));
+      await expectLater(
+        endpoints.emailIdp.login(
+          sessionBuilder,
+          email: 'Editor@Example.com',
+          password: 'eight888',
+        ),
+        throwsA(
+          isA<EmailAccountLoginException>().having(
+            (e) => e.reason,
+            'reason',
+            EmailAccountLoginExceptionReason.invalidCredentials,
+          ),
+        ),
+      );
+    });
 
     test('the development sender keeps the code for tests', () async {
       await const DevelopmentCodeSender().sendStaffPasswordReset(

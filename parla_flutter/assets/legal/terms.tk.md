@@ -43,8 +43,11 @@ toparyny göz öňünde tutýar.
 
 ## 3. Hasap we giriş
 
-3.1. Giriş e-poçtaňyza iberilýän bir gezeklik kod bilen amala aşyrylýar.
-Açar söz ýok. Şonuň üçin e-poçta gutyňyzyň howpsuzlygyna özüňiz jogapkär.
+3.1. Giriş e-poçtaňyz we parolyňyz bilen amala aşyrylýar. Hasap döredilende we
+parol dikeldilende e-poçtaňyza bir gezeklik tassyklama kody iberilýär.
+Parolyňyzy başgalara bermäň we ony başga hyzmatlarda ulanmaň. Paroly e-poçta
+arkaly dikeldip bolýandygy sebäpli, e-poçta gutyňyzyň howpsuzlygyna hem özüňiz
+jogapkär.
 
 3.2. Hasap şahsydyr. Ony başga birine bermäň we başga biriniň adyndan hasap
 döretmäň.

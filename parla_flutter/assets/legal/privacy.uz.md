@@ -71,8 +71,14 @@ Parla quyidagilarni soʻramaydi va saqlamaydi:
 
 ### 4.2. Kirish maʼlumotlari
 
-Kirishda e-pochtangizga bir martalik kod yuboriladi. Kod info@anacan.az
-manzilidan SMTP orqali yuboriladi. Kirish seansi va uni yangilash uchun
+Kirish uchun e-pochtangiz va parolingiz ishlatiladi. Parolning oʻzi hech
+qachon saqlanmaydi: serverda faqat uning Argon2 yordamida olingan bir
+tomonlama xeshi saqlanadi, undan parolni tiklab boʻlmaydi, shuning uchun Parla
+xodimlari parolingizni koʻra olmaydi. Hisob yaratganingizda yoki parolni
+tiklaganingizda manzil sizniki ekanini tasdiqlash uchun e-pochtangizga
+info@anacan.az manzilidan SMTP orqali bir martalik kod yuboriladi. Bir necha
+notoʻgʻri urinishdan soʻng hisobni himoya qilish uchun shu e-pochta bilan
+kirish bir necha daqiqaga toʻxtatiladi. Kirish seansi va uni yangilash uchun
 tokenlar serverda saqlanadi; qisqa muddatli kirish tokenlarining amal qilish
 muddati oʻz-oʻzidan tugaydi.
 

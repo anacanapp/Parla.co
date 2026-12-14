@@ -1,4 +1,3 @@
-import 'package:flutter/widgets.dart';
 import 'package:parla_shared/parla_shared.dart';
 
 /// A rule violation reported by the server, identified by a stable [code]
@@ -362,10 +361,33 @@ abstract interface class ParlaApi {
   /// Signs out on this device.
   Future<void> signOut();
 
-  /// The sign-in UI (screens M-05 and M-06).
-  Widget buildSignIn(
-    BuildContext context, {
-    required VoidCallback onSignedIn,
-    required ValueChanged<Object> onError,
-  });
+  /// Signs in with email and password (screen M-05). Throws [ApiError]
+  /// with `auth.invalid_credentials` (a wrong password and an unknown email
+  /// look the same), `auth.too_many_attempts` or `auth.failed`.
+  Future<void> signInWithPassword(String email, String password);
+
+  /// Starts creating an account: a code is emailed to [email] unless it
+  /// already has an account (the answer is the same either way). Returns
+  /// the request id for [verifyRegistrationCode].
+  Future<String> startRegistration(String email);
+
+  /// Checks the emailed code. Returns the token for [finishRegistration].
+  /// Throws [ApiError] with `auth.code_invalid` or
+  /// `auth.too_many_attempts`.
+  Future<String> verifyRegistrationCode(String requestId, String code);
+
+  /// Creates the account with [password] and signs in. Throws [ApiError]
+  /// with `auth.password_weak` or `auth.code_invalid` (the token expired).
+  Future<void> finishRegistration(String token, String password);
+
+  /// Starts a password reset: a code is emailed to [email] if it has an
+  /// account (the answer is the same either way). Returns the request id.
+  Future<String> startPasswordReset(String email);
+
+  /// Checks the emailed reset code. Returns the token for
+  /// [finishPasswordReset].
+  Future<String> verifyPasswordResetCode(String requestId, String code);
+
+  /// Sets the new password. The user then signs in with it.
+  Future<void> finishPasswordReset(String token, String password);
 }

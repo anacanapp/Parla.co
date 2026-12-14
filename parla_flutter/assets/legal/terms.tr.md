@@ -42,8 +42,11 @@ dikkate alır.
 
 ## 3. Hesap ve giriş
 
-3.1. Giriş, e-postanıza gönderilen tek kullanımlık bir kodla yapılır. Şifre
-yoktur. Bu nedenle e-posta kutunuzun güvenliğinden siz sorumlusunuz.
+3.1. Giriş, e-postanız ve şifrenizle yapılır. Hesap oluştururken ve şifreyi
+sıfırlarken e-postanıza tek kullanımlık bir doğrulama kodu gönderilir.
+Şifrenizi başkasıyla paylaşmayın ve başka hizmetlerde kullanmayın. Şifre
+e-posta ile sıfırlanabildiği için e-posta kutunuzun güvenliğinden de siz
+sorumlusunuz.
 
 3.2. Hesap kişiseldir. Hesabınızı başkasına vermeyin ve başkası adına hesap
 oluşturmayın.

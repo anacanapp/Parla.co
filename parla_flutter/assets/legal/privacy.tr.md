@@ -66,10 +66,15 @@ Parla aşağıdakileri sormaz ve saklamaz:
 
 ### 4.2. Giriş verileri
 
-Girişte e-postanıza tek kullanımlık bir kod gönderilir. Kod info@anacan.az
-adresinden SMTP ile gönderilir. Giriş oturumu ve oturumu yenilemek için
-kullanılan token'lar sunucuda saklanır; kısa süreli giriş token'larının
-süresi kendiliğinden sona erer.
+Giriş için e-postanız ve şifreniz kullanılır. Şifrenin kendisi hiçbir zaman
+saklanmaz: sunucuda yalnızca şifreden geri elde edilemeyen tek yönlü bir
+Argon2 özeti saklanır, bu nedenle Parla çalışanları şifrenizi göremez. Hesap
+oluşturduğunuzda veya şifrenizi sıfırladığınızda, adresin size ait olduğunu
+doğrulamak için e-postanıza info@anacan.az adresinden SMTP ile tek kullanımlık
+bir kod gönderilir. Birkaç hatalı denemeden sonra hesabı korumak için o
+e-postayla giriş birkaç dakikalığına durdurulur. Giriş oturumu ve oturumu
+yenilemek için kullanılan token'lar sunucuda saklanır; kısa süreli giriş
+token'larının süresi kendiliğinden sona erer.
 
 ### 4.3. Rıza kayıtları
 
