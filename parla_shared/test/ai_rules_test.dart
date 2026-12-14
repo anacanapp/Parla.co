@@ -315,4 +315,43 @@ void main() {
     }
     expect(onboardingConsentKinds, isNot(contains(ConsentKind.ai)));
   });
+
+  test('"Sənə özəl" has no "up to 3" limit and keeps up to 10 steps', () {
+    for (final qs in forYouQuestions.values) {
+      for (final q in qs) {
+        expect(q.maxChoices, isNull, reason: q.id);
+        expect(q.text['az'], isNot(contains('3-ə qədər')), reason: q.id);
+      }
+    }
+    final answers = {
+      for (final q in forYouQuestions['makeup']!) q.id: [q.options.first.id],
+    };
+    answers['focus'] = ['base', 'eyes', 'brows', 'lips', 'cheeks'];
+    expect(ForYouRules.answersValid('makeup', answers), isTrue);
+
+    final advice = ForYouAdvice.fromJson(
+      {
+        'summary': 'Tam makiyaj.',
+        'steps': [
+          for (var i = 0; i < 12; i++)
+            {
+              'when': 'as_needed',
+              'productType': 'Addım $i',
+              'ingredients': <String>[],
+              'why': 'Səbəb.',
+              'products': [
+                {'brand': 'A$i', 'product': 'P'},
+                {'brand': 'B$i', 'product': 'P'},
+                {'brand': 'C$i', 'product': 'P'},
+              ],
+            },
+        ],
+        'catalog': [],
+      },
+      section: 'makeup',
+      language: 'az',
+    )!;
+    expect(advice.steps, hasLength(ForYouAdvice.maxSteps));
+    expect(advice.examples, hasLength(30));
+  });
 }

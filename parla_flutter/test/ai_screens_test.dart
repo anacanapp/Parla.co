@@ -15,7 +15,10 @@ import 'support/fake_api.dart';
 import 'support/fake_reminders.dart';
 
 /// Signed-in user with the health consent, on Discover.
-Future<(FakeApi, MemoryHabitStore)> _open(WidgetTester tester) async {
+Future<(FakeApi, MemoryHabitStore)> _open(
+  WidgetTester tester, {
+  Map<String, List<PublishedItem>> published = const {},
+}) async {
   tester.view.physicalSize = const Size(390 * 3, 844 * 3);
   tester.view.devicePixelRatio = 3;
   addTearDown(tester.view.reset);
@@ -26,6 +29,7 @@ Future<(FakeApi, MemoryHabitStore)> _open(WidgetTester tester) async {
     ..signedIn = true
     ..profile = const ProfileSummary(countryCode: 'AZ', language: 'en')
     ..healthConsent = true;
+  api.published.addAll(published);
   final sport = MemoryHabitStore();
   await tester.pumpWidget(
     ParlaApp(
@@ -290,6 +294,95 @@ void main() {
     expect(
       find.text("You've reached today's limit. Try again tomorrow."),
       findsOneWidget,
+    );
+  });
+
+  testWidgets('"Just for you" make-up takes every area and shows catalogue '
+      'products with picture and price', (tester) async {
+    PublishedItem product(int id, String slug, Map<String, Object?> data) =>
+        PublishedItem(
+          id: id,
+          kind: 'product',
+          slug: slug,
+          category: 'makeup',
+          publishedAt: DateTime.utc(2026, 11, id),
+          data: {
+            'brand': 'Brand',
+            'price': '24.90',
+            'sale': 'redirect',
+            'url': 'https://partner.az/p/$slug',
+            ...data,
+          },
+        );
+    final (api, _) = await _open(
+      tester,
+      published: {
+        'product': [
+          product(7, 'lip-tint', {
+            'name': {'az': 'Dodaq', 'ru': 'Губы', 'en': 'Lip tint'},
+          }),
+          product(8, 'brow-gel', {
+            'name': {'az': 'Qaş', 'ru': 'Брови', 'en': 'Brow gel'},
+            'campaign': 2,
+            'sponsor': 'Brand X',
+            'price': '15.00',
+          }),
+        ],
+      },
+    );
+    api.consents[ConsentKind.ai] = true;
+    api.aiForYouAnswer = {
+      'section': 'makeup',
+      'language': 'en',
+      'summary': 'A natural full look.',
+      'steps': [
+        for (var i = 0; i < 10; i++)
+          {
+            'when': 'as_needed',
+            'productType': 'Step $i',
+            'ingredients': <String>[],
+            'why': 'Because.',
+            'products': <Object>[],
+          },
+      ],
+      'avoid': <String>[],
+      'tips': <String>[],
+      'catalog': [8, 7],
+      'seeDoctor': false,
+    };
+    await _tap(tester, find.byKey(const ValueKey('discover-for-you')));
+    await _tap(tester, find.byKey(const ValueKey('for-you-makeup')));
+    await _answerForYou(tester, 'makeup');
+    // No "up to 3": every area can be chosen.
+    for (final o in ['eyes', 'brows', 'lips', 'cheeks']) {
+      await _tap(tester, find.byKey(ValueKey('fy-focus-$o')));
+    }
+    await _tap(tester, find.text('Get my suggestions'));
+    final sent = jsonDecode(api.aiCalls.single.$2) as Map;
+    expect(sent['focus'], hasLength(5));
+    await tester.scrollUntilVisible(find.text('Step 9'), 300);
+    expect(find.text('Step 9'), findsOneWidget);
+
+    final brow = find.byKey(
+      const ValueKey('fy-product-8'),
+      skipOffstage: false,
+    );
+    await tester.scrollUntilVisible(brow, 200);
+    await tester.pumpAndSettle();
+    expect(find.text('Brow gel'), findsOneWidget);
+    expect(find.text('15.00 ₼'), findsOneWidget);
+    expect(find.text('Ad · Brand X'), findsOneWidget);
+    expect(find.text('24.90 ₼', skipOffstage: false), findsOneWidget);
+    // The sponsored product does not jump the AI's order.
+    expect(
+      tester.getTopLeft(brow).dy,
+      lessThan(
+        tester
+            .getTopLeft(
+              find.byKey(const ValueKey('fy-product-7'), skipOffstage: false),
+            )
+            .dy,
+      ),
     );
   });
 }

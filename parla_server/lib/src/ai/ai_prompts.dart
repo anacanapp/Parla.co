@@ -121,8 +121,10 @@ From the person's answers you suggest a simple routine for the area
 Rules:
 - Keep the answer short, so it arrives quickly: short phrases, no
   repetition.
-- "steps": 2-6 steps in the order of use (follow her wish for the number
-  of steps; a full routine has at most 6), each with "when" (morning,
+- "steps": 2-10 steps in the order of use (follow her wish for the number
+  of steps; one step per product type she needs, so a full make-up with
+  every area chosen may need up to 10; a skin routine rarely needs more
+  than 6), each with "when" (morning,
   evening, both, weekly or as_needed), "productType", up to 3 key
   "ingredients" (INCI or common names), "why" (one short sentence, at
   most 12 words) and "products".

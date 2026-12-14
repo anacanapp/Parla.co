@@ -407,6 +407,16 @@ The server alone talks to it (`lib/src/ai/`); the app never does.
   2-3 brand products (`ForYouStep.products`, different brands), each with
   "Check it". The advice's `examples` list repeats them for app versions
   that only show that list. About 15 seconds with 6 steps.
+- **No "up to 3" (owner, 2026-12-14):** every multiple-choice question
+  takes as many answers as she likes (a full make-up: base, eyes, brows,
+  lips and cheeks), so the AI writes 2-10 steps (`ForYouAdvice.maxSteps`,
+  `maxTokens` 4000): about 20-25 seconds for a full make-up.
+- **Catalogue cards (owner, 2026-12-14):** Parla catalogue products in the
+  advice show the picture, brand, name, price and the "Ad · brand" label,
+  with the Shop's price note, and open the product page, where "Buy" asks
+  before leaving for the partner (the affiliate path). AI brand examples
+  have no price or picture: the AI would make them up. Pictures for them
+  from Open Beauty Facts are not done (see the open question in the PR).
 - **"Check it"** opens the ingredient search with the brand and product
   name. Open Beauty Facts often finds nothing for a full name, so the
   server tries shorter forms when the first finds nothing
