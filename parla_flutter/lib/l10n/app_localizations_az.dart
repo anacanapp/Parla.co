@@ -2338,7 +2338,7 @@ class AppLocalizationsAz extends AppLocalizations {
   String get coachStart => 'Proqramı başlat';
 
   @override
-  String get coachUseRules => 'Standart plana qayıt';
+  String get coachUseRules => 'Hazır plana keç';
 
   @override
   String get forYouTitle => 'Sənə özəl';
@@ -2421,4 +2421,13 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get aiShort => 'AI';
+
+  @override
+  String get coachUseMine => 'AI planımı istifadə et';
+
+  @override
+  String get coachMyPlan => 'AI planım';
+
+  @override
+  String get sportReadyPlan => 'Hazır plan';
 }

@@ -681,7 +681,7 @@
   "coachWeek": "{week}-nji hepde",
   "coachNotes": "Tälimçiniň bellikleri",
   "coachStart": "Maksatnamany başla",
-  "coachUseRules": "Adaty meýilnama gaýt",
+  "coachUseRules": "Taýýar meýilnama geç",
   "forYouTitle": "Diňe saňa",
   "forYouHint": "Ýüz, makiýaž, beden, el-aýak we saç baradaky soraglara jogap ber, saňa laýyk önüm görnüşlerini we brendleri hödürläliň.",
   "forYouFace": "Ýüz idegi",
@@ -707,5 +707,8 @@
   "forYouDoctorBody": "Saýlan alamatlaryň sebäpli önüm hödürlemeýäris. Sebäbini dermatolog ýa-da lukman barlasyn, soň yzyna gel.",
   "forYouSponsored": "Mahabat",
   "forYouPrivacy": "AI-a diňe saýlan jogaplaryň, ýaş aralygyň we dil iberilýär; adyň, e-poçtaň we hasap belgiň iberilmeýär. Netijeler diňe şu telefonda saklanýar.",
-  "aiShort": "AI"
+  "aiShort": "AI",
+  "coachUseMine": "AI meýilnamamy ulan",
+  "coachMyPlan": "AI meýilnamam",
+  "sportReadyPlan": "Taýýar meýilnama"
 }

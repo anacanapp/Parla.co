@@ -2348,7 +2348,7 @@ class AppLocalizationsUz extends AppLocalizations {
   String get coachStart => 'Dasturni boshlash';
 
   @override
-  String get coachUseRules => 'Oddiy rejaga qaytish';
+  String get coachUseRules => 'Tayyor rejaga o‘tish';
 
   @override
   String get forYouTitle => 'Faqat sen uchun';
@@ -2431,4 +2431,13 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get aiShort => 'AI';
+
+  @override
+  String get coachUseMine => 'AI rejamni ishlatish';
+
+  @override
+  String get coachMyPlan => 'AI rejam';
+
+  @override
+  String get sportReadyPlan => 'Tayyor reja';
 }

@@ -1317,7 +1317,7 @@
   "@coachNotes": {},
   "coachStart": "Start this plan",
   "@coachStart": {},
-  "coachUseRules": "Back to the standard plan",
+  "coachUseRules": "Switch to the ready plan",
   "@coachUseRules": {},
   "forYouTitle": "Just for you",
   "@forYouTitle": {},
@@ -1370,5 +1370,11 @@
   "forYouPrivacy": "Only your chosen answers, age range and language go to the AI; not your name, email or account number. Results are kept on this phone only.",
   "@forYouPrivacy": {},
   "aiShort": "AI",
-  "@aiShort": {"description": "Short label for features made with AI."}
+  "@aiShort": {"description": "Short label for features made with AI."},
+  "coachUseMine": "Use my AI plan",
+  "@coachUseMine": {},
+  "coachMyPlan": "My AI plan",
+  "@coachMyPlan": {},
+  "sportReadyPlan": "Ready plan",
+  "@sportReadyPlan": {}
 }

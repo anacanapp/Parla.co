@@ -30,6 +30,10 @@ class SportBook extends SyncedDocument {
   /// for (same start day); a new fitness answer set drops it.
   CoachPlan? _coach;
 
+  /// Whether fitness follows the AI plan; off keeps it for later and shows
+  /// the ready plan (owner, 2026-12-14: both stay, she switches).
+  bool _coachOn = true;
+
   @override
   int get format => SportRules.format;
 
@@ -88,9 +92,13 @@ class SportBook extends SyncedDocument {
     );
   }
 
+  /// The AI coach's plan in use for fitness, or `null` when the ready
+  /// plan is chosen or there is no usable AI plan.
+  CoachPlan? get coach => _coachOn ? coachPlan : null;
+
   /// The AI coach's plan while it fits the fitness answers (same month,
-  /// no doctor's limit, not pregnant or after birth), else `null`.
-  CoachPlan? get coach {
+  /// no doctor's limit, not pregnant or after birth), used or not.
+  CoachPlan? get coachPlan {
     final a = _answers;
     final c = _coach;
     if (a == null || c == null || c.start != a.start) return null;
@@ -99,10 +107,17 @@ class SportBook extends SyncedDocument {
     return c;
   }
 
-  /// Uses [plan] (from the AI coach) for fitness, or the rule-based plan
-  /// again when `null`.
-  Future<void> setCoach(CoachPlan? plan) {
+  /// Keeps [plan] (from the AI coach) and uses it for fitness.
+  Future<void> setCoach(CoachPlan plan) {
     _coach = plan;
+    _coachOn = true;
+    return changed();
+  }
+
+  /// Switches fitness between the AI plan ([on]) and the ready plan;
+  /// neither is deleted.
+  Future<void> useCoach(bool on) {
+    _coachOn = on;
     return changed();
   }
 
@@ -306,6 +321,7 @@ class SportBook extends SyncedDocument {
     'sound': _sound,
     'videoSound': _videoSound,
     if (_coach != null) 'coach': _coach!.toJson(),
+    if (_coach != null) 'coachOn': _coachOn,
   };
 
   @override
@@ -343,6 +359,7 @@ class SportBook extends SyncedDocument {
     _sound = json['sound'] as bool? ?? true;
     _videoSound = json['videoSound'] as bool? ?? true;
     _coach = CoachPlan.fromJson(json['coach']);
+    _coachOn = json['coachOn'] as bool? ?? true;
     // Answers from before the monthly plan: the month starts this Monday.
     final monday = SportMonth.keyOf(weekStart(_clock()));
     if (_answers != null && _answers!.start == null) {
@@ -363,6 +380,7 @@ class SportBook extends SyncedDocument {
     _sound = true;
     _videoSound = true;
     _coach = null;
+    _coachOn = true;
   }
 
   @override

@@ -2344,7 +2344,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get coachStart => 'პროგრამის დაწყება';
 
   @override
-  String get coachUseRules => 'სტანდარტულ გეგმაზე დაბრუნება';
+  String get coachUseRules => 'მზა გეგმაზე გადასვლა';
 
   @override
   String get forYouTitle => 'სპეციალურად შენთვის';
@@ -2427,4 +2427,13 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get aiShort => 'AI';
+
+  @override
+  String get coachUseMine => 'ჩემი AI გეგმის გამოყენება';
+
+  @override
+  String get coachMyPlan => 'ჩემი AI გეგმა';
+
+  @override
+  String get sportReadyPlan => 'მზა გეგმა';
 }

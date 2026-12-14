@@ -2369,7 +2369,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get coachStart => 'Начать программу';
 
   @override
-  String get coachUseRules => 'Вернуться к обычному плану';
+  String get coachUseRules => 'Перейти на готовый план';
 
   @override
   String get forYouTitle => 'Специально для тебя';
@@ -2452,4 +2452,13 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get aiShort => 'ИИ';
+
+  @override
+  String get coachUseMine => 'Использовать мой план от ИИ';
+
+  @override
+  String get coachMyPlan => 'Мой план ИИ';
+
+  @override
+  String get sportReadyPlan => 'Готовый план';
 }

@@ -2361,7 +2361,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get coachStart => 'Start this plan';
 
   @override
-  String get coachUseRules => 'Back to the standard plan';
+  String get coachUseRules => 'Switch to the ready plan';
 
   @override
   String get forYouTitle => 'Just for you';
@@ -2444,4 +2444,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aiShort => 'AI';
+
+  @override
+  String get coachUseMine => 'Use my AI plan';
+
+  @override
+  String get coachMyPlan => 'My AI plan';
+
+  @override
+  String get sportReadyPlan => 'Ready plan';
 }

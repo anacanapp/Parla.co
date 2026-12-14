@@ -2343,7 +2343,7 @@ class AppLocalizationsTk extends AppLocalizations {
   String get coachStart => 'Maksatnamany başla';
 
   @override
-  String get coachUseRules => 'Adaty meýilnama gaýt';
+  String get coachUseRules => 'Taýýar meýilnama geç';
 
   @override
   String get forYouTitle => 'Diňe saňa';
@@ -2426,4 +2426,13 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get aiShort => 'AI';
+
+  @override
+  String get coachUseMine => 'AI meýilnamamy ulan';
+
+  @override
+  String get coachMyPlan => 'AI meýilnamam';
+
+  @override
+  String get sportReadyPlan => 'Taýýar meýilnama';
 }

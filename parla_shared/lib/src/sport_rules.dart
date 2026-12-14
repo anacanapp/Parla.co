@@ -883,6 +883,7 @@ abstract final class SportRules {
       'sound',
       'videoSound',
       'coach',
+      'coachOn',
     };
     if (!json.keys.every(keys.contains)) {
       return false;
@@ -899,6 +900,9 @@ abstract final class SportRules {
     // The AI coach's plan for the fitness section (see ai_rules.dart).
     final coach = json['coach'];
     if (coach != null && CoachPlan.fromJson(coach) == null) return false;
+    // Whether fitness uses the AI plan (true) or the ready plan.
+    final coachOn = json['coachOn'];
+    if (coachOn != null && coachOn is! bool) return false;
 
     // Answers of the other planned sections; fitness stays in "answers"
     // so older documents keep working.

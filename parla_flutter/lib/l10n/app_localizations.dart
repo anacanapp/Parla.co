@@ -4201,7 +4201,7 @@ abstract class AppLocalizations {
   /// No description provided for @coachUseRules.
   ///
   /// In en, this message translates to:
-  /// **'Back to the standard plan'**
+  /// **'Switch to the ready plan'**
   String get coachUseRules;
 
   /// No description provided for @forYouTitle.
@@ -4359,6 +4359,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'AI'**
   String get aiShort;
+
+  /// No description provided for @coachUseMine.
+  ///
+  /// In en, this message translates to:
+  /// **'Use my AI plan'**
+  String get coachUseMine;
+
+  /// No description provided for @coachMyPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'My AI plan'**
+  String get coachMyPlan;
+
+  /// No description provided for @sportReadyPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready plan'**
+  String get sportReadyPlan;
 }
 
 class _AppLocalizationsDelegate

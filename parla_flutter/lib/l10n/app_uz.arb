@@ -681,7 +681,7 @@
   "coachWeek": "{week}-hafta",
   "coachNotes": "Murabbiy izohlari",
   "coachStart": "Dasturni boshlash",
-  "coachUseRules": "Oddiy rejaga qaytish",
+  "coachUseRules": "Tayyor rejaga o‘tish",
   "forYouTitle": "Faqat sen uchun",
   "forYouHint": "Yuz, makiyaj, tana, qo‘l-oyoq va soch bo‘yicha savollarga javob ber, senga mos mahsulot turlari va brendlarni taklif qilamiz.",
   "forYouFace": "Yuz parvarishi",
@@ -707,5 +707,8 @@
   "forYouDoctorBody": "Tanlagan belgilaring sababli mahsulot taklif qilmaymiz. Sababini dermatolog yoki shifokor tekshirsin, keyin qaytib kel.",
   "forYouSponsored": "Reklama",
   "forYouPrivacy": "AI’ga faqat tanlagan javoblaring, yosh oralig‘ing va til yuboriladi; isming, pochtang va hisob raqaming yuborilmaydi. Natijalar faqat shu telefonda saqlanadi.",
-  "aiShort": "AI"
+  "aiShort": "AI",
+  "coachUseMine": "AI rejamni ishlatish",
+  "coachMyPlan": "AI rejam",
+  "sportReadyPlan": "Tayyor reja"
 }

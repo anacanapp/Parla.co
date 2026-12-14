@@ -2339,7 +2339,7 @@ class AppLocalizationsKk extends AppLocalizations {
   String get coachStart => 'Бағдарламаны бастау';
 
   @override
-  String get coachUseRules => 'Қалыпты жоспарға оралу';
+  String get coachUseRules => 'Дайын жоспарға ауысу';
 
   @override
   String get forYouTitle => 'Тек саған';
@@ -2422,4 +2422,13 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get aiShort => 'AI';
+
+  @override
+  String get coachUseMine => 'AI жоспарымды қолдану';
+
+  @override
+  String get coachMyPlan => 'AI жоспарым';
+
+  @override
+  String get sportReadyPlan => 'Дайын жоспар';
 }

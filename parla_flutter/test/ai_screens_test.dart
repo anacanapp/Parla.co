@@ -161,12 +161,20 @@ void main() {
     expect(stored['coach'], isNotNull);
     expect(find.text('The AI plan is in use'), findsOneWidget);
 
-    // Back to the standard plan.
+    // The ready plan comes back without deleting the AI plan.
     await _tap(tester, find.byKey(const ValueKey('sport-coach')));
     await _tap(tester, find.byKey(const ValueKey('coach-rules')));
+    var doc = jsonDecode(sport.data['user-1']!) as Map;
+    expect(doc['coach'], isNotNull);
+    expect(doc['coachOn'], isFalse);
+
+    // The switch on Fitness goes back to the AI plan.
+    await _tap(tester, find.byKey(const ValueKey('sport-plan-ai')));
+    doc = jsonDecode(sport.data['user-1']!) as Map;
+    expect(doc['coachOn'], isTrue);
     expect(
-      (jsonDecode(sport.data['user-1']!) as Map).containsKey('coach'),
-      isFalse,
+      find.text('The AI plan is in use', skipOffstage: false),
+      findsOneWidget,
     );
   });
 

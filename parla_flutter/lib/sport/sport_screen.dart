@@ -96,8 +96,23 @@ class _SportScreenState extends State<SportScreen> {
                 final section => [
                   if (book.planOf(section) == null)
                     _Intro(section: section)
-                  else
+                  else ...[
+                    // Owner 2026-12-14: the ready plan and the AI plan
+                    // both stay; she picks which one fitness follows.
+                    if (section == 'fitness' && book.coachPlan != null) ...[
+                      WarmSegmented<bool>(
+                        values: const [false, true],
+                        labelOf: (ai) =>
+                            ai ? l10n.coachMyPlan : l10n.sportReadyPlan,
+                        keyOf: (ai) =>
+                            ValueKey('sport-plan-${ai ? 'ai' : 'ready'}'),
+                        selected: book.coach != null,
+                        onChanged: book.useCoach,
+                      ),
+                      const SizedBox(height: 14),
+                    ],
                     _PlanView(book: book, section: section),
+                  ],
                 ],
               },
             ],
