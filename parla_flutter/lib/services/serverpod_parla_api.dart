@@ -323,6 +323,17 @@ class ServerpodParlaApi implements ParlaApi {
     );
   }
 
+  @override
+  Future<String> aiCoachPlan(String requestJson, String language) =>
+      _guard(() => _client.ai.coachPlan(requestJson, language));
+
+  @override
+  Future<String> aiForYou(
+    String section,
+    String answersJson,
+    String language,
+  ) => _guard(() => _client.ai.forYou(section, answersJson, language));
+
   Future<T> _guard<T>(Future<T> Function() call) async {
     try {
       return await call();

@@ -2238,4 +2238,210 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get appearanceDark => 'Dark';
+
+  @override
+  String get consentAiTitle => 'AI personalisation';
+
+  @override
+  String get aiConsentAgree => 'I agree';
+
+  @override
+  String get aiConsentLater => 'Not now';
+
+  @override
+  String get aiHealthNeeded =>
+      'This needs your health data consent first. You can give it in Privacy.';
+
+  @override
+  String get aiOpenPrivacy => 'Open Privacy';
+
+  @override
+  String get aiBadge => 'Made with AI';
+
+  @override
+  String get aiDisclaimer =>
+      'This is general advice and does not replace a doctor or specialist. If you feel pain, redness or discomfort, stop and see a doctor.';
+
+  @override
+  String get aiWorking => 'Working on it, this can take 20–30 seconds…';
+
+  @override
+  String get aiChooseAll => 'Choose an answer for every question.';
+
+  @override
+  String get error_ai_consent_required =>
+      'This needs the health data and AI personalisation consents.';
+
+  @override
+  String get error_ai_limit =>
+      'You\'ve reached today\'s limit. Try again tomorrow.';
+
+  @override
+  String get error_ai_unavailable =>
+      'The AI isn\'t answering right now. Try again a little later.';
+
+  @override
+  String get error_ai_not_allowed =>
+      'We don\'t build an AI plan with a doctor\'s limit, during pregnancy or after giving birth. The standard plan still follows your answers; agree on workouts with your doctor.';
+
+  @override
+  String get coachRowTitle => 'AI coach: a plan made for you';
+
+  @override
+  String get coachRowActive => 'The AI plan is in use';
+
+  @override
+  String get coachTitle => 'AI coach';
+
+  @override
+  String get coachIntro =>
+      'We add a few questions to your sport answers, and the AI builds a 4-week programme from Parla\'s exercises. You\'ll see it before it starts.';
+
+  @override
+  String get coachNeedsQuiz =>
+      'Answer the sport questions first, then the AI coach can build your plan.';
+
+  @override
+  String get coachExperience => 'How long have you trained regularly?';
+
+  @override
+  String get coachExpNone => 'I haven\'t started yet';
+
+  @override
+  String get coachExpUnder6m => 'Less than 6 months';
+
+  @override
+  String get coachExp6to24m => '6 months – 2 years';
+
+  @override
+  String get coachExpOver2y => 'More than 2 years';
+
+  @override
+  String get coachActivity => 'How active are you during the day?';
+
+  @override
+  String get coachActLow => 'Low: I sit most of the day';
+
+  @override
+  String get coachActSome => 'Some: I walk a bit every day';
+
+  @override
+  String get coachActActive => 'Active: I\'m on my feet or walk a lot';
+
+  @override
+  String get coachEquipment => 'What do you have at home?';
+
+  @override
+  String get coachEqMat => 'A mat';
+
+  @override
+  String get coachEqChair => 'A sturdy chair';
+
+  @override
+  String get coachEqWall => 'A free wall';
+
+  @override
+  String get coachEqDumbbells => 'Light dumbbells';
+
+  @override
+  String get coachBuild => 'Build my AI plan';
+
+  @override
+  String get coachPreviewTitle => 'Your AI plan';
+
+  @override
+  String coachWeek(int week) {
+    return 'Week $week';
+  }
+
+  @override
+  String get coachNotes => 'Coach\'s notes';
+
+  @override
+  String get coachStart => 'Start this plan';
+
+  @override
+  String get coachUseRules => 'Back to the standard plan';
+
+  @override
+  String get forYouTitle => 'Just for you';
+
+  @override
+  String get forYouHint =>
+      'Answer questions on face, make-up, body, hands and feet, and hair, and get product types and brands that suit you.';
+
+  @override
+  String get forYouFace => 'Face care';
+
+  @override
+  String get forYouMakeup => 'Make-up';
+
+  @override
+  String get forYouBody => 'Body';
+
+  @override
+  String get forYouHandsFeet => 'Hands and feet';
+
+  @override
+  String get forYouHair => 'Hair';
+
+  @override
+  String get forYouGet => 'Get my suggestions';
+
+  @override
+  String get forYouAgain => 'Answer again';
+
+  @override
+  String get forYouSteps => 'Your routine';
+
+  @override
+  String get forYouMorning => 'Morning';
+
+  @override
+  String get forYouEvening => 'Evening';
+
+  @override
+  String get forYouBoth => 'Morning and evening';
+
+  @override
+  String get forYouWeekly => '1–2 times a week';
+
+  @override
+  String get forYouAsNeeded => 'As needed';
+
+  @override
+  String get forYouAvoid => 'Leave out for now';
+
+  @override
+  String get forYouTips => 'Helpful tips';
+
+  @override
+  String get forYouCatalog => 'Products on Parla';
+
+  @override
+  String get forYouExamples => 'Brand examples';
+
+  @override
+  String get forYouExampleNote =>
+      'Examples named by the AI, not ads. Check the ingredients before you buy.';
+
+  @override
+  String get forYouCheck => 'Check it';
+
+  @override
+  String get forYouDoctorTitle => 'See a doctor first';
+
+  @override
+  String get forYouDoctorBody =>
+      'Because of the signs you chose, we don\'t suggest products. Let a dermatologist or doctor check the cause, then come back.';
+
+  @override
+  String get forYouSponsored => 'Ad';
+
+  @override
+  String get forYouPrivacy =>
+      'Only your chosen answers, age range and language go to the AI; not your name, email or account number. Results are kept on this phone only.';
+
+  @override
+  String get aiShort => 'AI';
 }

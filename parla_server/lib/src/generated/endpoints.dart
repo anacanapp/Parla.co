@@ -29,6 +29,7 @@ import 'package:serverpod_auth_idp_server/serverpod_auth_idp_server.dart'
     as _iais;
 import '../account/account_endpoint.dart' as _it9bm8zx;
 import '../ads/ad_admin_endpoint.dart' as _i7up8gbb;
+import '../ai/ai_endpoint.dart' as _i4qeki52;
 import '../audit/audit_admin_endpoint.dart' as _ifvew15o;
 import '../auth/email_idp_endpoint.dart' as _iuc1hd5t;
 import '../auth/jwt_refresh_endpoint.dart' as _inwq3ztq;
@@ -70,6 +71,12 @@ class Endpoints extends _is.EndpointDispatch {
         ..initialize(
           server,
           'adAdmin',
+          null,
+        ),
+      'ai': _i4qeki52.AiEndpoint()
+        ..initialize(
+          server,
+          'ai',
           null,
         ),
       'auditAdmin': _ifvew15o.AuditAdminEndpoint()
@@ -383,6 +390,66 @@ class Endpoints extends _is.EndpointDispatch {
                     session,
                     params['campaignId'],
                   ),
+        ),
+      },
+    );
+    connectors['ai'] = _is.EndpointConnector(
+      name: 'ai',
+      endpoint: endpoints['ai']!,
+      methodConnectors: {
+        'coachPlan': _is.MethodConnector(
+          name: 'coachPlan',
+          params: {
+            'requestJson': _is.ParameterDescription(
+              name: 'requestJson',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+            'language': _is.ParameterDescription(
+              name: 'language',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+          },
+          call:
+              (
+                _is.Session session,
+                Map<String, dynamic> params,
+              ) async => (endpoints['ai'] as _i4qeki52.AiEndpoint).coachPlan(
+                session,
+                params['requestJson'],
+                params['language'],
+              ),
+        ),
+        'forYou': _is.MethodConnector(
+          name: 'forYou',
+          params: {
+            'section': _is.ParameterDescription(
+              name: 'section',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+            'answersJson': _is.ParameterDescription(
+              name: 'answersJson',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+            'language': _is.ParameterDescription(
+              name: 'language',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+          },
+          call:
+              (
+                _is.Session session,
+                Map<String, dynamic> params,
+              ) async => (endpoints['ai'] as _i4qeki52.AiEndpoint).forYou(
+                session,
+                params['section'],
+                params['answersJson'],
+                params['language'],
+              ),
         ),
       },
     );

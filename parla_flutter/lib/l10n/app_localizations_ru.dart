@@ -2247,4 +2247,209 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get appearanceDark => 'Тёмное';
+
+  @override
+  String get consentAiTitle => 'Персонализация с ИИ';
+
+  @override
+  String get aiConsentAgree => 'Согласна';
+
+  @override
+  String get aiConsentLater => 'Не сейчас';
+
+  @override
+  String get aiHealthNeeded =>
+      'Сначала нужно согласие на обработку данных о здоровье. Его можно дать в разделе «Конфиденциальность».';
+
+  @override
+  String get aiOpenPrivacy => 'Открыть «Конфиденциальность»';
+
+  @override
+  String get aiBadge => 'Создано с помощью ИИ';
+
+  @override
+  String get aiDisclaimer =>
+      'Это общие советы, они не заменяют врача или специалиста. Если появится боль, покраснение или дискомфорт, остановись и обратись к врачу.';
+
+  @override
+  String get aiWorking => 'Готовим, это может занять 20–30 секунд…';
+
+  @override
+  String get aiChooseAll => 'Выбери ответ на каждый вопрос.';
+
+  @override
+  String get error_ai_consent_required =>
+      'Для этого нужны согласия на данные о здоровье и персонализацию с ИИ.';
+
+  @override
+  String get error_ai_limit => 'Лимит на сегодня исчерпан. Попробуй завтра.';
+
+  @override
+  String get error_ai_unavailable =>
+      'ИИ сейчас не отвечает. Попробуй чуть позже.';
+
+  @override
+  String get error_ai_not_allowed =>
+      'Мы не составляем план с ИИ при ограничениях от врача, во время беременности или после родов. Обычный план учитывает твои ответы; согласуй тренировки с врачом.';
+
+  @override
+  String get coachRowTitle => 'ИИ-тренер: программа для тебя';
+
+  @override
+  String get coachRowActive => 'Используется план ИИ';
+
+  @override
+  String get coachTitle => 'ИИ-тренер';
+
+  @override
+  String get coachIntro =>
+      'Мы добавим пару вопросов к твоим ответам, а ИИ составит 4-недельную программу из упражнений Parla. Ты увидишь её до начала.';
+
+  @override
+  String get coachNeedsQuiz =>
+      'Сначала ответь на вопросы о спорте, потом ИИ-тренер составит программу.';
+
+  @override
+  String get coachExperience => 'Как давно ты регулярно тренируешься?';
+
+  @override
+  String get coachExpNone => 'Ещё не начинала';
+
+  @override
+  String get coachExpUnder6m => 'Меньше 6 месяцев';
+
+  @override
+  String get coachExp6to24m => '6 месяцев – 2 года';
+
+  @override
+  String get coachExpOver2y => 'Больше 2 лет';
+
+  @override
+  String get coachActivity => 'Насколько ты активна в течение дня?';
+
+  @override
+  String get coachActLow => 'Мало: в основном сижу';
+
+  @override
+  String get coachActSome => 'Средне: немного хожу каждый день';
+
+  @override
+  String get coachActActive => 'Много: работаю стоя или много хожу';
+
+  @override
+  String get coachEquipment => 'Что есть у тебя дома?';
+
+  @override
+  String get coachEqMat => 'Коврик';
+
+  @override
+  String get coachEqChair => 'Устойчивый стул';
+
+  @override
+  String get coachEqWall => 'Свободная стена';
+
+  @override
+  String get coachEqDumbbells => 'Лёгкие гантели';
+
+  @override
+  String get coachBuild => 'Составить программу';
+
+  @override
+  String get coachPreviewTitle => 'Твоя программа от ИИ';
+
+  @override
+  String coachWeek(int week) {
+    return 'Неделя $week';
+  }
+
+  @override
+  String get coachNotes => 'Заметки тренера';
+
+  @override
+  String get coachStart => 'Начать программу';
+
+  @override
+  String get coachUseRules => 'Вернуться к обычному плану';
+
+  @override
+  String get forYouTitle => 'Специально для тебя';
+
+  @override
+  String get forYouHint =>
+      'Ответь на вопросы о лице, макияже, теле, руках и ногах, волосах и получи подходящие тебе типы средств и бренды.';
+
+  @override
+  String get forYouFace => 'Уход за лицом';
+
+  @override
+  String get forYouMakeup => 'Макияж';
+
+  @override
+  String get forYouBody => 'Тело';
+
+  @override
+  String get forYouHandsFeet => 'Руки и ноги';
+
+  @override
+  String get forYouHair => 'Волосы';
+
+  @override
+  String get forYouGet => 'Получить советы';
+
+  @override
+  String get forYouAgain => 'Ответить заново';
+
+  @override
+  String get forYouSteps => 'Твой уход';
+
+  @override
+  String get forYouMorning => 'Утро';
+
+  @override
+  String get forYouEvening => 'Вечер';
+
+  @override
+  String get forYouBoth => 'Утром и вечером';
+
+  @override
+  String get forYouWeekly => '1–2 раза в неделю';
+
+  @override
+  String get forYouAsNeeded => 'По необходимости';
+
+  @override
+  String get forYouAvoid => 'Пока лучше отложить';
+
+  @override
+  String get forYouTips => 'Полезные советы';
+
+  @override
+  String get forYouCatalog => 'Товары в Parla';
+
+  @override
+  String get forYouExamples => 'Примеры брендов';
+
+  @override
+  String get forYouExampleNote =>
+      'Примеры, названные ИИ, не реклама. Перед покупкой проверь состав.';
+
+  @override
+  String get forYouCheck => 'Проверить состав';
+
+  @override
+  String get forYouDoctorTitle => 'Сначала покажись врачу';
+
+  @override
+  String get forYouDoctorBody =>
+      'Из-за выбранных признаков мы не предлагаем средства. Пусть дерматолог или врач проверит причину, потом возвращайся.';
+
+  @override
+  String get forYouSponsored => 'Реклама';
+
+  @override
+  String get forYouPrivacy =>
+      'ИИ получает только выбранные ответы, возрастной диапазон и язык; не имя, почту или номер аккаунта. Результаты хранятся только на этом телефоне.';
+
+  @override
+  String get aiShort => 'ИИ';
 }

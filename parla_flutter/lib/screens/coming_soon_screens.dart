@@ -98,6 +98,14 @@ class _DiscoverScreenState extends State<DiscoverScreen> {
                     icon: ParlaIconName.book,
                     onTap: () => go(Routes.blog),
                   ),
+                  forYou: BentoSection(
+                    id: 'for-you',
+                    title: l10n.forYouTitle,
+                    hint: l10n.forYouHint,
+                    caption: l10n.aiShort,
+                    icon: ParlaIconName.sparkle,
+                    onTap: () => go(Routes.forYou),
+                  ),
                   latestLabel: articles.isEmpty ? null : l10n.discoverLatest,
                   latestTitle: articles.firstOrNull?.text(
                     'title',

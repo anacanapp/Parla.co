@@ -1,0 +1,279 @@
+import 'dart:convert';
+
+import 'package:parla_shared/parla_shared.dart';
+import 'package:test/test.dart';
+
+const _answers = SportAnswers(
+  goals: ['tone'],
+  areas: {'legs', 'glutes'},
+  types: ['fitness'],
+  level: 'beginner',
+  days: 3,
+  minutes: 25,
+  injuries: {'knee'},
+);
+
+const _request = CoachRequest(
+  answers: _answers,
+  experience: 'under_6m',
+  activity: 'some',
+  equipment: {'mat'},
+);
+
+Map<String, Object?> _day(List<Map<String, Object?>> items) => {
+  'type': 'fitness',
+  'focus': ['legs', 'nose'],
+  'items': items,
+};
+
+Map<String, Object?> _item(String id, [num sets = 3, num amount = 12]) => {
+  'id': id,
+  'sets': sets,
+  'amount': amount,
+  'rest': 45,
+};
+
+Map<String, Object?> _raw(List<Map<String, Object?>> items) => {
+  'weeks': [
+    for (var w = 0; w < 4; w++)
+      {
+        'workouts': [for (var d = 0; d < 3; d++) _day(items)],
+      },
+  ],
+  'notes': ['Isın və yavaş başla.', 'Bu zərərli deyil.'],
+};
+
+void main() {
+  group('AiText', () {
+    test('drops banned words and trims', () {
+      expect(AiText.clean('  Yaxşı   məsləhət '), 'Yaxşı məsləhət');
+      expect(AiText.clean('Bu məhsul zərərlidir'), isNull);
+      expect(AiText.clean('It cures acne'), isNull);
+      expect(AiText.clean('Это лечит кожу'), isNull);
+      expect(AiText.clean('Your score is 8'), isNull);
+      expect(AiText.clean(42), isNull);
+      expect(AiText.clean('a' * 300, max: 10)!.length, 10);
+    });
+  });
+
+  group('CoachPlan.fromAi', () {
+    test('keeps safe exercises, drops avoided, unknown and too hard ones', () {
+      final plan = CoachPlan.fromAi(
+        _raw([
+          _item('glute_bridge'),
+          _item('squat'), // knee: avoided
+          _item('pushup'), // level 2: too hard
+          _item('db_row'), // dumbbells: not available
+          _item('made_up'),
+          _item('calf_raise', 9, 200), // clamped
+          _item('donkey_kick'),
+          _item('face_yoga_x'),
+        ]),
+        request: _request,
+        start: '2026-12-14',
+        language: 'az',
+      )!;
+      expect(plan.weeks, hasLength(4));
+      final ids = plan.weeks.first.first.items.map((i) => i.id).toList();
+      expect(ids, ['glute_bridge', 'calf_raise', 'donkey_kick']);
+      final calf = plan.weeks.first.first.items[1];
+      expect((calf.sets, calf.amount), (5, 30));
+      expect(plan.weeks.first.first.focus, ['legs']);
+      expect(plan.notes, ['Isın və yavaş başla.']);
+    });
+
+    test('too few usable exercises or weeks gives no plan', () {
+      expect(
+        CoachPlan.fromAi(
+          _raw([_item('glute_bridge'), _item('squat')]),
+          request: _request,
+          start: '2026-12-14',
+          language: 'az',
+        ),
+        isNull,
+      );
+      expect(
+        CoachPlan.fromAi(
+          {'weeks': []},
+          request: _request,
+          start: '2026-12-14',
+          language: 'az',
+        ),
+        isNull,
+      );
+    });
+
+    test('no AI plan with a doctor limit or pregnancy', () {
+      for (final a in [
+        _answers.copyWith(doctorLimit: true),
+        _answers.copyWith(pregnancy: 'pregnant'),
+      ]) {
+        final r = CoachRequest(answers: a, experience: 'none', activity: 'low');
+        expect(r.aiAllowed, isFalse);
+        expect(
+          CoachPlan.fromAi(
+            _raw([
+              _item('glute_bridge'),
+              _item('calf_raise'),
+              _item('donkey_kick'),
+            ]),
+            request: r,
+            start: '2026-12-14',
+            language: 'az',
+          ),
+          isNull,
+        );
+      }
+    });
+
+    test('round-trips through the sport document and builds week plans', () {
+      final plan = CoachPlan.fromAi(
+        _raw([
+          _item('glute_bridge'),
+          _item('calf_raise'),
+          _item('march', 1, 40),
+        ]),
+        request: _request,
+        start: '2026-12-14',
+        language: 'az',
+      )!;
+      final doc = jsonEncode({
+        'format': SportRules.format,
+        'answers': _answers.toJson(),
+        'coach': plan.toJson(),
+      });
+      expect(SportRules.isValid(doc), isTrue);
+      final back = CoachPlan.fromJson(jsonDecode(doc)['coach'])!;
+      final week = back.weekPlan(2);
+      expect(week.workouts.map((w) => w.id), ['w1', 'w2', 'w3']);
+      expect(week.workouts.first.items.last.amount, 40);
+      final broken = jsonEncode({
+        'format': SportRules.format,
+        'coach': {'start': '2026-12-14', 'weeks': []},
+      });
+      expect(SportRules.isValid(broken), isFalse);
+    });
+  });
+
+  group('CoachRequest', () {
+    test('validates the extra answers', () {
+      expect(CoachRequest.isValid(jsonEncode(_request.toJson())), isTrue);
+      final bad = {..._request.toJson(), 'experience': 'forever'};
+      expect(CoachRequest.isValid(jsonEncode(bad)), isFalse);
+      final extra = {..._request.toJson(), 'weight': 60};
+      expect(CoachRequest.isValid(jsonEncode(extra)), isFalse);
+    });
+  });
+
+  group('For you', () {
+    Map<String, Object?> answersFor(String section) => {
+      for (final q in forYouQuestions[section]!) q.id: [q.options.first.id],
+    };
+
+    test('every area has questions with texts in az, ru and en', () {
+      expect(forYouQuestions.keys, ForYouSections.all);
+      for (final qs in forYouQuestions.values) {
+        for (final q in qs) {
+          for (final l in ['az', 'ru', 'en']) {
+            expect(q.text[l], isNotEmpty, reason: q.id);
+            for (final o in q.options) {
+              expect(o.text[l], isNotEmpty, reason: '${q.id}.${o.id}');
+            }
+          }
+          expect(
+            q.options.map((o) => o.id).toSet(),
+            hasLength(q.options.length),
+          );
+        }
+      }
+    });
+
+    test('answers are checked and warning signs send to a doctor', () {
+      for (final s in ForYouSections.all) {
+        final a = answersFor(s);
+        expect(ForYouRules.answersValid(s, a), isTrue, reason: s);
+        expect(ForYouRules.seeDoctor(s, a), isFalse, reason: s);
+      }
+      final face = answersFor('face');
+      expect(
+        ForYouRules.answersValid('face', {
+          ...face,
+          'weight': ['60'],
+        }),
+        isFalse,
+      );
+      expect(
+        ForYouRules.answersValid('face', {
+          ...face,
+          'skin_type': ['dry', 'oily'],
+        }),
+        isFalse,
+      );
+      expect(
+        ForYouRules.answersValid('face', {
+          ...face,
+          'warning': ['none', 'mole'],
+        }),
+        isFalse,
+      );
+      final mole = {
+        ...face,
+        'warning': ['mole'],
+      };
+      expect(ForYouRules.answersValid('face', mole), isTrue);
+      expect(ForYouRules.seeDoctor('face', mole), isTrue);
+    });
+
+    test('advice is cleaned and catalogue ids are checked', () {
+      final advice = ForYouAdvice.fromJson(
+        {
+          'summary': 'Quru dəri üçün yumşaq qulluq.',
+          'steps': [
+            {
+              'when': 'morning',
+              'productType': 'Nəmləndirici krem',
+              'ingredients': ['seramidlər', 'qliserin'],
+              'why': 'Dərinin baryerini dəstəkləyir.',
+            },
+            {
+              'when': 'never',
+              'productType': 'Skrab',
+              'ingredients': [],
+              'why': 'Bu zərərli maddələri təmizləyir.',
+            },
+          ],
+          'catalog': [5, 99, '7', 5],
+          'examples': [
+            {
+              'brand': 'CeraVe',
+              'product': 'Moisturising Cream',
+              'productType': 'Krem',
+            },
+            {'brand': '', 'product': 'X', 'productType': 'Y'},
+          ],
+          'avoid': ['Spirtli toniklər'],
+        },
+        section: 'face',
+        language: 'az',
+        productIds: {5, 7},
+      )!;
+      expect(advice.steps, hasLength(1));
+      expect(advice.catalog, [5, 7]);
+      expect(advice.examples.single.brand, 'CeraVe');
+      final back = ForYouAdvice.fromJson(
+        advice.toJson(),
+        section: 'face',
+        language: 'az',
+      )!;
+      expect(back.toJson(), advice.toJson());
+    });
+  });
+
+  test('the AI consent has a text in every interface language', () {
+    final text = currentConsentText(ConsentKind.ai);
+    for (final l in interfaceLanguages) {
+      expect(text.bodyFor(l), isNotEmpty, reason: l);
+    }
+    expect(onboardingConsentKinds, isNot(contains(ConsentKind.ai)));
+  });
+}

@@ -206,6 +206,8 @@ class TestEndpoints {
 
   late final _AdAdminEndpoint adAdmin;
 
+  late final _AiEndpoint ai;
+
   late final _AuditAdminEndpoint auditAdmin;
 
   late final _EmailIdpEndpoint emailIdp;
@@ -271,6 +273,10 @@ class _InternalTestEndpoints extends TestEndpoints
       serializationManager,
     );
     adAdmin = _AdAdminEndpoint(
+      endpoints,
+      serializationManager,
+    );
+    ai = _AiEndpoint(
       endpoints,
       serializationManager,
     );
@@ -700,6 +706,89 @@ class _AdAdminEndpoint {
                   _localCallContext.arguments,
                 )
                 as _ida.Future<_inil9hlx.AdReport>);
+        return _localReturnValue;
+      } finally {
+        await _localUniqueSession.close();
+      }
+    });
+  }
+}
+
+class _AiEndpoint {
+  _AiEndpoint(
+    this._endpointDispatch,
+    this._serializationManager,
+  );
+
+  final _is.EndpointDispatch _endpointDispatch;
+
+  final _is.SerializationManager _serializationManager;
+
+  _ida.Future<String> coachPlan(
+    _ist.TestSessionBuilder sessionBuilder,
+    String requestJson,
+    String language,
+  ) async {
+    return _ist.callAwaitableFunctionAndHandleExceptions(() async {
+      var _localUniqueSession =
+          (sessionBuilder as _ist.InternalTestSessionBuilder).internalBuild(
+            endpoint: 'ai',
+            method: 'coachPlan',
+          );
+      try {
+        var _localCallContext = await _endpointDispatch.getMethodCallContext(
+          createSessionCallback: (_) => _localUniqueSession,
+          endpointPath: 'ai',
+          methodName: 'coachPlan',
+          parameters: _ist.testObjectToJson({
+            'requestJson': requestJson,
+            'language': language,
+          }),
+          serializationManager: _serializationManager,
+        );
+        var _localReturnValue =
+            await (_localCallContext.method.call(
+                  _localUniqueSession,
+                  _localCallContext.arguments,
+                )
+                as _ida.Future<String>);
+        return _localReturnValue;
+      } finally {
+        await _localUniqueSession.close();
+      }
+    });
+  }
+
+  _ida.Future<String> forYou(
+    _ist.TestSessionBuilder sessionBuilder,
+    String section,
+    String answersJson,
+    String language,
+  ) async {
+    return _ist.callAwaitableFunctionAndHandleExceptions(() async {
+      var _localUniqueSession =
+          (sessionBuilder as _ist.InternalTestSessionBuilder).internalBuild(
+            endpoint: 'ai',
+            method: 'forYou',
+          );
+      try {
+        var _localCallContext = await _endpointDispatch.getMethodCallContext(
+          createSessionCallback: (_) => _localUniqueSession,
+          endpointPath: 'ai',
+          methodName: 'forYou',
+          parameters: _ist.testObjectToJson({
+            'section': section,
+            'answersJson': answersJson,
+            'language': language,
+          }),
+          serializationManager: _serializationManager,
+        );
+        var _localReturnValue =
+            await (_localCallContext.method.call(
+                  _localUniqueSession,
+                  _localCallContext.arguments,
+                )
+                as _ida.Future<String>);
         return _localReturnValue;
       } finally {
         await _localUniqueSession.close();

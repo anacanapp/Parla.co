@@ -64,6 +64,7 @@ class DiscoverBento extends StatelessWidget {
     required this.shop,
     required this.journal,
     this.reminders,
+    this.forYou,
     this.latestLabel,
     this.latestTitle,
     this.sportFraction,
@@ -79,6 +80,9 @@ class DiscoverBento extends StatelessWidget {
 
   /// The reminders tile; `null` where the phone has no local reminders.
   final BentoSection? reminders;
+
+  /// "Sənə özəl" (AI care advice), under the Blogs card.
+  final BentoSection? forYou;
 
   /// "New articles" and the newest article's title, on the Blogs tile.
   final String? latestLabel;
@@ -98,6 +102,10 @@ class DiscoverBento extends StatelessWidget {
         latestLabel: latestLabel,
         latestTitle: latestTitle,
       ),
+      if (forYou case final forYou?) ...[
+        const SizedBox(height: _gap),
+        _WidePill(section: forYou),
+      ],
       const SizedBox(height: _gap),
       IntrinsicHeight(
         child: Row(

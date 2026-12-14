@@ -223,6 +223,10 @@ String errorMessage(AppLocalizations l10n, Object error) {
     'consent.health_required' => l10n.error_consent_health_required,
     'product.query_invalid' => l10n.error_product_query_invalid,
     'product.source_unavailable' => l10n.error_product_source_unavailable,
+    'ai.consent_required' => l10n.error_ai_consent_required,
+    'ai.limit' => l10n.error_ai_limit,
+    'ai.not_allowed' => l10n.error_ai_not_allowed,
+    'ai.unavailable' || 'ai.invalid' => l10n.error_ai_unavailable,
     _ => l10n.errorGeneric,
   };
 }

@@ -129,6 +129,17 @@ variable "shop_sales_open" {
   default     = false
 }
 
+variable "enable_ai" {
+  description = <<-EOT
+    Pass the Anacan AI gateway key to the server (AI coach, "Sənə özəl").
+    On by default (owner, 2026-12-13): the secret starts as the placeholder
+    "unset", which the server treats as no key, so the task always starts;
+    the features work once deploy/aws/put-prod-ai-secret.sh stores the key.
+  EOT
+  type        = bool
+  default     = true
+}
+
 variable "enable_push" {
   description = <<-EOT
     Pass the Firebase service account to the server (push notifications).

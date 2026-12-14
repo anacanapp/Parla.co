@@ -10,6 +10,9 @@ adAdmin:
   - deleteCampaign:
   - campaignOptions:
   - report:
+ai:
+  - coachPlan:
+  - forYou:
 auditAdmin:
   - list:
 emailIdp:

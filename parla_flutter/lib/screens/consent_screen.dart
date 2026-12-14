@@ -21,7 +21,7 @@ class ConsentScreen extends StatefulWidget {
 
 class _ConsentScreenState extends State<ConsentScreen> {
   final Map<ConsentKind, bool> _granted = {
-    for (final kind in ConsentKind.values) kind: false,
+    for (final kind in onboardingConsentKinds) kind: false,
   };
   bool _busy = false;
 
@@ -29,6 +29,7 @@ class _ConsentScreenState extends State<ConsentScreen> {
     ConsentKind.health => l10n.consentHealthTitle,
     ConsentKind.analytics => l10n.consentAnalyticsTitle,
     ConsentKind.marketing => l10n.consentMarketingTitle,
+    ConsentKind.ai => l10n.consentAiTitle,
   };
 
   Future<void> _finish() async {
@@ -54,7 +55,7 @@ class _ConsentScreenState extends State<ConsentScreen> {
         // A retry after a failed consent call: the profile is already there.
         if (e.code != 'profile.exists') rethrow;
       }
-      for (final kind in ConsentKind.values) {
+      for (final kind in onboardingConsentKinds) {
         if (_granted[kind] != true) continue;
         await scope.api.decideConsent(
           kind: kind,
@@ -89,7 +90,7 @@ class _ConsentScreenState extends State<ConsentScreen> {
       onPrimary: _finish,
       busy: _busy,
       children: [
-        for (final kind in ConsentKind.values)
+        for (final kind in onboardingConsentKinds)
           _ConsentCard(
             key: ValueKey('consent-${kind.name}'),
             title: _title(l10n, kind),

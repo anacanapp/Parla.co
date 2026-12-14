@@ -2223,4 +2223,208 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get appearanceDark => 'მუქი';
+
+  @override
+  String get consentAiTitle => 'AI-ით პერსონალიზაცია';
+
+  @override
+  String get aiConsentAgree => 'ვეთანხმები';
+
+  @override
+  String get aiConsentLater => 'ახლა არა';
+
+  @override
+  String get aiHealthNeeded =>
+      'ამისთვის ჯერ ჯანმრთელობის მონაცემებზე თანხმობაა საჭირო. მისი მიცემა კონფიდენციალურობის განყოფილებაში შეგიძლია.';
+
+  @override
+  String get aiOpenPrivacy => 'კონფიდენციალურობის გახსნა';
+
+  @override
+  String get aiBadge => 'შექმნილია AI-ით';
+
+  @override
+  String get aiDisclaimer =>
+      'ეს ზოგადი რჩევაა და ექიმის ან სპეციალისტის აზრს არ ცვლის. ტკივილის, სიწითლის ან დისკომფორტის შემთხვევაში შეჩერდი და ექიმს მიმართე.';
+
+  @override
+  String get aiWorking => 'მზადდება, შეიძლება 20–30 წამი დასჭირდეს…';
+
+  @override
+  String get aiChooseAll => 'აირჩიე პასუხი ყველა კითხვაზე.';
+
+  @override
+  String get error_ai_consent_required =>
+      'ამისთვის საჭიროა თანხმობა ჯანმრთელობის მონაცემებზე და AI-ით პერსონალიზაციაზე.';
+
+  @override
+  String get error_ai_limit => 'დღევანდელი ლიმიტი ამოიწურა. ხვალ სცადე.';
+
+  @override
+  String get error_ai_unavailable => 'AI ახლა არ პასუხობს. ცოტა ხანში სცადე.';
+
+  @override
+  String get error_ai_not_allowed =>
+      'ექიმის შეზღუდვის, ორსულობის ან მშობიარობის შემდგომ პერიოდში AI გეგმას არ ვადგენთ. სტანდარტული გეგმა შენს პასუხებს ეფუძნება; ვარჯიშები ექიმთან შეათანხმე.';
+
+  @override
+  String get coachRowTitle => 'AI მწვრთნელი: პროგრამა შენთვის';
+
+  @override
+  String get coachRowActive => 'AI გეგმა გამოიყენება';
+
+  @override
+  String get coachTitle => 'AI მწვრთნელი';
+
+  @override
+  String get coachIntro =>
+      'სპორტის პასუხებს რამდენიმე კითხვას ვამატებთ, AI კი Parla-ს ვარჯიშებიდან 4-კვირიან პროგრამას ადგენს. დაწყებამდე ნახავ.';
+
+  @override
+  String get coachNeedsQuiz =>
+      'ჯერ სპორტის კითხვებს უპასუხე, შემდეგ AI მწვრთნელი პროგრამას შეადგენს.';
+
+  @override
+  String get coachExperience => 'რამდენი ხანია რეგულარულად ვარჯიშობ?';
+
+  @override
+  String get coachExpNone => 'ჯერ არ დამიწყია';
+
+  @override
+  String get coachExpUnder6m => '6 თვეზე ნაკლები';
+
+  @override
+  String get coachExp6to24m => '6 თვე – 2 წელი';
+
+  @override
+  String get coachExpOver2y => '2 წელზე მეტი';
+
+  @override
+  String get coachActivity => 'რამდენად აქტიური ხარ დღის განმავლობაში?';
+
+  @override
+  String get coachActLow => 'ცოტა: ძირითადად ვზივარ';
+
+  @override
+  String get coachActSome => 'საშუალოდ: ყოველდღე ცოტას ვსეირნობ';
+
+  @override
+  String get coachActActive => 'ბევრი: ფეხზე ვმუშაობ ან ბევრს დავდივარ';
+
+  @override
+  String get coachEquipment => 'რა გაქვს სახლში?';
+
+  @override
+  String get coachEqMat => 'ხალიჩა';
+
+  @override
+  String get coachEqChair => 'მყარი სკამი';
+
+  @override
+  String get coachEqWall => 'თავისუფალი კედელი';
+
+  @override
+  String get coachEqDumbbells => 'მსუბუქი ჰანტელები';
+
+  @override
+  String get coachBuild => 'პროგრამის შედგენა';
+
+  @override
+  String get coachPreviewTitle => 'შენი AI პროგრამა';
+
+  @override
+  String coachWeek(int week) {
+    return '$week-ე კვირა';
+  }
+
+  @override
+  String get coachNotes => 'მწვრთნელის შენიშვნები';
+
+  @override
+  String get coachStart => 'პროგრამის დაწყება';
+
+  @override
+  String get coachUseRules => 'სტანდარტულ გეგმაზე დაბრუნება';
+
+  @override
+  String get forYouTitle => 'სპეციალურად შენთვის';
+
+  @override
+  String get forYouHint =>
+      'უპასუხე კითხვებს სახის, მაკიაჟის, სხეულის, ხელ-ფეხისა და თმის შესახებ და შემოგთავაზებთ შენთვის შესაფერის პროდუქტებსა და ბრენდებს.';
+
+  @override
+  String get forYouFace => 'სახის მოვლა';
+
+  @override
+  String get forYouMakeup => 'მაკიაჟი';
+
+  @override
+  String get forYouBody => 'სხეული';
+
+  @override
+  String get forYouHandsFeet => 'ხელები და ფეხები';
+
+  @override
+  String get forYouHair => 'თმა';
+
+  @override
+  String get forYouGet => 'ჩემი რჩევების მიღება';
+
+  @override
+  String get forYouAgain => 'თავიდან პასუხი';
+
+  @override
+  String get forYouSteps => 'შენი რუტინა';
+
+  @override
+  String get forYouMorning => 'დილით';
+
+  @override
+  String get forYouEvening => 'საღამოს';
+
+  @override
+  String get forYouBoth => 'დილით და საღამოს';
+
+  @override
+  String get forYouWeekly => 'კვირაში 1–2-ჯერ';
+
+  @override
+  String get forYouAsNeeded => 'საჭიროებისამებრ';
+
+  @override
+  String get forYouAvoid => 'ჯერჯერობით გვერდზე გადადე';
+
+  @override
+  String get forYouTips => 'სასარგებლო რჩევები';
+
+  @override
+  String get forYouCatalog => 'Parla-ს პროდუქტები';
+
+  @override
+  String get forYouExamples => 'ბრენდების მაგალითები';
+
+  @override
+  String get forYouExampleNote =>
+      'AI-ის მიერ მაგალითად დასახელებული პროდუქტებია და არა რეკლამა. ყიდვამდე შეამოწმე შემადგენლობა.';
+
+  @override
+  String get forYouCheck => 'შემადგენლობის შემოწმება';
+
+  @override
+  String get forYouDoctorTitle => 'ჯერ ექიმს მიმართე';
+
+  @override
+  String get forYouDoctorBody =>
+      'არჩეული ნიშნების გამო პროდუქტებს არ გთავაზობთ. მიზეზი დერმატოლოგმა ან ექიმმა შეამოწმოს, შემდეგ დაბრუნდი.';
+
+  @override
+  String get forYouSponsored => 'რეკლამა';
+
+  @override
+  String get forYouPrivacy =>
+      'AI-ს მხოლოდ შენი არჩეული პასუხები, ასაკობრივი ჯგუფი და ენა ეგზავნება; სახელი, ელფოსტა და ანგარიშის ნომერი არა. შედეგები მხოლოდ ამ ტელეფონში ინახება.';
+
+  @override
+  String get aiShort => 'AI';
 }

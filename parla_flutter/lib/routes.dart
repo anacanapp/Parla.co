@@ -4,6 +4,8 @@ import 'package:go_router/go_router.dart';
 import 'ui/night.dart';
 import 'package:parla_shared/parla_shared.dart';
 
+import 'ai/ai_coach_screen.dart';
+import 'ai/for_you_screens.dart';
 import 'check/shop_screen.dart';
 import 'consent/consent_refresh.dart';
 import 'check/shopping_list_screen.dart';
@@ -84,10 +86,13 @@ abstract final class Routes {
   static const sport = '/sport'; // Workout plan (redesign step 4)
   static const sportQuiz = '/sport/quiz'; // Sport questions
   static const workout = '/sport/workout'; // One workout, id as `extra`
+  static const aiCoach = '/sport/ai'; // AI coach (fitness)
   static const discover = '/discover'; // Blogs, experts, lists (step 5)
   static const blog = '/discover/blog';
   static const blogPost = '/discover/blog/post'; // Slug as `extra`
   static const experts = '/discover/experts';
+  static const forYou = '/discover/for-you'; // "Sənə özəl"
+  static const forYouSection = '/discover/for-you/section'; // Area as `extra`
   static const nutrition = '/discover/nutrition';
   static const recipe = '/discover/recipe'; // Slug as `extra`
   static const journal = '/discover/journal'; // Private, phone only
@@ -137,7 +142,10 @@ GoRouter buildRouter() => GoRouter(
     ),
     _page(
       path: Routes.products,
-      builder: (_, _) => const ProductSearchScreen(),
+      // `?q=` fills the search (a brand example from "Sənə özəl").
+      builder: (_, state) => ProductSearchScreen(
+        initialQuery: state.uri.queryParameters['q'],
+      ),
     ),
     _page(
       path: Routes.productDetail,
@@ -183,7 +191,16 @@ GoRouter buildRouter() => GoRouter(
       redirect: (_, state) => state.extra is String ? null : Routes.sport,
       builder: (_, state) => WorkoutScreen(workoutId: state.extra! as String),
     ),
+    _page(path: Routes.aiCoach, builder: (_, _) => const AiCoachScreen()),
     _page(path: Routes.discover, builder: (_, _) => const DiscoverScreen()),
+    _page(path: Routes.forYou, builder: (_, _) => const ForYouScreen()),
+    _page(
+      path: Routes.forYouSection,
+      redirect: (_, state) =>
+          ForYouSections.all.contains(state.extra) ? null : Routes.forYou,
+      builder: (_, state) =>
+          ForYouSectionScreen(section: state.extra! as String),
+    ),
     _page(
       path: Routes.blog,
       builder: (_, state) => BlogListScreen(

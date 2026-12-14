@@ -340,6 +340,15 @@ abstract interface class ParlaApi {
   /// The current decision for every consent (M-28).
   Future<Map<ConsentKind, bool>> consentStates();
 
+  /// A four-week AI coach plan (JSON, see `CoachPlan`) for [requestJson]
+  /// (see `CoachRequest`). Needs the health and AI consents. Throws
+  /// [ApiError] with an `ai.*` code.
+  Future<String> aiCoachPlan(String requestJson, String language);
+
+  /// "Sənə özəl" advice for [section] (JSON, see `ForYouAdvice`). Needs the
+  /// health and AI consents. Throws [ApiError] with an `ai.*` code.
+  Future<String> aiForYou(String section, String answersJson, String language);
+
   /// Everything stored about the user, as JSON (M-31).
   Future<String> exportMyData();
 

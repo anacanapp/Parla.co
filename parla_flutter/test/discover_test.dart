@@ -509,6 +509,12 @@ void main() {
   testWidgets('banners: dates and language decide on the phone; ads are '
       'labelled; links open in the app', (tester) async {
     await _open(tester);
+    // The banner sits under the tiles.
+    await tester.scrollUntilVisible(
+      find.text('New recipes en'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.text('New recipes en'), findsOneWidget);
     expect(find.text('Brand X cream en'), findsOneWidget);
     expect(find.text('Ad · Brand X'), findsOneWidget);

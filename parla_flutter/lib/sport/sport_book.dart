@@ -26,6 +26,10 @@ class SportBook extends SyncedDocument {
   bool _sound = true;
   bool _videoSound = true;
 
+  /// The AI coach's plan for fitness, kept with the answers it was made
+  /// for (same start day); a new fitness answer set drops it.
+  CoachPlan? _coach;
+
   @override
   int get format => SportRules.format;
 
@@ -56,12 +60,50 @@ class SportBook extends SyncedDocument {
     final index = start == null
         ? null
         : SportMonth.indexOf(start, on ?? _clock());
+    final week = index == null ? 0 : SportMonth.weekOf(index);
+    final coach = section == 'fitness' ? this.coach : null;
+    if (coach != null) {
+      final hidden = ContentLibrary.hiddenIds('exercise');
+      return SportPlan([
+        for (final w in coach.weekPlan(week).workouts)
+          withoutAvoided(
+            Workout(
+              id: w.id,
+              type: w.type,
+              focus: w.focus,
+              items: [
+                for (final i in w.items)
+                  if (!hidden.contains(i.exercise.id)) i,
+              ],
+            ),
+            a,
+          ),
+      ]);
+    }
     return planSport(
       a,
       section: section,
       exclude: ContentLibrary.hiddenIds('exercise'),
-      week: index == null ? 0 : SportMonth.weekOf(index),
+      week: week,
     );
+  }
+
+  /// The AI coach's plan while it fits the fitness answers (same month,
+  /// no doctor's limit, not pregnant or after birth), else `null`.
+  CoachPlan? get coach {
+    final a = _answers;
+    final c = _coach;
+    if (a == null || c == null || c.start != a.start) return null;
+    if (a.doctorLimit || a.pregnancy != 'no') return null;
+    if (c.weeks.any((w) => w.length != a.days)) return null;
+    return c;
+  }
+
+  /// Uses [plan] (from the AI coach) for fitness, or the rule-based plan
+  /// again when `null`.
+  Future<void> setCoach(CoachPlan? plan) {
+    _coach = plan;
+    return changed();
   }
 
   /// The first day of [section]'s monthly plan, or `null` before its
@@ -174,6 +216,7 @@ class SportBook extends SyncedDocument {
         );
     if (section == 'fitness') {
       _answers = own;
+      _coach = null;
     } else {
       _sections[section] = own;
     }
@@ -262,6 +305,7 @@ class SportBook extends SyncedDocument {
     },
     'sound': _sound,
     'videoSound': _videoSound,
+    if (_coach != null) 'coach': _coach!.toJson(),
   };
 
   @override
@@ -298,6 +342,7 @@ class SportBook extends SyncedDocument {
     }
     _sound = json['sound'] as bool? ?? true;
     _videoSound = json['videoSound'] as bool? ?? true;
+    _coach = CoachPlan.fromJson(json['coach']);
     // Answers from before the monthly plan: the month starts this Monday.
     final monday = SportMonth.keyOf(weekStart(_clock()));
     if (_answers != null && _answers!.start == null) {
@@ -317,6 +362,7 @@ class SportBook extends SyncedDocument {
     _log.clear();
     _sound = true;
     _videoSound = true;
+    _coach = null;
   }
 
   @override

@@ -59,6 +59,7 @@ class _PrivacyScreenState extends State<PrivacyScreen> {
     ConsentKind.health => l10n.consentHealthTitle,
     ConsentKind.analytics => l10n.consentAnalyticsTitle,
     ConsentKind.marketing => l10n.consentMarketingTitle,
+    ConsentKind.ai => l10n.consentAiTitle,
   };
 
   Future<void> _change(ConsentKind kind, bool granted) async {
