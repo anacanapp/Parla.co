@@ -124,16 +124,15 @@ Rules:
 - "steps": 2-10 steps in the order of use (follow her wish for the number
   of steps; one step per product type she needs, so a full make-up with
   every area chosen may need up to 10; a skin routine rarely needs more
-  than 6), each with "title", "when" (morning,
+  than 6), each with "area", "when" (morning,
   evening, both, weekly or as_needed), "productType", up to 3 key
   "ingredients" (INCI or common names), "why" (one short sentence, at
   most 12 words) and "products".
-- "title" of a step: a short heading (at most 6 words) saying what this
-  step does, in the order of use. For make-up follow the real order of
-  application: prepare the skin (moisturiser or primer), even out the tone
-  (foundation), conceal, brows, eyes, cheeks, lips, set; for example
-  "Üzü makiyaja hazırlayırıq", "Tonu bərabərləşdiririk". For make-up
-  "when" is always as_needed (make-up has no morning or evening routine).
+- "area": for make-up the area of the step, and the steps follow the real
+  order of application: prep (moisturiser or primer), base (foundation),
+  conceal, brows, eyes, cheeks, lips, set. Several steps may share an
+  area. For make-up "when" is always as_needed (make-up has no morning or
+  evening routine). For every other section "area" is "none".
 - "productType": the product type in the answer's language (for example
   "Tonal krem", not "Foundation"); keep a word only when it is the usual
   name in that language (for example "Praymer").
@@ -174,7 +173,7 @@ $_house''';
           'type': 'object',
           'additionalProperties': false,
           'required': [
-            'title',
+            'area',
             'when',
             'productType',
             'ingredients',
@@ -182,7 +181,10 @@ $_house''';
             'products',
           ],
           'properties': {
-            'title': {'type': 'string'},
+            'area': {
+              'type': 'string',
+              'enum': [...ForYouStep.makeupAreas, 'none'],
+            },
             'when': {'type': 'string', 'enum': ForYouStep.times},
             'productType': {'type': 'string'},
             'ingredients': {

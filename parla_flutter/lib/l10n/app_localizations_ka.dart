@@ -2495,9 +2495,28 @@ class AppLocalizationsKa extends AppLocalizations {
   String get forYouAsNeeded => 'საჭიროებისამებრ';
 
   @override
-  String forYouStepNumber(Object number) {
-    return 'ნაბიჯი $number';
-  }
+  String get forYouAreaPrep => 'მომზადება';
+
+  @override
+  String get forYouAreaBase => 'ტონი';
+
+  @override
+  String get forYouAreaConceal => 'კონსილერი';
+
+  @override
+  String get forYouAreaBrows => 'წარბები';
+
+  @override
+  String get forYouAreaEyes => 'თვალები';
+
+  @override
+  String get forYouAreaCheeks => 'ლოყები';
+
+  @override
+  String get forYouAreaLips => 'ტუჩები';
+
+  @override
+  String get forYouAreaSet => 'ფიქსაცია';
 
   @override
   String get forYouAvoid => 'ჯერჯერობით გვერდზე გადადე';

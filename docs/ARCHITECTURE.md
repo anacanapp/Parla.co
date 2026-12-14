@@ -411,11 +411,12 @@ The server alone talks to it (`lib/src/ai/`); the app never does.
   takes as many answers as she likes (a full make-up: base, eyes, brows,
   lips and cheeks), so the AI writes 2-10 steps (`ForYouAdvice.maxSteps`,
   `maxTokens` 4000): about 20-25 seconds for a full make-up.
-- **Step headings (owner, 2026-12-14):** every step has a short `title`
-  saying what it does ("Üzü makiyaja hazırlayırıq"). Make-up has no
-  morning or evening: its steps follow the order of application
-  (prepare, tone, conceal, brows, eyes, cheeks, lips, set) and show
-  "Step n" with the title instead of a time of day. Product types are
+- **Make-up areas (owner, 2026-12-14):** make-up has no morning or
+  evening. Each make-up step has an `area` from a fixed list
+  (`ForYouStep.makeupAreas`: prep, base, conceal, brows, eyes, cheeks,
+  lips, set), the steps follow that order of application, and the app
+  shows the area's name ("Yanaqlar", "Qaşlar"; 9 languages) instead of a
+  time of day. Other sections send "none" and keep morning/evening. Product types are
   written in the answer's language ("Tonal krem", not "Foundation").
 - **Catalogue cards (owner, 2026-12-14):** Parla catalogue products in the
   advice show the picture, brand, name, price and the "Ad · brand" label,

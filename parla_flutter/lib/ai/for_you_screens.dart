@@ -363,11 +363,9 @@ class _AdviceView extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        // Make-up has an order of use, not a time of day.
-                        (advice.section == 'makeup'
-                                ? l10n.forYouStepNumber(
-                                    advice.steps.indexOf(s) + 1,
-                                  )
+                        // Make-up names the area, not a time of day.
+                        (s.area != null
+                                ? _area(l10n, s.area!)
                                 : _when(l10n, s.when))
                             .toUpperCase(),
                         style: text.labelSmall?.copyWith(
@@ -375,12 +373,7 @@ class _AdviceView extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(height: 4),
-                      if (s.title != null)
-                        Text(s.title!, style: text.titleMedium),
-                      Text(
-                        s.productType,
-                        style: s.title == null ? text.titleSmall : null,
-                      ),
+                      Text(s.productType, style: text.titleSmall),
                       if (s.ingredients.isNotEmpty)
                         Text(
                           s.ingredients.join(', '),
@@ -595,6 +588,17 @@ class _StepProduct extends StatelessWidget {
     );
   }
 }
+
+String _area(AppLocalizations l10n, String id) => switch (id) {
+  'prep' => l10n.forYouAreaPrep,
+  'base' => l10n.forYouAreaBase,
+  'conceal' => l10n.forYouAreaConceal,
+  'brows' => l10n.forYouAreaBrows,
+  'eyes' => l10n.forYouAreaEyes,
+  'cheeks' => l10n.forYouAreaCheeks,
+  'lips' => l10n.forYouAreaLips,
+  _ => l10n.forYouAreaSet,
+};
 
 String _when(AppLocalizations l10n, String id) => switch (id) {
   'morning' => l10n.forYouMorning,

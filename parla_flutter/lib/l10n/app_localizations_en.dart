@@ -2513,9 +2513,28 @@ class AppLocalizationsEn extends AppLocalizations {
   String get forYouAsNeeded => 'As needed';
 
   @override
-  String forYouStepNumber(Object number) {
-    return 'Step $number';
-  }
+  String get forYouAreaPrep => 'Prep';
+
+  @override
+  String get forYouAreaBase => 'Base';
+
+  @override
+  String get forYouAreaConceal => 'Concealer';
+
+  @override
+  String get forYouAreaBrows => 'Brows';
+
+  @override
+  String get forYouAreaEyes => 'Eyes';
+
+  @override
+  String get forYouAreaCheeks => 'Cheeks';
+
+  @override
+  String get forYouAreaLips => 'Lips';
+
+  @override
+  String get forYouAreaSet => 'Setting';
 
   @override
   String get forYouAvoid => 'Leave out for now';

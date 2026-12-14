@@ -335,7 +335,7 @@ void main() {
         'steps': [
           for (var i = 0; i < 12; i++)
             {
-              'title': 'Mərhələ $i',
+              'area': i == 0 ? 'prep' : 'none',
               'when': 'as_needed',
               'productType': 'Addım $i',
               'ingredients': <String>[],
@@ -354,14 +354,15 @@ void main() {
     )!;
     expect(advice.steps, hasLength(ForYouAdvice.maxSteps));
     expect(advice.examples, hasLength(30));
-    expect(advice.steps.first.title, 'Mərhələ 0');
+    expect(advice.steps.first.area, 'prep');
+    expect(advice.steps[1].area, isNull);
     expect(
       ForYouAdvice.fromJson(
         advice.toJson(),
         section: 'makeup',
         language: 'az',
-      )!.steps.first.title,
-      'Mərhələ 0',
+      )!.steps.first.area,
+      'prep',
     );
   });
 }

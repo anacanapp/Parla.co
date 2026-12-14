@@ -2489,9 +2489,28 @@ class AppLocalizationsAz extends AppLocalizations {
   String get forYouAsNeeded => 'Lazım olanda';
 
   @override
-  String forYouStepNumber(Object number) {
-    return 'Addım $number';
-  }
+  String get forYouAreaPrep => 'Hazırlıq';
+
+  @override
+  String get forYouAreaBase => 'Ton';
+
+  @override
+  String get forYouAreaConceal => 'Konsiler';
+
+  @override
+  String get forYouAreaBrows => 'Qaşlar';
+
+  @override
+  String get forYouAreaEyes => 'Gözlər';
+
+  @override
+  String get forYouAreaCheeks => 'Yanaqlar';
+
+  @override
+  String get forYouAreaLips => 'Dodaqlar';
+
+  @override
+  String get forYouAreaSet => 'Fiksasiya';
 
   @override
   String get forYouAvoid => 'Hələlik kənarda saxla';

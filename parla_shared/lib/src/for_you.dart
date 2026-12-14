@@ -657,13 +657,26 @@ class ForYouStep {
     this.ingredients,
     this.why, [
     this.products = const [],
-    this.title,
+    this.area,
   ]);
 
   /// The most brand products the AI suggests for one step.
   static const maxProducts = 3;
 
   static const times = ['morning', 'evening', 'both', 'weekly', 'as_needed'];
+
+  /// Make-up areas in the order of application; the app shows the area's
+  /// name instead of a time of day ("none" for the other sections).
+  static const makeupAreas = [
+    'prep',
+    'base',
+    'conceal',
+    'brows',
+    'eyes',
+    'cheeks',
+    'lips',
+    'set',
+  ];
 
   final String when;
   final String productType;
@@ -673,9 +686,8 @@ class ForYouStep {
   /// Brand products for this step (from different brands where possible).
   final List<ForYouExample> products;
 
-  /// A short heading in the order of use ("Üzü makiyaja hazırlayırıq");
-  /// make-up shows it with the step number instead of a time of day.
-  final String? title;
+  /// The make-up area of this step (one of [makeupAreas]), or `null`.
+  final String? area;
 
   Map<String, Object?> toJson() => {
     'when': when,
@@ -683,7 +695,7 @@ class ForYouStep {
     'ingredients': ingredients,
     'why': why,
     'products': [for (final p in products) p.toJson()],
-    if (title != null) 'title': title,
+    if (area != null) 'area': area,
   };
 }
 
@@ -781,7 +793,9 @@ class ForYouAdvice {
           AiText.cleanList(s['ingredients'], count: 5, max: 40),
           why,
           _examples(s['products'], type).take(ForYouStep.maxProducts).toList(),
-          AiText.clean(s['title'], max: 60),
+          ForYouStep.makeupAreas.contains(s['area'])
+              ? s['area'] as String
+              : null,
         ),
       );
     }
