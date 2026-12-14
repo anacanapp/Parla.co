@@ -24,8 +24,14 @@ final serverUrl = getServerUrl();
 /// instead of using a global client object. This is just a simple example.
 late final Client client;
 
+/// How long the app waits for one server call (AI answers are the slowest).
+const callTimeout = Duration(seconds: 70);
+
 Future<void> initializeClient() async {
-  client = Client(await serverUrl)
+  // AI answers take 20-40 seconds, so the default 20-second call timeout
+  // gave up before they arrived. The server stops waiting for the AI after
+  // 55 seconds, inside the load balancer's 60-second idle timeout.
+  client = Client(await serverUrl, connectionTimeout: callTimeout)
     ..connectivityMonitor = FlutterConnectivityMonitor()
     ..authSessionManager = FlutterAuthSessionManager();
   // Read the saved session before the first screen decides where to go:

@@ -1284,6 +1284,7 @@
   "aiDisclaimer": "This is general advice and does not replace a doctor or specialist. If you feel pain, redness or discomfort, stop and see a doctor.",
   "@aiDisclaimer": {},
   "aiWorking": "Working on it, this can take 20–30 seconds…",
+  "aiWorkingShort": "Working on it, this can take 10–15 seconds…",
   "@aiWorking": {},
   "aiChooseAll": "Choose an answer for every question.",
   "@aiChooseAll": {},

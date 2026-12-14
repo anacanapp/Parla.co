@@ -2355,6 +2355,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get aiWorking => 'Готовим, это может занять 20–30 секунд…';
 
   @override
+  String get aiWorkingShort => 'Готовим, это может занять 10–15 секунд…';
+
+  @override
   String get aiChooseAll => 'Выбери ответ на каждый вопрос.';
 
   @override

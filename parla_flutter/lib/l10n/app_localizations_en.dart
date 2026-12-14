@@ -2346,6 +2346,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get aiWorking => 'Working on it, this can take 20–30 seconds…';
 
   @override
+  String get aiWorkingShort => 'Working on it, this can take 10–15 seconds…';
+
+  @override
   String get aiChooseAll => 'Choose an answer for every question.';
 
   @override

@@ -2331,6 +2331,9 @@ class AppLocalizationsKa extends AppLocalizations {
   String get aiWorking => 'მზადდება, შეიძლება 20–30 წამი დასჭირდეს…';
 
   @override
+  String get aiWorkingShort => 'მზადდება, შეიძლება 10–15 წამი დასჭირდეს…';
+
+  @override
   String get aiChooseAll => 'აირჩიე პასუხი ყველა კითხვაზე.';
 
   @override

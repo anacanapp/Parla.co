@@ -677,6 +677,7 @@
   "aiBadge": "AI yordamida tayyorlangan",
   "aiDisclaimer": "Bu umumiy maslahat, shifokor yoki mutaxassis fikrini almashtirmaydi. Og‘riq, qizarish yoki noqulaylik bo‘lsa, to‘xta va shifokorga murojaat qil.",
   "aiWorking": "Tayyorlanmoqda, 20–30 soniya olishi mumkin…",
+  "aiWorkingShort": "Tayyorlanmoqda, 10–15 soniya olishi mumkin…",
   "aiChooseAll": "Har bir savolga javob tanla.",
   "error_ai_consent_required": "Buning uchun sog‘liq ma’lumotlari va AI bilan shaxsiylashtirishga rozilik kerak.",
   "error_ai_limit": "Bugungi chegaraga yetding. Ertaga qayta urinib ko‘r.",

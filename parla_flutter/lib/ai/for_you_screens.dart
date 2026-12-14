@@ -282,7 +282,7 @@ class _ForYouSectionScreenState extends State<ForYouSectionScreen> {
           Semantics(
             liveRegion: true,
             child: Text(
-              l10n.aiWorking,
+              l10n.aiWorkingShort,
               key: const ValueKey('fy-working'),
               style: text.bodyMedium,
             ),

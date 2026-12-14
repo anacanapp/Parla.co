@@ -2324,6 +2324,9 @@ class AppLocalizationsAz extends AppLocalizations {
   String get aiWorking => 'Hazırlanır, 20–30 saniyə çəkə bilər…';
 
   @override
+  String get aiWorkingShort => 'Hazırlanır, 10–15 saniyə çəkə bilər…';
+
+  @override
   String get aiChooseAll => 'Hər suala cavab seç.';
 
   @override

@@ -178,6 +178,8 @@ class AiEndpoint extends Endpoint {
       }),
       schemaName: 'for_you',
       schema: AiPrompts.forYouSchema,
+      // A short answer is a fast one (about 12 seconds instead of 20).
+      maxTokens: 2000,
     );
     final advice = ForYouAdvice.fromJson(
       raw,

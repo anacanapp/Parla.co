@@ -29,7 +29,10 @@ class AnacanAiGateway implements AiGateway {
     required this.model,
     this.base = defaultBase,
     http.Client? client,
-    this.timeout = const Duration(seconds: 90),
+    // Inside the load balancer's 60-second idle timeout and the app's
+    // 70-second call timeout, so the app gets "ai.unavailable" instead of
+    // a dropped connection.
+    this.timeout = const Duration(seconds: 55),
   }) : _client = client ?? http.Client();
 
   static const defaultBase =
