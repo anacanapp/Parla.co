@@ -1382,6 +1382,8 @@
   "@forYouWeekly": {},
   "forYouAsNeeded": "As needed",
   "@forYouAsNeeded": {},
+  "forYouStepNumber": "Step {number}",
+  "@forYouStepNumber": {},
   "forYouAvoid": "Leave out for now",
   "@forYouAvoid": {},
   "forYouTips": "Helpful tips",

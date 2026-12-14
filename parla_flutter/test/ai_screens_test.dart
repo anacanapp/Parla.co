@@ -338,7 +338,8 @@ void main() {
       'steps': [
         for (var i = 0; i < 10; i++)
           {
-            'when': 'as_needed',
+            'title': 'Stage $i',
+            'when': 'morning',
             'productType': 'Step $i',
             'ingredients': <String>[],
             'why': 'Because.',
@@ -360,6 +361,11 @@ void main() {
     await _tap(tester, find.text('Get my suggestions'));
     final sent = jsonDecode(api.aiCalls.single.$2) as Map;
     expect(sent['focus'], hasLength(5));
+    // Make-up shows the order of use and the step's heading, never a time
+    // of day.
+    expect(find.text('STEP 1'), findsOneWidget);
+    expect(find.text('Stage 0'), findsOneWidget);
+    expect(find.text('MORNING'), findsNothing);
     await tester.scrollUntilVisible(find.text('Step 9'), 300);
     expect(find.text('Step 9'), findsOneWidget);
 

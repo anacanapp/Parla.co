@@ -2501,6 +2501,11 @@ class AppLocalizationsKy extends AppLocalizations {
   String get forYouAsNeeded => 'Керек болгондо';
 
   @override
+  String forYouStepNumber(Object number) {
+    return 'Кадам $number';
+  }
+
+  @override
   String get forYouAvoid => 'Азырынча четке кой';
 
   @override

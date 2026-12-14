@@ -2521,6 +2521,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get forYouAsNeeded => 'По необходимости';
 
   @override
+  String forYouStepNumber(Object number) {
+    return 'Шаг $number';
+  }
+
+  @override
   String get forYouAvoid => 'Пока лучше отложить';
 
   @override

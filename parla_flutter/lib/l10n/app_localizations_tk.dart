@@ -2494,6 +2494,11 @@ class AppLocalizationsTk extends AppLocalizations {
   String get forYouAsNeeded => 'Gerek bolanda';
 
   @override
+  String forYouStepNumber(Object number) {
+    return 'Ädim $number';
+  }
+
+  @override
   String get forYouAvoid => 'Häzirlikçe goýup dur';
 
   @override

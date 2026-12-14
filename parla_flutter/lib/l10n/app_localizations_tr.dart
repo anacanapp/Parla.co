@@ -2490,6 +2490,11 @@ class AppLocalizationsTr extends AppLocalizations {
   String get forYouAsNeeded => 'Gerektiğinde';
 
   @override
+  String forYouStepNumber(Object number) {
+    return 'Adım $number';
+  }
+
+  @override
   String get forYouAvoid => 'Şimdilik uzak dur';
 
   @override

@@ -4486,6 +4486,12 @@ abstract class AppLocalizations {
   /// **'As needed'**
   String get forYouAsNeeded;
 
+  /// No description provided for @forYouStepNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Step {number}'**
+  String forYouStepNumber(Object number);
+
   /// No description provided for @forYouAvoid.
   ///
   /// In en, this message translates to:

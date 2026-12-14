@@ -2500,6 +2500,11 @@ class AppLocalizationsUz extends AppLocalizations {
   String get forYouAsNeeded => 'Kerak bo‘lganda';
 
   @override
+  String forYouStepNumber(Object number) {
+    return 'Qadam $number';
+  }
+
+  @override
   String get forYouAvoid => 'Hozircha chetga qo‘y';
 
   @override

@@ -2513,6 +2513,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get forYouAsNeeded => 'As needed';
 
   @override
+  String forYouStepNumber(Object number) {
+    return 'Step $number';
+  }
+
+  @override
   String get forYouAvoid => 'Leave out for now';
 
   @override

@@ -2491,6 +2491,11 @@ class AppLocalizationsKk extends AppLocalizations {
   String get forYouAsNeeded => 'Қажет кезде';
 
   @override
+  String forYouStepNumber(Object number) {
+    return 'Қадам $number';
+  }
+
+  @override
   String get forYouAvoid => 'Әзірге шетке қой';
 
   @override

@@ -2495,6 +2495,11 @@ class AppLocalizationsKa extends AppLocalizations {
   String get forYouAsNeeded => 'საჭიროებისამებრ';
 
   @override
+  String forYouStepNumber(Object number) {
+    return 'ნაბიჯი $number';
+  }
+
+  @override
   String get forYouAvoid => 'ჯერჯერობით გვერდზე გადადე';
 
   @override

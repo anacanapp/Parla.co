@@ -2489,6 +2489,11 @@ class AppLocalizationsAz extends AppLocalizations {
   String get forYouAsNeeded => 'Lazım olanda';
 
   @override
+  String forYouStepNumber(Object number) {
+    return 'Addım $number';
+  }
+
+  @override
   String get forYouAvoid => 'Hələlik kənarda saxla';
 
   @override

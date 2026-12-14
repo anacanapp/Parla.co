@@ -729,6 +729,7 @@
   "forYouBoth": "დილით და საღამოს",
   "forYouWeekly": "კვირაში 1–2-ჯერ",
   "forYouAsNeeded": "საჭიროებისამებრ",
+  "forYouStepNumber": "ნაბიჯი {number}",
   "forYouAvoid": "ჯერჯერობით გვერდზე გადადე",
   "forYouTips": "სასარგებლო რჩევები",
   "forYouCatalog": "Parla-ს პროდუქტები",

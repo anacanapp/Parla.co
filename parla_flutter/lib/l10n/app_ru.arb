@@ -729,6 +729,7 @@
   "forYouBoth": "Утром и вечером",
   "forYouWeekly": "1–2 раза в неделю",
   "forYouAsNeeded": "По необходимости",
+  "forYouStepNumber": "Шаг {number}",
   "forYouAvoid": "Пока лучше отложить",
   "forYouTips": "Полезные советы",
   "forYouCatalog": "Товары в Parla",

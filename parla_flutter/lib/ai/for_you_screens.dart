@@ -363,13 +363,24 @@ class _AdviceView extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        _when(l10n, s.when).toUpperCase(),
+                        // Make-up has an order of use, not a time of day.
+                        (advice.section == 'makeup'
+                                ? l10n.forYouStepNumber(
+                                    advice.steps.indexOf(s) + 1,
+                                  )
+                                : _when(l10n, s.when))
+                            .toUpperCase(),
                         style: text.labelSmall?.copyWith(
                           color: ParlaColors.sunInk,
                         ),
                       ),
                       const SizedBox(height: 4),
-                      Text(s.productType, style: text.titleSmall),
+                      if (s.title != null)
+                        Text(s.title!, style: text.titleMedium),
+                      Text(
+                        s.productType,
+                        style: s.title == null ? text.titleSmall : null,
+                      ),
                       if (s.ingredients.isNotEmpty)
                         Text(
                           s.ingredients.join(', '),

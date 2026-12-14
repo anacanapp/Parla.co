@@ -124,10 +124,19 @@ Rules:
 - "steps": 2-10 steps in the order of use (follow her wish for the number
   of steps; one step per product type she needs, so a full make-up with
   every area chosen may need up to 10; a skin routine rarely needs more
-  than 6), each with "when" (morning,
+  than 6), each with "title", "when" (morning,
   evening, both, weekly or as_needed), "productType", up to 3 key
   "ingredients" (INCI or common names), "why" (one short sentence, at
   most 12 words) and "products".
+- "title" of a step: a short heading (at most 6 words) saying what this
+  step does, in the order of use. For make-up follow the real order of
+  application: prepare the skin (moisturiser or primer), even out the tone
+  (foundation), conceal, brows, eyes, cheeks, lips, set; for example
+  "Üzü makiyaja hazırlayırıq", "Tonu bərabərləşdiririk". For make-up
+  "when" is always as_needed (make-up has no morning or evening routine).
+- "productType": the product type in the answer's language (for example
+  "Tonal krem", not "Foundation"); keep a word only when it is the usual
+  name in that language (for example "Praymer").
 - "products" of a step: 2-3 real, widely available brand products for
   that step (brand and product line), from different brands, as a
   dermatologist would name them (for example CeraVe, La Roche-Posay,
@@ -164,8 +173,16 @@ $_house''';
         'items': {
           'type': 'object',
           'additionalProperties': false,
-          'required': ['when', 'productType', 'ingredients', 'why', 'products'],
+          'required': [
+            'title',
+            'when',
+            'productType',
+            'ingredients',
+            'why',
+            'products',
+          ],
           'properties': {
+            'title': {'type': 'string'},
             'when': {'type': 'string', 'enum': ForYouStep.times},
             'productType': {'type': 'string'},
             'ingredients': {
