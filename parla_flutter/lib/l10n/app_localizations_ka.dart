@@ -83,11 +83,10 @@ class AppLocalizationsKa extends AppLocalizations {
   String get close => 'დახურვა';
 
   @override
-  String get signInTitle => 'შედი ან შექმენი ანგარიში';
+  String get signInTitle => 'შესვლა';
 
   @override
-  String get signInBody =>
-      'შენს ელფოსტაზე ერთჯერად კოდს გამოგიგზავნით. პაროლი არ არის საჭირო.';
+  String get signInBody => 'შედი შენი ელფოსტითა და პაროლით.';
 
   @override
   String get signInFailed => 'შესვლა ვერ მოხერხდა. სცადე ხელახლა.';
@@ -95,6 +94,87 @@ class AppLocalizationsKa extends AppLocalizations {
   @override
   String get signInLegalNote =>
       'ანგარიშის შექმნით შენ ეთანხმები გამოყენების პირობებს. როგორ მუშავდება შენი მონაცემები, აღწერილია კონფიდენციალურობის პოლიტიკაში.';
+
+  @override
+  String get authRegisterTitle => 'ანგარიშის შექმნა';
+
+  @override
+  String get authRegisterBody =>
+      'ჩაწერე ელფოსტა. დასადასტურებლად კოდს გამოგიგზავნით, შემდეგ პაროლს აირჩევ.';
+
+  @override
+  String get authResetTitle => 'პაროლის აღდგენა';
+
+  @override
+  String get authResetBody =>
+      'ჩაწერე შენი ანგარიშის ელფოსტა. კოდს გამოგიგზავნით, შემდეგ ახალ პაროლს აირჩევ.';
+
+  @override
+  String get authEmail => 'ელფოსტა';
+
+  @override
+  String get authPassword => 'პაროლი';
+
+  @override
+  String get authNewPassword => 'ახალი პაროლი';
+
+  @override
+  String get authPasswordRepeat => 'გაიმეორე პაროლი';
+
+  @override
+  String get authPasswordRule => 'მინიმუმ 8 სიმბოლო';
+
+  @override
+  String get authShowPassword => 'პაროლის ჩვენება';
+
+  @override
+  String get authHidePassword => 'პაროლის დამალვა';
+
+  @override
+  String get authSignIn => 'შესვლა';
+
+  @override
+  String get authForgot => 'დაგავიწყდა პაროლი?';
+
+  @override
+  String get authToRegister => 'ახალი ხარ? შექმენი ანგარიში';
+
+  @override
+  String get authToLogin => 'გაქვს ანგარიში? შედი';
+
+  @override
+  String get authOldUser =>
+      'ადრე კოდით შედიოდი? პაროლის დასაყენებლად ერთხელ შეეხე „დაგავიწყდა პაროლი?“.';
+
+  @override
+  String get authSendCode => 'კოდის გაგზავნა';
+
+  @override
+  String get authCode => '6-ციფრიანი კოდი';
+
+  @override
+  String authCodeSent(String email) {
+    return 'კოდი გავაგზავნეთ მისამართზე $email. ის 15 წუთი მოქმედებს.';
+  }
+
+  @override
+  String get authCodeMissing =>
+      'კოდი არ მოვიდა? შეამოწმე სპამის საქაღალდე. თუ ამ ელფოსტით უკვე გაქვს ანგარიში, შედი ან აღადგინე პაროლი.';
+
+  @override
+  String get authCheckCode => 'გაგრძელება';
+
+  @override
+  String get authChangeEmail => 'ელფოსტის შეცვლა';
+
+  @override
+  String get authCreateAccount => 'ანგარიშის შექმნა';
+
+  @override
+  String get authSavePassword => 'პაროლის შენახვა';
+
+  @override
+  String get authPasswordSaved => 'პაროლი შენახულია. ახლა მისით შედი.';
 
   @override
   String get countryTitle => 'სად ცხოვრობ?';
@@ -2264,6 +2344,25 @@ class AppLocalizationsKa extends AppLocalizations {
   String get error_ai_unavailable => 'AI ახლა არ პასუხობს. ცოტა ხანში სცადე.';
 
   @override
+  String get error_auth_invalid_credentials => 'ელფოსტა ან პაროლი არასწორია.';
+
+  @override
+  String get error_auth_too_many_attempts =>
+      'ძალიან ბევრი მცდელობა. სცადე რამდენიმე წუთში.';
+
+  @override
+  String get error_auth_code_invalid => 'კოდი არასწორია ან ვადა გაუვიდა.';
+
+  @override
+  String get error_auth_password_weak => 'პაროლი მინიმუმ 8 სიმბოლო უნდა იყოს.';
+
+  @override
+  String get error_auth_password_mismatch => 'პაროლები არ ემთხვევა.';
+
+  @override
+  String get error_auth_email_invalid => 'ჩაწერე სწორი ელფოსტის მისამართი.';
+
+  @override
   String get error_ai_not_allowed =>
       'ექიმის შეზღუდვის, ორსულობის ან მშობიარობის შემდგომ პერიოდში AI გეგმას არ ვადგენთ. სტანდარტული გეგმა შენს პასუხებს ეფუძნება; ვარჯიშები ექიმთან შეათანხმე.';
 
@@ -2344,7 +2443,7 @@ class AppLocalizationsKa extends AppLocalizations {
   String get coachStart => 'პროგრამის დაწყება';
 
   @override
-  String get coachUseRules => 'სტანდარტულ გეგმაზე დაბრუნება';
+  String get coachUseRules => 'მზა გეგმაზე გადასვლა';
 
   @override
   String get forYouTitle => 'სპეციალურად შენთვის';
@@ -2427,4 +2526,13 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get aiShort => 'AI';
+
+  @override
+  String get coachUseMine => 'ჩემი AI გეგმის გამოყენება';
+
+  @override
+  String get coachMyPlan => 'ჩემი AI გეგმა';
+
+  @override
+  String get sportReadyPlan => 'მზა გეგმა';
 }

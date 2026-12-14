@@ -45,9 +45,11 @@ hisobga oladi.
 
 ## 3. Hisob va kirish
 
-3.1. Kirish e-pochtangizga yuborilgan bir martalik kod orqali amalga
-oshiriladi. Parol yoʻq. Shu sababli e-pochta qutingiz xavfsizligi uchun
-oʻzingiz javobgarsiz.
+3.1. Kirish e-pochtangiz va parolingiz orqali amalga oshiriladi. Hisob
+yaratishda va parolni tiklashda e-pochtangizga bir martalik tasdiqlash kodi
+yuboriladi. Parolingizni boshqalarga bermang va uni boshqa xizmatlarda
+ishlatmang. Parolni e-pochta orqali tiklash mumkin boʻlgani uchun e-pochta
+qutingiz xavfsizligi uchun ham oʻzingiz javobgarsiz.
 
 3.2. Hisob shaxsiy. Uni boshqa shaxsga bermang va boshqa shaxs nomidan
 hisob yaratmang.

@@ -253,13 +253,13 @@ abstract class AppLocalizations {
   /// M-05 heading
   ///
   /// In en, this message translates to:
-  /// **'Sign in or create an account'**
+  /// **'Sign in'**
   String get signInTitle;
 
   /// No description provided for @signInBody.
   ///
   /// In en, this message translates to:
-  /// **'We will email you a one-time code. No password needed.'**
+  /// **'Sign in with your email and password.'**
   String get signInBody;
 
   /// No description provided for @signInFailed.
@@ -273,6 +273,156 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'By creating an account you accept the Terms of use. How your data is processed is described in the Privacy policy.'**
   String get signInLegalNote;
+
+  /// No description provided for @authRegisterTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Create an account'**
+  String get authRegisterTitle;
+
+  /// No description provided for @authRegisterBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your email. We will send a code to confirm it, then you choose a password.'**
+  String get authRegisterBody;
+
+  /// No description provided for @authResetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset your password'**
+  String get authResetTitle;
+
+  /// No description provided for @authResetBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the email of your account. We will send a code, then you choose a new password.'**
+  String get authResetBody;
+
+  /// No description provided for @authEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Email'**
+  String get authEmail;
+
+  /// No description provided for @authPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Password'**
+  String get authPassword;
+
+  /// No description provided for @authNewPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'New password'**
+  String get authNewPassword;
+
+  /// No description provided for @authPasswordRepeat.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat the password'**
+  String get authPasswordRepeat;
+
+  /// No description provided for @authPasswordRule.
+  ///
+  /// In en, this message translates to:
+  /// **'At least 8 characters'**
+  String get authPasswordRule;
+
+  /// No description provided for @authShowPassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the password'**
+  String get authShowPassword;
+
+  /// No description provided for @authHidePassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide the password'**
+  String get authHidePassword;
+
+  /// No description provided for @authSignIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in'**
+  String get authSignIn;
+
+  /// No description provided for @authForgot.
+  ///
+  /// In en, this message translates to:
+  /// **'Forgot your password?'**
+  String get authForgot;
+
+  /// No description provided for @authToRegister.
+  ///
+  /// In en, this message translates to:
+  /// **'New here? Create an account'**
+  String get authToRegister;
+
+  /// No description provided for @authToLogin.
+  ///
+  /// In en, this message translates to:
+  /// **'Already have an account? Sign in'**
+  String get authToLogin;
+
+  /// No description provided for @authOldUser.
+  ///
+  /// In en, this message translates to:
+  /// **'Used to sign in with a code? Tap “Forgot your password?” once to set a password.'**
+  String get authOldUser;
+
+  /// No description provided for @authSendCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Send the code'**
+  String get authSendCode;
+
+  /// No description provided for @authCode.
+  ///
+  /// In en, this message translates to:
+  /// **'6-digit code'**
+  String get authCode;
+
+  /// No description provided for @authCodeSent.
+  ///
+  /// In en, this message translates to:
+  /// **'We sent a code to {email}. It is valid for 15 minutes.'**
+  String authCodeSent(String email);
+
+  /// No description provided for @authCodeMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'No code? Check the spam folder. If this email already has an account, sign in or reset the password.'**
+  String get authCodeMissing;
+
+  /// No description provided for @authCheckCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get authCheckCode;
+
+  /// No description provided for @authChangeEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Change the email'**
+  String get authChangeEmail;
+
+  /// No description provided for @authCreateAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Create the account'**
+  String get authCreateAccount;
+
+  /// No description provided for @authSavePassword.
+  ///
+  /// In en, this message translates to:
+  /// **'Save the password'**
+  String get authSavePassword;
+
+  /// No description provided for @authPasswordSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Password saved. Sign in with it now.'**
+  String get authPasswordSaved;
 
   /// M-07 heading
   ///
@@ -4048,6 +4198,42 @@ abstract class AppLocalizations {
   /// **'The AI isn\'t answering right now. Try again a little later.'**
   String get error_ai_unavailable;
 
+  /// No description provided for @error_auth_invalid_credentials.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong email or password.'**
+  String get error_auth_invalid_credentials;
+
+  /// No description provided for @error_auth_too_many_attempts.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many attempts. Try again in a few minutes.'**
+  String get error_auth_too_many_attempts;
+
+  /// No description provided for @error_auth_code_invalid.
+  ///
+  /// In en, this message translates to:
+  /// **'The code is wrong or has expired.'**
+  String get error_auth_code_invalid;
+
+  /// No description provided for @error_auth_password_weak.
+  ///
+  /// In en, this message translates to:
+  /// **'The password needs at least 8 characters.'**
+  String get error_auth_password_weak;
+
+  /// No description provided for @error_auth_password_mismatch.
+  ///
+  /// In en, this message translates to:
+  /// **'The passwords do not match.'**
+  String get error_auth_password_mismatch;
+
+  /// No description provided for @error_auth_email_invalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid email address.'**
+  String get error_auth_email_invalid;
+
   /// No description provided for @error_ai_not_allowed.
   ///
   /// In en, this message translates to:
@@ -4201,7 +4387,7 @@ abstract class AppLocalizations {
   /// No description provided for @coachUseRules.
   ///
   /// In en, this message translates to:
-  /// **'Back to the standard plan'**
+  /// **'Switch to the ready plan'**
   String get coachUseRules;
 
   /// No description provided for @forYouTitle.
@@ -4359,6 +4545,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'AI'**
   String get aiShort;
+
+  /// No description provided for @coachUseMine.
+  ///
+  /// In en, this message translates to:
+  /// **'Use my AI plan'**
+  String get coachUseMine;
+
+  /// No description provided for @coachMyPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'My AI plan'**
+  String get coachMyPlan;
+
+  /// No description provided for @sportReadyPlan.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready plan'**
+  String get sportReadyPlan;
 }
 
 class _AppLocalizationsDelegate

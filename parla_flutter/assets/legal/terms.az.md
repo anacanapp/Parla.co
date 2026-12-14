@@ -40,8 +40,11 @@ nəzərə alır.
 
 ## 3. Hesab və giriş
 
-3.1. Giriş e-poçtunuza göndərilən birdəfəlik kodla olur. Parol yoxdur.
-Buna görə e-poçt qutunuzun təhlükəsizliyinə özünüz cavabdehsiniz.
+3.1. Giriş e-poçtunuz və parolunuzla olur. Hesab yaradanda və parolu bərpa
+edəndə e-poçtunuza birdəfəlik təsdiq kodu göndərilir. Parolunuzu başqası ilə
+paylaşmayın və onu başqa xidmətlərdə istifadə etməyin. Parolu e-poçt
+vasitəsilə bərpa etmək mümkün olduğu üçün e-poçt qutunuzun təhlükəsizliyinə də
+özünüz cavabdehsiniz.
 
 3.2. Hesab şəxsidir. Onu başqasına verməyin və başqasının adından hesab
 yaratmayın.

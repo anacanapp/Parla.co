@@ -16,11 +16,11 @@ ai:
 auditAdmin:
   - list:
 emailIdp:
+  - login:
   - startOtpLogin:
   - verifyOtpLoginCode:
   - finishOtpLogin:
   - finishOtpRegistration:
-  - login:
   - startRegistration:
   - verifyRegistrationCode:
   - finishRegistration:

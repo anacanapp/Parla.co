@@ -84,11 +84,10 @@ class AppLocalizationsKy extends AppLocalizations {
   String get close => 'Жабуу';
 
   @override
-  String get signInTitle => 'Кир же аккаунт түз';
+  String get signInTitle => 'Кирүү';
 
   @override
-  String get signInBody =>
-      'Электрондук почтаңа бир жолку код жөнөтөбүз. Сырсөз керек эмес.';
+  String get signInBody => 'Почтаң жана сырсөзүң менен кир.';
 
   @override
   String get signInFailed => 'Кирүү ишке ашкан жок. Кайра аракет кыл.';
@@ -96,6 +95,87 @@ class AppLocalizationsKy extends AppLocalizations {
   @override
   String get signInLegalNote =>
       'Аккаунт түзүү менен Колдонуу шарттарын кабыл аласың. Маалыматтарың кантип иштетилери Купуялык саясатында сүрөттөлгөн.';
+
+  @override
+  String get authRegisterTitle => 'Аккаунт түзүү';
+
+  @override
+  String get authRegisterBody =>
+      'Почтаңды жаз. Ырастоо үчүн код жиберебиз, андан кийин сырсөз тандайсың.';
+
+  @override
+  String get authResetTitle => 'Сырсөздү калыбына келтирүү';
+
+  @override
+  String get authResetBody =>
+      'Аккаунтуңдун почтасын жаз. Код жиберебиз, андан кийин жаңы сырсөз тандайсың.';
+
+  @override
+  String get authEmail => 'Эл. почта';
+
+  @override
+  String get authPassword => 'Сырсөз';
+
+  @override
+  String get authNewPassword => 'Жаңы сырсөз';
+
+  @override
+  String get authPasswordRepeat => 'Сырсөздү кайра жаз';
+
+  @override
+  String get authPasswordRule => 'Кеминде 8 белги';
+
+  @override
+  String get authShowPassword => 'Сырсөздү көрсөтүү';
+
+  @override
+  String get authHidePassword => 'Сырсөздү жашыруу';
+
+  @override
+  String get authSignIn => 'Кирүү';
+
+  @override
+  String get authForgot => 'Сырсөздү унуттуңбу?';
+
+  @override
+  String get authToRegister => 'Жаңысыңбы? Аккаунт түз';
+
+  @override
+  String get authToLogin => 'Аккаунтуң барбы? Кир';
+
+  @override
+  String get authOldUser =>
+      'Мурун код менен кирчү белең? Сырсөз коюу үчүн бир жолу «Сырсөздү унуттуңбу?» баскычын бас.';
+
+  @override
+  String get authSendCode => 'Кодду жиберүү';
+
+  @override
+  String get authCode => '6 орундуу код';
+
+  @override
+  String authCodeSent(String email) {
+    return '$email дарегине код жөнөттүк. Ал 15 мүнөт жарактуу.';
+  }
+
+  @override
+  String get authCodeMissing =>
+      'Код келген жокпу? Спам папкасын текшер. Бул почта менен аккаунт бар болсо, кир же сырсөздү калыбына келтир.';
+
+  @override
+  String get authCheckCode => 'Улантуу';
+
+  @override
+  String get authChangeEmail => 'Почтаны өзгөртүү';
+
+  @override
+  String get authCreateAccount => 'Аккаунтту түзүү';
+
+  @override
+  String get authSavePassword => 'Сырсөздү сактоо';
+
+  @override
+  String get authPasswordSaved => 'Сырсөз сакталды. Эми аны менен кир.';
 
   @override
   String get countryTitle => 'Кайда жашайсың?';
@@ -2268,6 +2348,27 @@ class AppLocalizationsKy extends AppLocalizations {
       'AI азыр жооп бербей жатат. Бир аздан кийин кайра аракет кыл.';
 
   @override
+  String get error_auth_invalid_credentials => 'Почта же сырсөз туура эмес.';
+
+  @override
+  String get error_auth_too_many_attempts =>
+      'Өтө көп аракет болду. Бир нече мүнөттөн кийин кайра аракет кыл.';
+
+  @override
+  String get error_auth_code_invalid =>
+      'Код туура эмес же мөөнөтү өтүп кеткен.';
+
+  @override
+  String get error_auth_password_weak =>
+      'Сырсөз кеминде 8 белгиден турушу керек.';
+
+  @override
+  String get error_auth_password_mismatch => 'Сырсөздөр дал келбейт.';
+
+  @override
+  String get error_auth_email_invalid => 'Туура почта дарегин жаз.';
+
+  @override
   String get error_ai_not_allowed =>
       'Дарыгердин чектөөсү, кош бойлуулук же төрөттөн кийинки мезгилде AI планын түзбөйбүз. Кадимки план жоопторуңа ылайык калат; машыгууларды дарыгериң менен макулдаш.';
 
@@ -2348,7 +2449,7 @@ class AppLocalizationsKy extends AppLocalizations {
   String get coachStart => 'Программаны баштоо';
 
   @override
-  String get coachUseRules => 'Кадимки планга кайтуу';
+  String get coachUseRules => 'Даяр планга өтүү';
 
   @override
   String get forYouTitle => 'Сага атайын';
@@ -2431,4 +2532,13 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get aiShort => 'AI';
+
+  @override
+  String get coachUseMine => 'AI планымды колдонуу';
+
+  @override
+  String get coachMyPlan => 'AI планым';
+
+  @override
+  String get sportReadyPlan => 'Даяр план';
 }

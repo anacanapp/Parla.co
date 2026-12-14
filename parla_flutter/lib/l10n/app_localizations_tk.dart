@@ -82,11 +82,10 @@ class AppLocalizationsTk extends AppLocalizations {
   String get close => 'Ýap';
 
   @override
-  String get signInTitle => 'Gir ýa-da hasap döret';
+  String get signInTitle => 'Giriş';
 
   @override
-  String get signInBody =>
-      'E-poçtaňa birwagtlaýyn kod ibereris. Açar söz gerek däl.';
+  String get signInBody => 'E-poçtaň we parolyň bilen gir.';
 
   @override
   String get signInFailed => 'Girip bolmady. Gaýtadan synanyş.';
@@ -94,6 +93,87 @@ class AppLocalizationsTk extends AppLocalizations {
   @override
   String get signInLegalNote =>
       'Hasap döretmek bilen Ulanyş şertlerini kabul edýärsiň. Maglumatlaryňyň nähili işlenýändigi Gizlinlik syýasatynda beýan edilýär.';
+
+  @override
+  String get authRegisterTitle => 'Hasap döret';
+
+  @override
+  String get authRegisterBody =>
+      'E-poçtaňy ýaz. Tassyklamak üçin kod ugradarys, soňra parol saýlarsyň.';
+
+  @override
+  String get authResetTitle => 'Paroly dikelt';
+
+  @override
+  String get authResetBody =>
+      'Hasabyňyň e-poçtasyny ýaz. Kod ugradarys, soňra täze parol saýlarsyň.';
+
+  @override
+  String get authEmail => 'E-poçta';
+
+  @override
+  String get authPassword => 'Parol';
+
+  @override
+  String get authNewPassword => 'Täze parol';
+
+  @override
+  String get authPasswordRepeat => 'Paroly gaýtadan ýaz';
+
+  @override
+  String get authPasswordRule => 'Azyndan 8 simwol';
+
+  @override
+  String get authShowPassword => 'Paroly görkez';
+
+  @override
+  String get authHidePassword => 'Paroly gizle';
+
+  @override
+  String get authSignIn => 'Gir';
+
+  @override
+  String get authForgot => 'Paroly ýatdan çykardyňmy?';
+
+  @override
+  String get authToRegister => 'Täzemi? Hasap döret';
+
+  @override
+  String get authToLogin => 'Hasabyň barmy? Gir';
+
+  @override
+  String get authOldUser =>
+      'Öň kod bilen girýärdiňmi? Parol bellemek üçin bir gezek “Paroly ýatdan çykardyňmy?” düwmesine bas.';
+
+  @override
+  String get authSendCode => 'Kody ugrat';
+
+  @override
+  String get authCode => '6 sanly kod';
+
+  @override
+  String authCodeSent(String email) {
+    return '$email salgysyna kod ugratdyk. Ol 15 minut hereketde.';
+  }
+
+  @override
+  String get authCodeMissing =>
+      'Kod gelmedimi? Spam bukjasyny barla. Bu e-poçta bilen eýýäm hasap bar bolsa, gir ýa-da paroly dikelt.';
+
+  @override
+  String get authCheckCode => 'Dowam et';
+
+  @override
+  String get authChangeEmail => 'E-poçtany üýtget';
+
+  @override
+  String get authCreateAccount => 'Hasaby döret';
+
+  @override
+  String get authSavePassword => 'Paroly sakla';
+
+  @override
+  String get authPasswordSaved => 'Parol saklandy. Indi onuň bilen gir.';
 
   @override
   String get countryTitle => 'Nirede ýaşaýarsyň?';
@@ -2262,6 +2342,25 @@ class AppLocalizationsTk extends AppLocalizations {
       'AI häzir jogap bermeýär. Biraz soňra täzeden synanyş.';
 
   @override
+  String get error_auth_invalid_credentials => 'E-poçta ýa-da parol nädogry.';
+
+  @override
+  String get error_auth_too_many_attempts =>
+      'Gaty köp synanyşyk boldy. Birnäçe minutdan soň täzeden synanyş.';
+
+  @override
+  String get error_auth_code_invalid => 'Kod nädogry ýa-da möhleti geçdi.';
+
+  @override
+  String get error_auth_password_weak => 'Parol azyndan 8 simwol bolmaly.';
+
+  @override
+  String get error_auth_password_mismatch => 'Parollar gabat gelmeýär.';
+
+  @override
+  String get error_auth_email_invalid => 'Dogry e-poçta salgysyny ýaz.';
+
+  @override
   String get error_ai_not_allowed =>
       'Lukman çäklendirmesi, göwrelilik ýa-da çaga dogrulandan soňky döwürde AI meýilnamasyny düzmeýäris. Adaty meýilnama jogaplaryňa laýyk galýar; türgenleşikleri lukmanyň bilen ylalaşyp al.';
 
@@ -2343,7 +2442,7 @@ class AppLocalizationsTk extends AppLocalizations {
   String get coachStart => 'Maksatnamany başla';
 
   @override
-  String get coachUseRules => 'Adaty meýilnama gaýt';
+  String get coachUseRules => 'Taýýar meýilnama geç';
 
   @override
   String get forYouTitle => 'Diňe saňa';
@@ -2426,4 +2525,13 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get aiShort => 'AI';
+
+  @override
+  String get coachUseMine => 'AI meýilnamamy ulan';
+
+  @override
+  String get coachMyPlan => 'AI meýilnamam';
+
+  @override
+  String get sportReadyPlan => 'Taýýar meýilnama';
 }

@@ -4,21 +4,22 @@ import 'package:serverpod_auth_idp_server/providers/email.dart';
 import '../generated/protocol.dart';
 import 'verification_code_sender.dart';
 
-/// Passwords exist only for the admin panel, so a password reset code is
-/// emailed only to an active staff member. For any other address nothing is
-/// sent, but the caller gets the same answer, so the reset form does not
-/// reveal who is on the team.
-Future<void> sendStaffPasswordResetCode(
+/// Emails a password reset code. The email provider calls this only for an
+/// address that has an account, and answers every caller the same way, so
+/// the reset form does not reveal who has an account. Active staff get the
+/// admin panel template, everyone else the app sign-in code message.
+Future<void> sendPasswordResetCode(
   Session session,
   VerificationCodeSender sender, {
   required String email,
   required String code,
   Transaction? transaction,
 }) async {
-  if (!await isActiveStaffEmail(session, email, transaction: transaction)) {
-    return;
+  if (await isActiveStaffEmail(session, email, transaction: transaction)) {
+    await sender.sendStaffPasswordReset(session, email: email, code: code);
+  } else {
+    await sender.send(session, email: email, code: code);
   }
-  await sender.sendStaffPasswordReset(session, email: email, code: code);
 }
 
 /// Whether [email] belongs to the sign-in account of an active staff member.

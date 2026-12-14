@@ -20,7 +20,8 @@ before changing anything that stores or sends personal data.
 ## Status
 
 Sprint 1 (foundation) covers screens M-01 to M-08 of the screen list:
-language, welcome, age gate, sign-in with an emailed one-time code, country
+language, welcome, age gate, sign-in with email and password (the address is
+confirmed with an emailed code), country
 and consents. The home screen (M-14) shows the routine with the Smile
 Meter, today's habits and product scanning; its routine steps are sample
 content until expert-approved routines exist. Product search (M-20) is a

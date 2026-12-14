@@ -63,9 +63,15 @@ Parla aşağıdakıları soruşmur və saxlamır:
 
 ### 4.2. Giriş məlumatları
 
-Girişdə e-poçtunuza birdəfəlik kod göndərilir. Kod info@anacan.az ünvanından
-SMTP ilə göndərilir. Giriş sessiyası və onu yeniləmək üçün tokenlər serverdə
-saxlanılır; qısamüddətli giriş tokenlərinin müddəti öz-özünə bitir.
+Girişdə e-poçtunuz və parolunuz istifadə olunur. Parolun özü heç vaxt
+saxlanılmır: serverdə yalnız onun Argon2 ilə hazırlanmış birtərəfli heşi
+saxlanılır, ondan parolu bərpa etmək mümkün deyil, buna görə Parla əməkdaşları
+parolunuzu görə bilməz. Hesab yaradanda və ya parolu bərpa edəndə ünvanın sizə
+aid olduğunu təsdiqləmək üçün e-poçtunuza info@anacan.az ünvanından SMTP ilə
+birdəfəlik kod göndərilir. Bir neçə yanlış cəhddən sonra hesabı qorumaq üçün
+həmin e-poçtla giriş bir neçə dəqiqəlik dayandırılır. Giriş sessiyası və onu
+yeniləmək üçün tokenlər serverdə saxlanılır; qısamüddətli giriş tokenlərinin
+müddəti öz-özünə bitir.
 
 ### 4.3. Razılıq qeydləri
 

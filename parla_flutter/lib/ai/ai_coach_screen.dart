@@ -42,7 +42,7 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
     if (_loaded) return;
     _loaded = true;
     final book = ParlaScope.of(context).sport;
-    if (book.coach case final coach?) {
+    if (book.coachPlan case final coach?) {
       _plan = coach;
       _step = _Step.preview;
     }
@@ -57,7 +57,7 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
   void _back() {
     if (_step == _Step.experience ||
         (_step == _Step.preview &&
-            _plan == ParlaScope.of(context).sport.coach)) {
+            _plan == ParlaScope.of(context).sport.coachPlan)) {
       context.go(Routes.sport, extra: 'fitness');
     } else {
       setState(() => _step = _Step.values[_step.index - 1]);
@@ -101,13 +101,14 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
 
   Future<void> _start() async {
     final book = ParlaScope.of(context).sport;
-    await book.setCoach(_plan);
+    await book.setCoach(_plan!);
     if (mounted) context.go(Routes.sport, extra: 'fitness');
   }
 
-  Future<void> _useRules() async {
+  /// Switches to the ready plan or back to the kept AI plan.
+  Future<void> _use(bool coach) async {
     final book = ParlaScope.of(context).sport;
-    await book.setCoach(null);
+    await book.useCoach(coach);
     if (mounted) context.go(Routes.sport, extra: 'fitness');
   }
 
@@ -214,16 +215,20 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
   Widget _preview(AppLocalizations l10n) {
     final plan = _plan!;
     final text = Theme.of(context).textTheme;
-    final active = plan == ParlaScope.of(context).sport.coach;
+    final book = ParlaScope.of(context).sport;
+    final kept = plan == book.coachPlan;
+    final active = kept && book.coach != null;
     final week = plan.weekPlan(0);
     return ParlaPage(
       eyebrow: l10n.aiBadge,
       title: l10n.coachPreviewTitle,
       onBack: _back,
-      primaryLabel: active ? null : l10n.coachStart,
-      onPrimary: active ? null : _start,
+      primaryLabel: active
+          ? null
+          : (kept ? l10n.coachUseMine : l10n.coachStart),
+      onPrimary: active ? null : (kept ? () => _use(true) : _start),
       secondary: [
-        if (active)
+        if (kept)
           TextButton(
             key: const ValueKey('coach-new'),
             onPressed: () => setState(() => _step = _Step.experience),
@@ -232,7 +237,7 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
         if (active)
           TextButton(
             key: const ValueKey('coach-rules'),
-            onPressed: _useRules,
+            onPressed: () => _use(false),
             child: Text(l10n.coachUseRules),
           ),
       ],

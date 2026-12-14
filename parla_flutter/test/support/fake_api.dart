@@ -1,6 +1,5 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
 import 'package:parla/services/parla_api.dart';
 import 'package:parla_shared/parla_shared.dart';
 
@@ -336,19 +335,69 @@ class FakeApi implements ParlaApi {
   @override
   Future<void> signOut() async => signedIn = false;
 
+  /// Accounts the fake knows (email → password). The emailed code is
+  /// always [fakeCode].
+  final accounts = <String, String>{'old@example.com': 'oldpassword'};
+  static const fakeCode = '123456';
+  final authCalls = <String>[];
+  String? authError;
+
+  void _authFails() {
+    if (authError != null) throw ApiError(authError!);
+  }
+
   @override
-  Widget buildSignIn(
-    BuildContext context, {
-    required VoidCallback onSignedIn,
-    required ValueChanged<Object> onError,
-  }) => ElevatedButton(
-    key: const ValueKey('fake-sign-in'),
-    onPressed: () {
-      signedIn = true;
-      onSignedIn();
-    },
-    child: const Text('fake sign in'),
-  );
+  Future<void> signInWithPassword(String email, String password) async {
+    authCalls.add('login:${email.trim()}');
+    _authFails();
+    if (accounts[email.trim().toLowerCase()] != password) {
+      throw const ApiError('auth.invalid_credentials');
+    }
+    signedIn = true;
+  }
+
+  @override
+  Future<String> startRegistration(String email) async {
+    authCalls.add('register:${email.trim()}');
+    _authFails();
+    return 'reg:${email.trim().toLowerCase()}';
+  }
+
+  @override
+  Future<String> verifyRegistrationCode(String requestId, String code) async {
+    authCalls.add('register-code:$code');
+    if (code.trim() != fakeCode) throw const ApiError('auth.code_invalid');
+    return requestId;
+  }
+
+  @override
+  Future<void> finishRegistration(String token, String password) async {
+    authCalls.add('register-finish');
+    if (password.length < 8) throw const ApiError('auth.password_weak');
+    accounts[token.substring(4)] = password;
+    signedIn = true;
+  }
+
+  @override
+  Future<String> startPasswordReset(String email) async {
+    authCalls.add('reset:${email.trim()}');
+    _authFails();
+    return 'reset:${email.trim().toLowerCase()}';
+  }
+
+  @override
+  Future<String> verifyPasswordResetCode(String requestId, String code) async {
+    authCalls.add('reset-code:$code');
+    if (code.trim() != fakeCode) throw const ApiError('auth.code_invalid');
+    return requestId;
+  }
+
+  @override
+  Future<void> finishPasswordReset(String token, String password) async {
+    authCalls.add('reset-finish');
+    if (password.length < 8) throw const ApiError('auth.password_weak');
+    accounts[token.substring(6)] = password;
+  }
 
   /// What the fake AI answers (decoded JSON), or the error code it throws.
   Object? aiCoachAnswer;

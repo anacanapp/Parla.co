@@ -84,11 +84,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get close => 'Close';
 
   @override
-  String get signInTitle => 'Sign in or create an account';
+  String get signInTitle => 'Sign in';
 
   @override
-  String get signInBody =>
-      'We will email you a one-time code. No password needed.';
+  String get signInBody => 'Sign in with your email and password.';
 
   @override
   String get signInFailed => 'Sign-in failed. Please try again.';
@@ -96,6 +95,87 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get signInLegalNote =>
       'By creating an account you accept the Terms of use. How your data is processed is described in the Privacy policy.';
+
+  @override
+  String get authRegisterTitle => 'Create an account';
+
+  @override
+  String get authRegisterBody =>
+      'Enter your email. We will send a code to confirm it, then you choose a password.';
+
+  @override
+  String get authResetTitle => 'Reset your password';
+
+  @override
+  String get authResetBody =>
+      'Enter the email of your account. We will send a code, then you choose a new password.';
+
+  @override
+  String get authEmail => 'Email';
+
+  @override
+  String get authPassword => 'Password';
+
+  @override
+  String get authNewPassword => 'New password';
+
+  @override
+  String get authPasswordRepeat => 'Repeat the password';
+
+  @override
+  String get authPasswordRule => 'At least 8 characters';
+
+  @override
+  String get authShowPassword => 'Show the password';
+
+  @override
+  String get authHidePassword => 'Hide the password';
+
+  @override
+  String get authSignIn => 'Sign in';
+
+  @override
+  String get authForgot => 'Forgot your password?';
+
+  @override
+  String get authToRegister => 'New here? Create an account';
+
+  @override
+  String get authToLogin => 'Already have an account? Sign in';
+
+  @override
+  String get authOldUser =>
+      'Used to sign in with a code? Tap “Forgot your password?” once to set a password.';
+
+  @override
+  String get authSendCode => 'Send the code';
+
+  @override
+  String get authCode => '6-digit code';
+
+  @override
+  String authCodeSent(String email) {
+    return 'We sent a code to $email. It is valid for 15 minutes.';
+  }
+
+  @override
+  String get authCodeMissing =>
+      'No code? Check the spam folder. If this email already has an account, sign in or reset the password.';
+
+  @override
+  String get authCheckCode => 'Continue';
+
+  @override
+  String get authChangeEmail => 'Change the email';
+
+  @override
+  String get authCreateAccount => 'Create the account';
+
+  @override
+  String get authSavePassword => 'Save the password';
+
+  @override
+  String get authPasswordSaved => 'Password saved. Sign in with it now.';
 
   @override
   String get countryTitle => 'Where do you live?';
@@ -2281,6 +2361,26 @@ class AppLocalizationsEn extends AppLocalizations {
       'The AI isn\'t answering right now. Try again a little later.';
 
   @override
+  String get error_auth_invalid_credentials => 'Wrong email or password.';
+
+  @override
+  String get error_auth_too_many_attempts =>
+      'Too many attempts. Try again in a few minutes.';
+
+  @override
+  String get error_auth_code_invalid => 'The code is wrong or has expired.';
+
+  @override
+  String get error_auth_password_weak =>
+      'The password needs at least 8 characters.';
+
+  @override
+  String get error_auth_password_mismatch => 'The passwords do not match.';
+
+  @override
+  String get error_auth_email_invalid => 'Enter a valid email address.';
+
+  @override
   String get error_ai_not_allowed =>
       'We don\'t build an AI plan with a doctor\'s limit, during pregnancy or after giving birth. The standard plan still follows your answers; agree on workouts with your doctor.';
 
@@ -2361,7 +2461,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get coachStart => 'Start this plan';
 
   @override
-  String get coachUseRules => 'Back to the standard plan';
+  String get coachUseRules => 'Switch to the ready plan';
 
   @override
   String get forYouTitle => 'Just for you';
@@ -2444,4 +2544,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get aiShort => 'AI';
+
+  @override
+  String get coachUseMine => 'Use my AI plan';
+
+  @override
+  String get coachMyPlan => 'My AI plan';
+
+  @override
+  String get sportReadyPlan => 'Ready plan';
 }
