@@ -395,6 +395,15 @@ Two features use a language model (Claude Sonnet 4.6) through the
 **Anacan AI gateway** (OpenAI-compatible, AWS Lambda in eu-central-1).
 The server alone talks to it (`lib/src/ai/`); the app never does.
 
+- **Speed (owner, 2026-12-14):** "Sənə özəl" asks for a short answer (up
+  to 6 steps, one-sentence reasons, `maxTokens` 2000): about 12 seconds
+  instead of 20. Claude Haiku 4.5 was faster (about 5-8 seconds) but
+  wrote noticeably worse Azerbaijani, so the owner kept Sonnet. The app
+  waits up to 70 seconds for a call (`callTimeout`; Serverpod's default
+  of 20 seconds cut AI answers off), the server waits up to 55 seconds for
+  the gateway (inside the load balancer's 60-second idle timeout), and a
+  dropped or timed-out AI call shows "try again later".
+
 - **Consent:** a fourth consent, `ConsentKind.ai` (text
   `ai-2026-12-draft1`, 9 languages). It is not asked in onboarding
   (`onboardingConsentKinds`); the app asks it just in time, with the full

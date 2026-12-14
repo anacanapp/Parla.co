@@ -2334,6 +2334,9 @@ class AppLocalizationsKy extends AppLocalizations {
   String get aiWorking => 'Даярдалууда, 20–30 секунд кетиши мүмкүн…';
 
   @override
+  String get aiWorkingShort => 'Даярдалууда, 10–15 секунд кетиши мүмкүн…';
+
+  @override
   String get aiChooseAll => 'Ар бир суроого жооп танда.';
 
   @override

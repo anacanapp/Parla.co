@@ -677,6 +677,7 @@
   "aiBadge": "AI bilen taýýarlandy",
   "aiDisclaimer": "Bu umumy maslahat, lukmanyň ýa-da hünärmeniň pikiriniň ornuny tutmaýar. Agyry, gyzarma ýa-da oňaýsyzlyk bolsa, dur we lukmana ýüz tut.",
   "aiWorking": "Taýýarlanýar, 20–30 sekunt alyp biler…",
+  "aiWorkingShort": "Taýýarlanýar, 10–15 sekunt alyp biler…",
   "aiChooseAll": "Her soraga jogap saýla.",
   "error_ai_consent_required": "Munuň üçin saglyk maglumatlaryna we AI bilen şahsylaşdyrmaga razylyk gerek.",
   "error_ai_limit": "Şu günki çäge ýetdiň. Ertir täzeden synanyş.",

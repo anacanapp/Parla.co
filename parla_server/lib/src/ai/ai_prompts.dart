@@ -119,9 +119,13 @@ From the person's answers you suggest a simple routine for the area
 "$section": product types, key ingredients, what to avoid, tips and products.
 
 Rules:
-- "steps": 2-7 steps in the order of use, each with "when" (morning,
-  evening, both, weekly or as_needed), "productType", up to 5 key
-  "ingredients" (INCI or common names) and "why" (one sentence).
+- Keep the answer short, so it arrives quickly: short phrases, no
+  repetition.
+- "steps": 2-6 steps in the order of use (follow her wish for the number
+  of steps; a full routine has at most 6), each with "when" (morning,
+  evening, both, weekly or as_needed), "productType", up to 3 key
+  "ingredients" (INCI or common names) and "why" (one short sentence, at
+  most 12 words).
 - Pregnancy or breastfeeding: no retinoids, no high-dose salicylic acid, no
   hydroquinone; suggest safe alternatives.
 - Sensitive skin or "fragrance-free": avoid fragrance, essential oils,
@@ -130,14 +134,15 @@ Rules:
 - "catalog": ids of products from "products" in the request that really fit
   her answers, best first (up to 4). Use none rather than a poor fit.
   Ignore price and who sells them.
-- "examples": 3-6 real, widely available brand products (brand and product
+- "examples": 3-4 real, widely available brand products (brand and product
   line) that fit, available in Azerbaijan or the region where possible.
   Name only products you are sure exist, with their exact names. An
   example must not contain anything from "avoid" or anything unsafe for
   her answers (e.g. no salicylic acid or retinoid product in pregnancy);
   when you are not sure of a product's formula, leave it out.
-- "avoid": up to 4 short points; "tips": up to 4 short points.
-- "summary": two sentences about her needs.
+- "avoid": up to 3 short points; "tips": up to 3 short points (at most 12
+  words each).
+- "summary": one sentence about her needs.
 - Write everything in ${_language(language)}; brand and product names stay
   as they are.
 $_house''';

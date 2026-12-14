@@ -2333,6 +2333,9 @@ class AppLocalizationsUz extends AppLocalizations {
   String get aiWorking => 'Tayyorlanmoqda, 20–30 soniya olishi mumkin…';
 
   @override
+  String get aiWorkingShort => 'Tayyorlanmoqda, 10–15 soniya olishi mumkin…';
+
+  @override
   String get aiChooseAll => 'Har bir savolga javob tanla.';
 
   @override

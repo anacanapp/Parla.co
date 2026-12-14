@@ -2328,6 +2328,9 @@ class AppLocalizationsTk extends AppLocalizations {
   String get aiWorking => 'Taýýarlanýar, 20–30 sekunt alyp biler…';
 
   @override
+  String get aiWorkingShort => 'Taýýarlanýar, 10–15 sekunt alyp biler…';
+
+  @override
   String get aiChooseAll => 'Her soraga jogap saýla.';
 
   @override

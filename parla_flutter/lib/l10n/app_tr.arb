@@ -677,6 +677,7 @@
   "aiBadge": "AI ile hazırlandı",
   "aiDisclaimer": "Bu genel bir öneridir, doktor ya da uzman görüşünün yerini tutmaz. Ağrı, kızarıklık ya da rahatsızlık olursa dur ve doktora başvur.",
   "aiWorking": "Hazırlanıyor, 20–30 saniye sürebilir…",
+  "aiWorkingShort": "Hazırlanıyor, 10–15 saniye sürebilir…",
   "aiChooseAll": "Her soru için bir cevap seç.",
   "error_ai_consent_required": "Bunun için sağlık verileri ve AI ile kişiselleştirme onayları gerekir.",
   "error_ai_limit": "Bugünkü sınıra ulaştın. Yarın tekrar dene.",

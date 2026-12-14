@@ -4174,6 +4174,12 @@ abstract class AppLocalizations {
   /// **'Working on it, this can take 20–30 seconds…'**
   String get aiWorking;
 
+  /// No description provided for @aiWorkingShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Working on it, this can take 10–15 seconds…'**
+  String get aiWorkingShort;
+
   /// No description provided for @aiChooseAll.
   ///
   /// In en, this message translates to:

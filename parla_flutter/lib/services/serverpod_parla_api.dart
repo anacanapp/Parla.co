@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
@@ -399,14 +400,32 @@ class ServerpodParlaApi implements ParlaApi {
 
   @override
   Future<String> aiCoachPlan(String requestJson, String language) =>
-      _guard(() => _client.ai.coachPlan(requestJson, language));
+      _aiGuard(() => _client.ai.coachPlan(requestJson, language));
 
   @override
   Future<String> aiForYou(
     String section,
     String answersJson,
     String language,
-  ) => _guard(() => _client.ai.forYou(section, answersJson, language));
+  ) => _aiGuard(() => _client.ai.forYou(section, answersJson, language));
+
+  /// A dropped or timed-out AI call says "try again later", not a generic
+  /// error.
+  Future<T> _aiGuard<T>(Future<T> Function() call) async {
+    try {
+      return await _guard(call);
+    } on ApiError {
+      rethrow;
+    } on ServerpodClientHttpException catch (e) {
+      // A lost session stays what it is.
+      if (e.statusCode == 401 || e.statusCode == 403) rethrow;
+      throw const ApiError('ai.unavailable');
+    } on ServerpodClientNetworkException {
+      throw const ApiError('ai.unavailable');
+    } on TimeoutException {
+      throw const ApiError('ai.unavailable');
+    }
+  }
 
   Future<T> _guard<T>(Future<T> Function() call) async {
     try {
