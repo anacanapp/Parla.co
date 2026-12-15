@@ -2521,6 +2521,30 @@ class AppLocalizationsRu extends AppLocalizations {
   String get forYouAsNeeded => 'По необходимости';
 
   @override
+  String get forYouAreaPrep => 'Подготовка';
+
+  @override
+  String get forYouAreaBase => 'Тон';
+
+  @override
+  String get forYouAreaConceal => 'Консилер';
+
+  @override
+  String get forYouAreaBrows => 'Брови';
+
+  @override
+  String get forYouAreaEyes => 'Глаза';
+
+  @override
+  String get forYouAreaCheeks => 'Скулы и щёки';
+
+  @override
+  String get forYouAreaLips => 'Губы';
+
+  @override
+  String get forYouAreaSet => 'Фиксация';
+
+  @override
   String get forYouAvoid => 'Пока лучше отложить';
 
   @override

@@ -4486,6 +4486,54 @@ abstract class AppLocalizations {
   /// **'As needed'**
   String get forYouAsNeeded;
 
+  /// No description provided for @forYouAreaPrep.
+  ///
+  /// In en, this message translates to:
+  /// **'Prep'**
+  String get forYouAreaPrep;
+
+  /// No description provided for @forYouAreaBase.
+  ///
+  /// In en, this message translates to:
+  /// **'Base'**
+  String get forYouAreaBase;
+
+  /// No description provided for @forYouAreaConceal.
+  ///
+  /// In en, this message translates to:
+  /// **'Concealer'**
+  String get forYouAreaConceal;
+
+  /// No description provided for @forYouAreaBrows.
+  ///
+  /// In en, this message translates to:
+  /// **'Brows'**
+  String get forYouAreaBrows;
+
+  /// No description provided for @forYouAreaEyes.
+  ///
+  /// In en, this message translates to:
+  /// **'Eyes'**
+  String get forYouAreaEyes;
+
+  /// No description provided for @forYouAreaCheeks.
+  ///
+  /// In en, this message translates to:
+  /// **'Cheeks'**
+  String get forYouAreaCheeks;
+
+  /// No description provided for @forYouAreaLips.
+  ///
+  /// In en, this message translates to:
+  /// **'Lips'**
+  String get forYouAreaLips;
+
+  /// No description provided for @forYouAreaSet.
+  ///
+  /// In en, this message translates to:
+  /// **'Setting'**
+  String get forYouAreaSet;
+
   /// No description provided for @forYouAvoid.
   ///
   /// In en, this message translates to:

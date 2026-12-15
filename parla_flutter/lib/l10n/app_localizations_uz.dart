@@ -2500,6 +2500,30 @@ class AppLocalizationsUz extends AppLocalizations {
   String get forYouAsNeeded => 'Kerak bo‘lganda';
 
   @override
+  String get forYouAreaPrep => 'Tayyorlov';
+
+  @override
+  String get forYouAreaBase => 'Ton';
+
+  @override
+  String get forYouAreaConceal => 'Konsiler';
+
+  @override
+  String get forYouAreaBrows => 'Qoshlar';
+
+  @override
+  String get forYouAreaEyes => 'Ko‘zlar';
+
+  @override
+  String get forYouAreaCheeks => 'Yonoqlar';
+
+  @override
+  String get forYouAreaLips => 'Lablar';
+
+  @override
+  String get forYouAreaSet => 'Fiksatsiya';
+
+  @override
   String get forYouAvoid => 'Hozircha chetga qo‘y';
 
   @override

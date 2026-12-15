@@ -175,9 +175,9 @@ final Map<String, List<ForYouQuestion>> forYouQuestions = {
     ForYouQuestion(
       'concerns',
       _t(
-        'Nəyi dəyişmək istəyirsən? (3-ə qədər)',
-        'Что хочешь изменить? (до 3)',
-        'What would you like to change? (up to 3)',
+        'Nəyi dəyişmək istəyirsən?',
+        'Что хочешь изменить?',
+        'What would you like to change?',
       ),
       [
         _o('breakouts', 'Sızanaqlar', 'Высыпания', 'Breakouts'),
@@ -200,7 +200,6 @@ final Map<String, List<ForYouQuestion>> forYouQuestions = {
         _o('eyes', 'Göz altı', 'Зона под глазами', 'Under-eye area'),
       ],
       multiple: true,
-      maxChoices: 3,
     ),
     ForYouQuestion(
       'spf',
@@ -293,11 +292,7 @@ final Map<String, List<ForYouQuestion>> forYouQuestions = {
     ),
     ForYouQuestion(
       'focus',
-      _t(
-        'Nəyə ehtiyacın var? (3-ə qədər)',
-        'Что нужно? (до 3)',
-        'What do you need? (up to 3)',
-      ),
+      _t('Nəyə ehtiyacın var?', 'Что нужно?', 'What do you need?'),
       [
         _o('base', 'Tonal və konsiler', 'Тон и консилер', 'Base and concealer'),
         _o('eyes', 'Gözlər', 'Глаза', 'Eyes'),
@@ -306,7 +301,6 @@ final Map<String, List<ForYouQuestion>> forYouQuestions = {
         _o('cheeks', 'Yanaqlar', 'Скулы и румяна', 'Cheeks'),
       ],
       multiple: true,
-      maxChoices: 3,
     ),
     ForYouQuestion(
       'occasion',
@@ -358,9 +352,9 @@ final Map<String, List<ForYouQuestion>> forYouQuestions = {
     ForYouQuestion(
       'concerns',
       _t(
-        'Nəyi dəyişmək istəyirsən? (3-ə qədər)',
-        'Что хочешь изменить? (до 3)',
-        'What would you like to change? (up to 3)',
+        'Nəyi dəyişmək istəyirsən?',
+        'Что хочешь изменить?',
+        'What would you like to change?',
       ),
       [
         _o('dryness', 'Quruluq, qaşınma', 'Сухость, зуд', 'Dryness, itching'),
@@ -382,7 +376,6 @@ final Map<String, List<ForYouQuestion>> forYouQuestions = {
         _o('firmness', 'Elastiklik', 'Упругость', 'Firmness'),
       ],
       multiple: true,
-      maxChoices: 3,
     ),
     ForYouQuestion(
       'hair_removal',
@@ -447,45 +440,25 @@ final Map<String, List<ForYouQuestion>> forYouQuestions = {
       multiple: true,
       warning: true,
     ),
-    ForYouQuestion(
-      'hands',
-      _t(
-        'Əllər üçün? (3-ə qədər)',
-        'Для рук? (до 3)',
-        'For your hands? (up to 3)',
+    ForYouQuestion('hands', _t('Əllər üçün?', 'Для рук?', 'For your hands?'), [
+      _o('dry_hands', 'Quru əllər', 'Сухие руки', 'Dry hands'),
+      _o('cuticles', 'Dırnaq ətrafı', 'Кутикула', 'Cuticles'),
+      _o('nails', 'Kövrək dırnaqlar', 'Ломкие ногти', 'Brittle nails'),
+      _o('spots', 'Ləkələr', 'Пятна', 'Dark spots'),
+      _o('none', 'Problem yoxdur', 'Всё в порядке', 'All good'),
+    ], multiple: true),
+    ForYouQuestion('feet', _t('Ayaqlar üçün?', 'Для стоп?', 'For your feet?'), [
+      _o('dry_heels', 'Quru daban', 'Сухие пятки', 'Dry heels'),
+      _o(
+        'cracked_heels',
+        'Çatlamış daban',
+        'Трещины на пятках',
+        'Cracked heels',
       ),
-      [
-        _o('dry_hands', 'Quru əllər', 'Сухие руки', 'Dry hands'),
-        _o('cuticles', 'Dırnaq ətrafı', 'Кутикула', 'Cuticles'),
-        _o('nails', 'Kövrək dırnaqlar', 'Ломкие ногти', 'Brittle nails'),
-        _o('spots', 'Ləkələr', 'Пятна', 'Dark spots'),
-        _o('none', 'Problem yoxdur', 'Всё в порядке', 'All good'),
-      ],
-      multiple: true,
-      maxChoices: 3,
-    ),
-    ForYouQuestion(
-      'feet',
-      _t(
-        'Ayaqlar üçün? (3-ə qədər)',
-        'Для стоп? (до 3)',
-        'For your feet? (up to 3)',
-      ),
-      [
-        _o('dry_heels', 'Quru daban', 'Сухие пятки', 'Dry heels'),
-        _o(
-          'cracked_heels',
-          'Çatlamış daban',
-          'Трещины на пятках',
-          'Cracked heels',
-        ),
-        _o('calluses', 'Döyənək', 'Мозоли', 'Calluses'),
-        _o('odor', 'Tər və qoxu', 'Потливость и запах', 'Sweat and odour'),
-        _o('none', 'Problem yoxdur', 'Всё в порядке', 'All good'),
-      ],
-      multiple: true,
-      maxChoices: 3,
-    ),
+      _o('calluses', 'Döyənək', 'Мозоли', 'Calluses'),
+      _o('odor', 'Tər və qoxu', 'Потливость и запах', 'Sweat and odour'),
+      _o('none', 'Problem yoxdur', 'Всё в порядке', 'All good'),
+    ], multiple: true),
     ForYouQuestion(
       'washing',
       _t(
@@ -567,9 +540,9 @@ final Map<String, List<ForYouQuestion>> forYouQuestions = {
     ForYouQuestion(
       'concerns',
       _t(
-        'Nəyi dəyişmək istəyirsən? (3-ə qədər)',
-        'Что хочешь изменить? (до 3)',
-        'What would you like to change? (up to 3)',
+        'Nəyi dəyişmək istəyirsən?',
+        'Что хочешь изменить?',
+        'What would you like to change?',
       ),
       [
         _o('shedding', 'Tökülmə', 'Выпадение', 'Shedding'),
@@ -581,7 +554,6 @@ final Map<String, List<ForYouQuestion>> forYouQuestions = {
         _o('volume', 'Həcm', 'Объём', 'Volume'),
       ],
       multiple: true,
-      maxChoices: 3,
     ),
     ForYouQuestion(
       'treated',
@@ -685,12 +657,26 @@ class ForYouStep {
     this.ingredients,
     this.why, [
     this.products = const [],
+    this.area,
   ]);
 
   /// The most brand products the AI suggests for one step.
   static const maxProducts = 3;
 
   static const times = ['morning', 'evening', 'both', 'weekly', 'as_needed'];
+
+  /// Make-up areas in the order of application; the app shows the area's
+  /// name instead of a time of day ("none" for the other sections).
+  static const makeupAreas = [
+    'prep',
+    'base',
+    'conceal',
+    'brows',
+    'eyes',
+    'cheeks',
+    'lips',
+    'set',
+  ];
 
   final String when;
   final String productType;
@@ -700,12 +686,16 @@ class ForYouStep {
   /// Brand products for this step (from different brands where possible).
   final List<ForYouExample> products;
 
+  /// The make-up area of this step (one of [makeupAreas]), or `null`.
+  final String? area;
+
   Map<String, Object?> toJson() => {
     'when': when,
     'productType': productType,
     'ingredients': ingredients,
     'why': why,
     'products': [for (final p in products) p.toJson()],
+    if (area != null) 'area': area,
   };
 }
 
@@ -760,6 +750,10 @@ class ForYouAdvice {
   final List<ForYouExample> examples;
   final bool seeDoctor;
 
+  /// The most steps kept (owner, 2026-12-14: a full make-up routine with
+  /// every area chosen needs about 10).
+  static const maxSteps = 10;
+
   Map<String, Object?> toJson() => {
     'section': section,
     'language': language,
@@ -799,6 +793,9 @@ class ForYouAdvice {
           AiText.cleanList(s['ingredients'], count: 5, max: 40),
           why,
           _examples(s['products'], type).take(ForYouStep.maxProducts).toList(),
+          ForYouStep.makeupAreas.contains(s['area'])
+              ? s['area'] as String
+              : null,
         ),
       );
     }
@@ -821,11 +818,11 @@ class ForYouAdvice {
       section: section,
       language: language,
       summary: summary,
-      steps: steps.take(8).toList(),
+      steps: steps.take(maxSteps).toList(),
       avoid: AiText.cleanList(raw['avoid'], count: 5, max: 160),
       tips: AiText.cleanList(raw['tips'], count: 5, max: 200),
       catalog: ids.take(6).toList(),
-      examples: examples.take(18).toList(),
+      examples: examples.take(maxSteps * ForYouStep.maxProducts).toList(),
     );
   }
 

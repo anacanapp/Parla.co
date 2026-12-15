@@ -4,7 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:parla_shared/parla_shared.dart';
 
-import '../check/shop_screen.dart' show shopShows, sponsorOf;
+import '../check/shop_screen.dart' show AdLabel, shopShows, sponsorOf;
+import '../discover/discover_widgets.dart' show ContentImage;
 import '../habits/habit_store.dart';
 import '../l10n/app_localizations.dart';
 import '../parla_scope.dart';
@@ -330,7 +331,6 @@ class _AdviceView extends StatelessWidget {
       );
     }
     final library = ParlaScope.of(context).content;
-    final language = Localizations.localeOf(context).languageCode;
     Widget heading(String s) => Padding(
       padding: const EdgeInsets.only(top: 16, bottom: 8),
       child: Text(s, style: text.titleMedium),
@@ -363,7 +363,11 @@ class _AdviceView extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        _when(l10n, s.when).toUpperCase(),
+                        // Make-up names the area, not a time of day.
+                        (s.area != null
+                                ? _area(l10n, s.area!)
+                                : _when(l10n, s.when))
+                            .toUpperCase(),
                         style: text.labelSmall?.copyWith(
                           color: ParlaColors.sunInk,
                         ),
@@ -393,22 +397,11 @@ class _AdviceView extends StatelessWidget {
             if (products.isNotEmpty) ...[
               heading(l10n.forYouCatalog),
               for (final p in products)
-                ParlaOptionCard(
-                  child: ListTile(
-                    key: ValueKey('fy-product-${p.id}'),
-                    title: Text(p.text('name', language)),
-                    subtitle: Text(
-                      [
-                        '${p.data['brand'] ?? ''}',
-                        if (sponsorOf(p) != null) l10n.forYouSponsored,
-                      ].where((s) => s.isNotEmpty).join(' · '),
-                    ),
-                    trailing: const ExcludeSemantics(
-                      child: Icon(Icons.chevron_right),
-                    ),
-                    onTap: () => context.go(Routes.shopProduct, extra: p.slug),
-                  ),
-                ),
+                _CatalogProduct(key: ValueKey('fy-product-${p.id}'), item: p),
+              Text(
+                l10n.shopPriceNote,
+                style: text.bodySmall?.copyWith(color: ParlaColors.muted),
+              ),
             ],
             if (steps.isNotEmpty)
               Padding(
@@ -476,6 +469,87 @@ void _checkIngredients(BuildContext context, ForYouExample e) {
   );
 }
 
+/// A Parla catalogue product: picture, brand, name, price and the ad label;
+/// opens the product page, where "Buy" asks before leaving for the partner.
+class _CatalogProduct extends StatelessWidget {
+  const _CatalogProduct({super.key, required this.item});
+
+  final PublishedItem item;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final text = Theme.of(context).textTheme;
+    final language = Localizations.localeOf(context).languageCode;
+    final sponsor = sponsorOf(item);
+    final price = '${item.data['price'] ?? ''}';
+    return ParlaOptionCard(
+      child: InkWell(
+        onTap: () => context.go(Routes.shopProduct, extra: item.slug),
+        child: Padding(
+          padding: const EdgeInsets.all(10),
+          child: Row(
+            children: [
+              SizedBox(
+                width: 72,
+                height: 72,
+                child: item.image == null
+                    ? DecoratedBox(
+                        decoration: BoxDecoration(
+                          color: ParlaColors.blush,
+                          borderRadius: const BorderRadius.all(
+                            Radius.circular(16),
+                          ),
+                        ),
+                        child: const Center(
+                          child: ExcludeSemantics(
+                            child: Icon(Icons.spa_outlined),
+                          ),
+                        ),
+                      )
+                    : ContentImage(
+                        image: item.image!,
+                        aspectRatio: 1,
+                        radius: 16,
+                      ),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (sponsor != null)
+                      Padding(
+                        padding: const EdgeInsets.only(bottom: 4),
+                        child: AdLabel(text: l10n.bannerAd(sponsor)),
+                      ),
+                    Text(
+                      '${item.data['brand'] ?? ''}'.toUpperCase(),
+                      style: text.labelSmall?.copyWith(
+                        color: ParlaColors.muted,
+                        letterSpacing: 1,
+                      ),
+                    ),
+                    Text(item.text('name', language), style: text.titleSmall),
+                    if (price.isNotEmpty)
+                      Text(
+                        l10n.shopPrice(price),
+                        style: text.titleMedium?.copyWith(
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+              const ExcludeSemantics(child: Icon(Icons.chevron_right)),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 /// One brand product under a step, with "Check it".
 class _StepProduct extends StatelessWidget {
   const _StepProduct({super.key, required this.example});
@@ -514,6 +588,17 @@ class _StepProduct extends StatelessWidget {
     );
   }
 }
+
+String _area(AppLocalizations l10n, String id) => switch (id) {
+  'prep' => l10n.forYouAreaPrep,
+  'base' => l10n.forYouAreaBase,
+  'conceal' => l10n.forYouAreaConceal,
+  'brows' => l10n.forYouAreaBrows,
+  'eyes' => l10n.forYouAreaEyes,
+  'cheeks' => l10n.forYouAreaCheeks,
+  'lips' => l10n.forYouAreaLips,
+  _ => l10n.forYouAreaSet,
+};
 
 String _when(AppLocalizations l10n, String id) => switch (id) {
   'morning' => l10n.forYouMorning,

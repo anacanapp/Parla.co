@@ -2490,6 +2490,30 @@ class AppLocalizationsTr extends AppLocalizations {
   String get forYouAsNeeded => 'Gerektiğinde';
 
   @override
+  String get forYouAreaPrep => 'Hazırlık';
+
+  @override
+  String get forYouAreaBase => 'Ten';
+
+  @override
+  String get forYouAreaConceal => 'Kapatıcı';
+
+  @override
+  String get forYouAreaBrows => 'Kaşlar';
+
+  @override
+  String get forYouAreaEyes => 'Gözler';
+
+  @override
+  String get forYouAreaCheeks => 'Yanaklar';
+
+  @override
+  String get forYouAreaLips => 'Dudaklar';
+
+  @override
+  String get forYouAreaSet => 'Sabitleme';
+
+  @override
   String get forYouAvoid => 'Şimdilik uzak dur';
 
   @override

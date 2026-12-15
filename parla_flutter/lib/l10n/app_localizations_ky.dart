@@ -2501,6 +2501,30 @@ class AppLocalizationsKy extends AppLocalizations {
   String get forYouAsNeeded => 'Керек болгондо';
 
   @override
+  String get forYouAreaPrep => 'Даярдоо';
+
+  @override
+  String get forYouAreaBase => 'Тон';
+
+  @override
+  String get forYouAreaConceal => 'Консилер';
+
+  @override
+  String get forYouAreaBrows => 'Каштар';
+
+  @override
+  String get forYouAreaEyes => 'Көздөр';
+
+  @override
+  String get forYouAreaCheeks => 'Жаактар';
+
+  @override
+  String get forYouAreaLips => 'Эриндер';
+
+  @override
+  String get forYouAreaSet => 'Бекитүү';
+
+  @override
   String get forYouAvoid => 'Азырынча четке кой';
 
   @override

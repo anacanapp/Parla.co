@@ -407,6 +407,23 @@ The server alone talks to it (`lib/src/ai/`); the app never does.
   2-3 brand products (`ForYouStep.products`, different brands), each with
   "Check it". The advice's `examples` list repeats them for app versions
   that only show that list. About 15 seconds with 6 steps.
+- **No "up to 3" (owner, 2026-12-14):** every multiple-choice question
+  takes as many answers as she likes (a full make-up: base, eyes, brows,
+  lips and cheeks), so the AI writes 2-10 steps (`ForYouAdvice.maxSteps`,
+  `maxTokens` 4000): about 20-25 seconds for a full make-up.
+- **Make-up areas (owner, 2026-12-14):** make-up has no morning or
+  evening. Each make-up step has an `area` from a fixed list
+  (`ForYouStep.makeupAreas`: prep, base, conceal, brows, eyes, cheeks,
+  lips, set), the steps follow that order of application, and the app
+  shows the area's name ("Yanaqlar", "Qaşlar"; 9 languages) instead of a
+  time of day. Other sections send "none" and keep morning/evening. Product types are
+  written in the answer's language ("Tonal krem", not "Foundation").
+- **Catalogue cards (owner, 2026-12-14):** Parla catalogue products in the
+  advice show the picture, brand, name, price and the "Ad · brand" label,
+  with the Shop's price note, and open the product page, where "Buy" asks
+  before leaving for the partner (the affiliate path). AI brand examples
+  have no price or picture: the AI would make them up. Pictures for them
+  from Open Beauty Facts are not done (see the open question in the PR).
 - **"Check it"** opens the ingredient search with the brand and product
   name. Open Beauty Facts often finds nothing for a full name, so the
   server tries shorter forms when the first finds nothing

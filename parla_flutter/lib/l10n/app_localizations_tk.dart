@@ -2494,6 +2494,30 @@ class AppLocalizationsTk extends AppLocalizations {
   String get forYouAsNeeded => 'Gerek bolanda';
 
   @override
+  String get forYouAreaPrep => 'Taýýarlyk';
+
+  @override
+  String get forYouAreaBase => 'Ten';
+
+  @override
+  String get forYouAreaConceal => 'Konsiler';
+
+  @override
+  String get forYouAreaBrows => 'Gaşlar';
+
+  @override
+  String get forYouAreaEyes => 'Gözler';
+
+  @override
+  String get forYouAreaCheeks => 'Ýaňaklar';
+
+  @override
+  String get forYouAreaLips => 'Dodaklar';
+
+  @override
+  String get forYouAreaSet => 'Berkitmek';
+
+  @override
   String get forYouAvoid => 'Häzirlikçe goýup dur';
 
   @override
