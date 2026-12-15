@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:parla/ai/for_you_screens.dart';
 import 'package:parla/app.dart';
+import 'package:parla/discover/discover_widgets.dart';
 import 'package:parla/habits/habit_store.dart';
 import 'package:parla/home/widgets/parla_nav_bar.dart';
 import 'package:parla/services/parla_api.dart';
@@ -389,5 +390,88 @@ void main() {
             .dy,
       ),
     );
+  });
+  testWidgets('"Just for you" shows a partner product with picture, price, '
+      'Ad label and asks before leaving', (tester) async {
+    final requested = <String>[];
+    final provider = ContentImage.provider;
+    addTearDown(() => ContentImage.provider = provider);
+    ContentImage.provider = (url) {
+      requested.add(url);
+      return MemoryImage(
+        base64Decode(
+          'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==',
+        ),
+      );
+    };
+    final (api, _) = await _open(tester);
+    api.consents[ConsentKind.ai] = true;
+    api.aiForYouAnswer = {
+      'section': 'makeup',
+      'language': 'en',
+      'summary': 'A natural look.',
+      'steps': [
+        {
+          'area': 'base',
+          'when': 'as_needed',
+          'productType': 'Foundation',
+          'ingredients': <String>[],
+          'why': 'Even tone.',
+          'products': [
+            {
+              'brand': 'Maybelline',
+              'product': 'Fit Me Matte',
+              'offer': {
+                'partner': 'trendyol',
+                'price': '24.90',
+                'currency': 'AZN',
+                'url': 'https://www.trendyol.com/p/1',
+                'imageUrl': 'https://media.parla.az/partner/abc.jpg',
+              },
+            },
+            {'brand': 'NYX', 'product': 'Can\'t Stop'},
+          ],
+        },
+        {
+          'area': 'lips',
+          'when': 'as_needed',
+          'productType': 'Lipstick',
+          'ingredients': <String>[],
+          'why': 'Colour.',
+          'products': <Object>[],
+        },
+      ],
+      'avoid': <String>[],
+      'tips': <String>[],
+      'catalog': <int>[],
+      'seeDoctor': false,
+    };
+    await _tap(tester, find.byKey(const ValueKey('discover-for-you')));
+    await _tap(tester, find.byKey(const ValueKey('for-you-makeup')));
+    await _answerForYou(tester, 'makeup');
+    await _tap(tester, find.text('Get my suggestions'));
+
+    final offer = find.byKey(const ValueKey('for-you-offer'));
+    await tester.scrollUntilVisible(offer, 200);
+    await tester.pumpAndSettle();
+    expect(offer, findsOneWidget);
+    expect(find.text('Ad · Trendyol'), findsOneWidget);
+    expect(find.text('24.90 ₼'), findsOneWidget);
+    expect(requested, ['https://media.parla.az/partner/abc.jpg']);
+    // A product without an offer stays a plain line.
+    expect(
+      find.textContaining("Can't Stop", findRichText: true),
+      findsOneWidget,
+    );
+    expect(
+      find.textContaining('Price and stock may change', skipOffstage: false),
+      findsOneWidget,
+    );
+
+    await _tap(tester, find.byKey(const ValueKey('for-you-offer-open')));
+    expect(find.text('Leaving Parla'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('banner-leave-cancel')));
+    await tester.pumpAndSettle();
+    expect(find.text('Leaving Parla'), findsNothing);
   });
 }

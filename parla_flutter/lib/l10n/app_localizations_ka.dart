@@ -2538,6 +2538,9 @@ class AppLocalizationsKa extends AppLocalizations {
   String get forYouCheck => 'შემადგენლობის შემოწმება';
 
   @override
+  String get forYouOpenShop => 'მაღაზიაში ნახვა';
+
+  @override
   String get forYouDoctorTitle => 'ჯერ ექიმს მიმართე';
 
   @override

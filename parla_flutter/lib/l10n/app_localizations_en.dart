@@ -2556,6 +2556,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get forYouCheck => 'Check it';
 
   @override
+  String get forYouOpenShop => 'View in shop';
+
+  @override
   String get forYouDoctorTitle => 'See a doctor first';
 
   @override

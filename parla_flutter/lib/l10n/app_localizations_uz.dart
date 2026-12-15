@@ -2543,6 +2543,9 @@ class AppLocalizationsUz extends AppLocalizations {
   String get forYouCheck => 'Tarkibini tekshirish';
 
   @override
+  String get forYouOpenShop => 'Do\'konda ko\'rish';
+
+  @override
   String get forYouDoctorTitle => 'Avval shifokorga ko‘rin';
 
   @override

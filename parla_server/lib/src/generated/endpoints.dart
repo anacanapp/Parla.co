@@ -37,6 +37,7 @@ import '../consent/consent_endpoint.dart' as _iu5xf735;
 import '../content/content_admin_endpoint.dart' as _if39e6se;
 import '../content/content_endpoint.dart' as _ib9irne6;
 import '../media/media_admin_endpoint.dart' as _inr2v3fa;
+import '../partners/partner_admin_endpoint.dart' as _icwgua4v;
 import '../products/product_endpoint.dart' as _i6m7gswv;
 import '../profile/profile_endpoint.dart' as _i6ky944g;
 import '../push/push_endpoint.dart' as _ii21ahkp;
@@ -119,6 +120,12 @@ class Endpoints extends _is.EndpointDispatch {
         ..initialize(
           server,
           'mediaAdmin',
+          null,
+        ),
+      'partnerAdmin': _icwgua4v.PartnerAdminEndpoint()
+        ..initialize(
+          server,
+          'partnerAdmin',
           null,
         ),
       'product': _i6m7gswv.ProductEndpoint()
@@ -1434,6 +1441,122 @@ class Endpoints extends _is.EndpointDispatch {
                       .delete(
                         session,
                         params['id'],
+                      ),
+        ),
+      },
+    );
+    connectors['partnerAdmin'] = _is.EndpointConnector(
+      name: 'partnerAdmin',
+      endpoint: endpoints['partnerAdmin']!,
+      methodConnectors: {
+        'overview': _is.MethodConnector(
+          name: 'overview',
+          params: {
+            'partner': _is.ParameterDescription(
+              name: 'partner',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+          },
+          call:
+              (
+                _is.Session session,
+                Map<String, dynamic> params,
+              ) async =>
+                  (endpoints['partnerAdmin'] as _icwgua4v.PartnerAdminEndpoint)
+                      .overview(
+                        session,
+                        params['partner'],
+                      ),
+        ),
+        'approve': _is.MethodConnector(
+          name: 'approve',
+          params: {
+            'partner': _is.ParameterDescription(
+              name: 'partner',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+            'kind': _is.ParameterDescription(
+              name: 'kind',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+            'value': _is.ParameterDescription(
+              name: 'value',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+            'section': _is.ParameterDescription(
+              name: 'section',
+              type: _is.getType<String?>(),
+              nullable: true,
+            ),
+          },
+          call:
+              (
+                _is.Session session,
+                Map<String, dynamic> params,
+              ) async =>
+                  (endpoints['partnerAdmin'] as _icwgua4v.PartnerAdminEndpoint)
+                      .approve(
+                        session,
+                        params['partner'],
+                        params['kind'],
+                        params['value'],
+                        params['section'],
+                      ),
+        ),
+        'revoke': _is.MethodConnector(
+          name: 'revoke',
+          params: {
+            'partner': _is.ParameterDescription(
+              name: 'partner',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+            'kind': _is.ParameterDescription(
+              name: 'kind',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+            'value': _is.ParameterDescription(
+              name: 'value',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+          },
+          call:
+              (
+                _is.Session session,
+                Map<String, dynamic> params,
+              ) async =>
+                  (endpoints['partnerAdmin'] as _icwgua4v.PartnerAdminEndpoint)
+                      .revoke(
+                        session,
+                        params['partner'],
+                        params['kind'],
+                        params['value'],
+                      ),
+        ),
+        'runNow': _is.MethodConnector(
+          name: 'runNow',
+          params: {
+            'partner': _is.ParameterDescription(
+              name: 'partner',
+              type: _is.getType<String>(),
+              nullable: false,
+            ),
+          },
+          call:
+              (
+                _is.Session session,
+                Map<String, dynamic> params,
+              ) async =>
+                  (endpoints['partnerAdmin'] as _icwgua4v.PartnerAdminEndpoint)
+                      .runNow(
+                        session,
+                        params['partner'],
                       ),
         ),
       },

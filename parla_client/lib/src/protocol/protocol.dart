@@ -68,6 +68,11 @@ import 'health/sport_record.dart' as _izi2p90l;
 import 'media/media_admin_item.dart' as _if8q33w5;
 import 'media/media_asset.dart' as _ijjfwapm;
 import 'media/public_image.dart' as _ig6ant5g;
+import 'partners/partner_approval.dart' as _iufmkspr;
+import 'partners/partner_feed_run.dart' as _ibb6h5mk;
+import 'partners/partner_group.dart' as _iouvzjk6;
+import 'partners/partner_overview.dart' as _i55oxcgd;
+import 'partners/partner_product.dart' as _iidhnwav;
 import 'products/product_summary.dart' as _ikmk0g5q;
 import 'profile/member_profile.dart' as _i1iocmvy;
 import 'push/device_token.dart' as _iqu8ign5;
@@ -122,6 +127,11 @@ export 'health/sport_record.dart';
 export 'media/media_admin_item.dart';
 export 'media/media_asset.dart';
 export 'media/public_image.dart';
+export 'partners/partner_approval.dart';
+export 'partners/partner_feed_run.dart';
+export 'partners/partner_group.dart';
+export 'partners/partner_overview.dart';
+export 'partners/partner_product.dart';
 export 'products/product_summary.dart';
 export 'profile/member_profile.dart';
 export 'push/device_token.dart';
@@ -191,6 +201,11 @@ class Protocol extends _isc.SerializationManager
           _isc.getType<_if8q33w5.MediaAdminItem>,
           _isc.getType<_ijjfwapm.MediaAsset>,
           _isc.getType<_ig6ant5g.PublicImage>,
+          _isc.getType<_iufmkspr.PartnerApproval>,
+          _isc.getType<_ibb6h5mk.PartnerFeedRun>,
+          _isc.getType<_iouvzjk6.PartnerGroup>,
+          _isc.getType<_i55oxcgd.PartnerOverview>,
+          _isc.getType<_iidhnwav.PartnerProduct>,
           _isc.getType<_ikmk0g5q.ProductSummary>,
           _isc.getType<_i1iocmvy.MemberProfile>,
           _isc.getType<_iqu8ign5.DeviceToken>,
@@ -245,6 +260,11 @@ class Protocol extends _isc.SerializationManager
           _isc.getType<_if8q33w5.MediaAdminItem?>,
           _isc.getType<_ijjfwapm.MediaAsset?>,
           _isc.getType<_ig6ant5g.PublicImage?>,
+          _isc.getType<_iufmkspr.PartnerApproval?>,
+          _isc.getType<_ibb6h5mk.PartnerFeedRun?>,
+          _isc.getType<_iouvzjk6.PartnerGroup?>,
+          _isc.getType<_i55oxcgd.PartnerOverview?>,
+          _isc.getType<_iidhnwav.PartnerProduct?>,
           _isc.getType<_ikmk0g5q.ProductSummary?>,
           _isc.getType<_i1iocmvy.MemberProfile?>,
           _isc.getType<_iqu8ign5.DeviceToken?>,
@@ -278,6 +298,7 @@ class Protocol extends _isc.SerializationManager
           _isc.getType<List<_iohwiajb.AdReportRow>>,
           _isc.getType<List<_ig6ant5g.PublicImage>>,
           _isc.getType<List<_ig6ant5g.PublicImage>?>,
+          _isc.getType<List<_iouvzjk6.PartnerGroup>>,
           _isc.getType<List<String>>,
           _isc.getType<List<_iu0qh84b.StatsCount>>,
           _isc.getType<List<_imrurtjq.StatsGroup>>,
@@ -328,6 +349,11 @@ class Protocol extends _isc.SerializationManager
           'MediaAdminItem',
           'MediaAsset',
           'PublicImage',
+          'PartnerApproval',
+          'PartnerFeedRun',
+          'PartnerGroup',
+          'PartnerOverview',
+          'PartnerProduct',
           'ProductSummary',
           'MemberProfile',
           'DeviceToken',
@@ -456,6 +482,21 @@ class Protocol extends _isc.SerializationManager
     }
     if (t == _ig6ant5g.PublicImage) {
       return _ig6ant5g.PublicImage.fromJson(data) as T;
+    }
+    if (t == _iufmkspr.PartnerApproval) {
+      return _iufmkspr.PartnerApproval.fromJson(data) as T;
+    }
+    if (t == _ibb6h5mk.PartnerFeedRun) {
+      return _ibb6h5mk.PartnerFeedRun.fromJson(data) as T;
+    }
+    if (t == _iouvzjk6.PartnerGroup) {
+      return _iouvzjk6.PartnerGroup.fromJson(data) as T;
+    }
+    if (t == _i55oxcgd.PartnerOverview) {
+      return _i55oxcgd.PartnerOverview.fromJson(data) as T;
+    }
+    if (t == _iidhnwav.PartnerProduct) {
+      return _iidhnwav.PartnerProduct.fromJson(data) as T;
     }
     if (t == _ikmk0g5q.ProductSummary) {
       return _ikmk0g5q.ProductSummary.fromJson(data) as T;
@@ -633,6 +674,25 @@ class Protocol extends _isc.SerializationManager
     if (t == _isc.getType<_ig6ant5g.PublicImage?>()) {
       return (data != null ? _ig6ant5g.PublicImage.fromJson(data) : null) as T;
     }
+    if (t == _isc.getType<_iufmkspr.PartnerApproval?>()) {
+      return (data != null ? _iufmkspr.PartnerApproval.fromJson(data) : null)
+          as T;
+    }
+    if (t == _isc.getType<_ibb6h5mk.PartnerFeedRun?>()) {
+      return (data != null ? _ibb6h5mk.PartnerFeedRun.fromJson(data) : null)
+          as T;
+    }
+    if (t == _isc.getType<_iouvzjk6.PartnerGroup?>()) {
+      return (data != null ? _iouvzjk6.PartnerGroup.fromJson(data) : null) as T;
+    }
+    if (t == _isc.getType<_i55oxcgd.PartnerOverview?>()) {
+      return (data != null ? _i55oxcgd.PartnerOverview.fromJson(data) : null)
+          as T;
+    }
+    if (t == _isc.getType<_iidhnwav.PartnerProduct?>()) {
+      return (data != null ? _iidhnwav.PartnerProduct.fromJson(data) : null)
+          as T;
+    }
     if (t == _isc.getType<_ikmk0g5q.ProductSummary?>()) {
       return (data != null ? _ikmk0g5q.ProductSummary.fromJson(data) : null)
           as T;
@@ -757,6 +817,12 @@ class Protocol extends _isc.SerializationManager
                     .map((e) => deserialize<_ig6ant5g.PublicImage>(e))
                     .toList()
               : null)
+          as T;
+    }
+    if (t == List<_iouvzjk6.PartnerGroup>) {
+      return (data as List)
+              .map((e) => deserialize<_iouvzjk6.PartnerGroup>(e))
+              .toList()
           as T;
     }
     if (t == List<String>) {
@@ -915,6 +981,11 @@ class Protocol extends _isc.SerializationManager
       _if8q33w5.MediaAdminItem => 'MediaAdminItem',
       _ijjfwapm.MediaAsset => 'MediaAsset',
       _ig6ant5g.PublicImage => 'PublicImage',
+      _iufmkspr.PartnerApproval => 'PartnerApproval',
+      _ibb6h5mk.PartnerFeedRun => 'PartnerFeedRun',
+      _iouvzjk6.PartnerGroup => 'PartnerGroup',
+      _i55oxcgd.PartnerOverview => 'PartnerOverview',
+      _iidhnwav.PartnerProduct => 'PartnerProduct',
       _ikmk0g5q.ProductSummary => 'ProductSummary',
       _i1iocmvy.MemberProfile => 'MemberProfile',
       _iqu8ign5.DeviceToken => 'DeviceToken',
@@ -1007,6 +1078,16 @@ class Protocol extends _isc.SerializationManager
         return 'MediaAsset';
       case _ig6ant5g.PublicImage():
         return 'PublicImage';
+      case _iufmkspr.PartnerApproval():
+        return 'PartnerApproval';
+      case _ibb6h5mk.PartnerFeedRun():
+        return 'PartnerFeedRun';
+      case _iouvzjk6.PartnerGroup():
+        return 'PartnerGroup';
+      case _i55oxcgd.PartnerOverview():
+        return 'PartnerOverview';
+      case _iidhnwav.PartnerProduct():
+        return 'PartnerProduct';
       case _ikmk0g5q.ProductSummary():
         return 'ProductSummary';
       case _i1iocmvy.MemberProfile():
@@ -1160,6 +1241,21 @@ class Protocol extends _isc.SerializationManager
     }
     if (dataClassName == 'PublicImage') {
       return deserialize<_ig6ant5g.PublicImage>(data['data']);
+    }
+    if (dataClassName == 'PartnerApproval') {
+      return deserialize<_iufmkspr.PartnerApproval>(data['data']);
+    }
+    if (dataClassName == 'PartnerFeedRun') {
+      return deserialize<_ibb6h5mk.PartnerFeedRun>(data['data']);
+    }
+    if (dataClassName == 'PartnerGroup') {
+      return deserialize<_iouvzjk6.PartnerGroup>(data['data']);
+    }
+    if (dataClassName == 'PartnerOverview') {
+      return deserialize<_i55oxcgd.PartnerOverview>(data['data']);
+    }
+    if (dataClassName == 'PartnerProduct') {
+      return deserialize<_iidhnwav.PartnerProduct>(data['data']);
     }
     if (dataClassName == 'ProductSummary') {
       return deserialize<_ikmk0g5q.ProductSummary>(data['data']);

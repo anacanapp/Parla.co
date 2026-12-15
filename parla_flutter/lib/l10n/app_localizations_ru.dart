@@ -2564,6 +2564,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get forYouCheck => 'Проверить состав';
 
   @override
+  String get forYouOpenShop => 'В магазин';
+
+  @override
   String get forYouDoctorTitle => 'Сначала покажись врачу';
 
   @override

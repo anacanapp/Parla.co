@@ -2534,6 +2534,9 @@ class AppLocalizationsKk extends AppLocalizations {
   String get forYouCheck => 'Құрамын тексеру';
 
   @override
+  String get forYouOpenShop => 'Дүкенде көру';
+
+  @override
   String get forYouDoctorTitle => 'Алдымен дәрігерге көрін';
 
   @override

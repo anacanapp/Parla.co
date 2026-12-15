@@ -2533,6 +2533,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get forYouCheck => 'İçeriğini kontrol et';
 
   @override
+  String get forYouOpenShop => 'Mağazada gör';
+
+  @override
   String get forYouDoctorTitle => 'Önce doktora görün';
 
   @override

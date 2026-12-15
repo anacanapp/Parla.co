@@ -1,0 +1,19 @@
+### An expert's approval of a partner feed brand or category. A product is
+### shown only when both its brand and its category are approved; the
+### category's approval says which "Sənə özəl" area it belongs to.
+class: PartnerApproval
+table: partner_approval
+fields:
+  partner: String
+  ### `brand` or `category`.
+  kind: String
+  ### The brand or category key (lower-cased).
+  value: String
+  ### For a category: face, makeup, body, hands_feet or hair.
+  section: String?
+  approvedBy: UuidValue
+  approvedAt: DateTime
+indexes:
+  partner_approval_value_idx:
+    fields: partner, kind, value
+    unique: true

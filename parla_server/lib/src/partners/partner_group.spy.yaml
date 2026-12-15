@@ -1,0 +1,11 @@
+### A brand or category of a partner feed with its product count, for the
+### approvals in the admin panel.
+class: PartnerGroup
+fields:
+  kind: String
+  value: String
+  ### How it is written in the feed (the first product's spelling).
+  label: String
+  count: int
+  approved: bool
+  section: String?

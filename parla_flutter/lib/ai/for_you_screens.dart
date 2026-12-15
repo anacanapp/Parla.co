@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:parla_shared/parla_shared.dart';
 
 import '../check/shop_screen.dart' show AdLabel, shopShows, sponsorOf;
+import '../discover/banner_strip.dart' show openPartnerSite;
 import '../discover/discover_widgets.dart' show ContentImage;
 import '../habits/habit_store.dart';
 import '../l10n/app_localizations.dart';
@@ -403,6 +404,15 @@ class _AdviceView extends StatelessWidget {
                 style: text.bodySmall?.copyWith(color: ParlaColors.muted),
               ),
             ],
+            if (products.isEmpty &&
+                steps.any((s) => s.products.any((e) => e.offer != null)))
+              Padding(
+                padding: const EdgeInsets.only(top: 4),
+                child: Text(
+                  l10n.shopPriceNote,
+                  style: text.bodySmall?.copyWith(color: ParlaColors.muted),
+                ),
+              ),
             if (steps.isNotEmpty)
               Padding(
                 padding: const EdgeInsets.only(top: 4),
@@ -560,34 +570,106 @@ class _StepProduct extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
-    return Padding(
-      padding: const EdgeInsets.only(top: 8),
-      child: Row(
+    final offer = example.offer;
+    final name = Text.rich(
+      TextSpan(
         children: [
-          Expanded(
-            child: Text.rich(
-              TextSpan(
-                children: [
-                  TextSpan(
-                    text: example.brand,
-                    style: const TextStyle(fontWeight: FontWeight.w600),
-                  ),
-                  TextSpan(text: ' — ${example.product}'),
-                ],
-              ),
-              style: text.bodyMedium,
+          TextSpan(
+            text: example.brand,
+            style: const TextStyle(fontWeight: FontWeight.w600),
+          ),
+          TextSpan(text: ' — ${example.product}'),
+        ],
+      ),
+      style: text.bodyMedium,
+    );
+    final check = TextButton(
+      style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
+      onPressed: () => _checkIngredients(context, example),
+      child: Text(l10n.forYouCheck),
+    );
+    if (offer == null) {
+      return Padding(
+        padding: const EdgeInsets.only(top: 8),
+        child: Row(
+          children: [
+            Expanded(child: name),
+            check,
+          ],
+        ),
+      );
+    }
+    return Padding(
+      key: const ValueKey('for-you-offer'),
+      padding: const EdgeInsets.only(top: 10),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          SizedBox(
+            width: 64,
+            height: 64,
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(14),
+              child: offer.imageUrl == null
+                  ? ColoredBox(
+                      color: ParlaColors.blush,
+                      child: const Center(
+                        child: ExcludeSemantics(
+                          child: Icon(Icons.spa_outlined),
+                        ),
+                      ),
+                    )
+                  : Image(
+                      image: ContentImage.provider(offer.imageUrl!),
+                      fit: BoxFit.cover,
+                      excludeFromSemantics: true,
+                      errorBuilder: (_, _, _) =>
+                          ColoredBox(color: ParlaColors.line),
+                    ),
             ),
           ),
-          TextButton(
-            style: TextButton.styleFrom(minimumSize: const Size(48, 48)),
-            onPressed: () => _checkIngredients(context, example),
-            child: Text(l10n.forYouCheck),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                AdLabel(text: l10n.bannerAd(offer.partnerName)),
+                const SizedBox(height: 4),
+                name,
+                Text(
+                  offerPrice(l10n, offer),
+                  style: text.titleSmall?.copyWith(
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+                Wrap(
+                  spacing: 4,
+                  children: [
+                    TextButton(
+                      key: const ValueKey('for-you-offer-open'),
+                      style: TextButton.styleFrom(
+                        minimumSize: const Size(48, 48),
+                      ),
+                      onPressed: () => openPartnerSite(context, offer.url),
+                      child: Text(l10n.forYouOpenShop),
+                    ),
+                    check,
+                  ],
+                ),
+              ],
+            ),
           ),
         ],
       ),
     );
   }
 }
+
+/// The price of [offer]: "24.90 ₼" for manats, "24.90 TRY" otherwise.
+String offerPrice(AppLocalizations l10n, ForYouOffer offer) =>
+    offer.currency == 'AZN'
+    ? l10n.shopPrice(offer.price)
+    : '${offer.price} ${offer.currency}';
 
 String _area(AppLocalizations l10n, String id) => switch (id) {
   'prep' => l10n.forYouAreaPrep,
