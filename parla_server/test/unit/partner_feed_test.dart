@@ -14,7 +14,7 @@ PartnerProduct _product(int id, String brand, String name) => PartnerProduct(
   id: id,
   partner: 'trendyol',
   externalId: '$id',
-  name: name,
+  title: name,
   brand: brand,
   brandKey: PartnerFeed.key(brand),
   category: 'Kozmetik > Makyaj',

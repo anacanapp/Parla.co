@@ -71,3 +71,24 @@ resource "aws_secretsmanager_secret_version" "ai_placeholder" {
     ignore_changes = [secret_string]
   }
 }
+
+# The partner product feed's address (Trendyol through AWIN; the URL holds
+# the publisher's feed key). Created with the placeholder "unset", which
+# the server treats as no feed; deploy/aws/put-prod-partner-feed-secret.sh
+# stores the real address once, so it never passes through Terraform or
+# its state. The server reads it only when var.enable_partner_feed is true.
+resource "aws_secretsmanager_secret" "partner_feed" {
+  name                    = "${var.name}/partner-feed"
+  description             = "Partner feed address (SERVERPOD_PASSWORD_partnerFeedTrendyol)"
+  kms_key_id              = aws_kms_key.main.arn
+  recovery_window_in_days = 7
+}
+
+resource "aws_secretsmanager_secret_version" "partner_feed_placeholder" {
+  secret_id     = aws_secretsmanager_secret.partner_feed.id
+  secret_string = "unset"
+
+  lifecycle {
+    ignore_changes = [secret_string]
+  }
+}

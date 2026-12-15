@@ -971,6 +971,46 @@ area: `face`, `hair`, `body`, `makeup` or `other`.
   `productTap`, by slug) as anonymous daily totals under the analytics
   consent; the dashboard shows the top products and taps.
 
+## Partner feed (Trendyol through AWIN, owner 2026-12-15)
+
+Products with a picture and a price in "Sənə özəl", from a partner's
+affiliate feed. No scraping: only a feed the partner's affiliate network
+(AWIN) gives Parla as a publisher.
+
+- **Feed address:** the server password `partnerFeedTrendyol`, from the
+  Secrets Manager secret `parla-prod/partner-feed` (Terraform creates it
+  with the placeholder "unset" = no feed; the admin stores the address with
+  `deploy/aws/put-prod-partner-feed-secret.sh`). It holds the AWIN key, so
+  it is never logged; a failed run keeps only `format`, `download` or
+  `other`.
+- **Import** (`partners/partner_feed.dart`): 10 minutes after a start, then
+  daily. CSV (gzip or plain, AWIN or Google column names), streamed; only
+  beauty categories are kept (`partner_product`), at most 100 000. A row the
+  feed no longer has goes out of stock. Each run is a `partner_feed_run`
+  row (counts only).
+- **Approval** (admin panel → "Partnyor məhsulları", experts and admins): a
+  category is approved for one "Sənə özəl" section, a brand on its own
+  (`partner_approval`, audited with ids only). A product is shown only when
+  both are approved, it is in stock and its picture is cleaned. Admins can
+  start an import now.
+- **Pictures:** only approved products' pictures are downloaded (at most
+  5 MB, 400 a run), re-encoded without metadata at 600 px and stored on
+  Parla's media host as `partner/<sha1 of the source>`. The app loads them
+  from Parla, so the user's device never contacts the partner before she
+  taps "View in shop".
+- **AI:** "Sənə özəl" sends the AI up to 120 shown products of the section
+  (brands mixed, order changes daily) as id, brand, name and category only;
+  never the price, link or commission. The prompt says to choose only by
+  fit and to name a partner product only when it fits as well as any
+  other. The server replaces a chosen product's names with the feed's and
+  adds its offer (partner, price, currency, link, picture); a product the
+  AI names itself gets the offer when the brand matches and most of its
+  name does. Unknown ids are dropped.
+- **App:** the step shows the picture, the price (₼ for AZN), the label
+  "Ad · Trendyol", "View in shop" (asks before leaving Parla, adds only
+  Parla's campaign tags) and "Check ingredients", and the price note.
+  Nothing about the user is sent to the partner.
+
 ## Shop (phase 2: in-app sales with Epoint)
 
 Products with `sale: own` are sold in the app. Sales stay **closed** until
@@ -1358,6 +1398,9 @@ idempotent).
 | Retire the KEK: once all health keys are `kekVersion` 2 and the last support message without a key version has expired (12 months after 2026-11-26), or after re-encrypting those messages | ENC-3 | Later |
 | AI features: lawyer check of the AI consent text, DPIA, Anacan AI as processor (DPA, does the gateway log prompts, which model provider and region serve the calls), privacy policy section 6.4, EU AI Act transparency label, brand examples by the AI (advertising and consumer law) | — | Lawyer, before `enable_ai` in prod |
 | AI coach prompt and safety rules (`ai_prompts.dart`, `ai_rules.dart`): trainer or physiotherapist review; "Sənə özəl" questions and prompts (`for_you.dart`): dermatologist and make-up artist review; native-speaker review of the new texts in tr, kk, uz, tk, ky, ka | — | Before `enable_ai` in prod |
+| Partner feed (Trendyol through AWIN): affiliate links labelled as ads ("Reklam · Trendyol"), price and stock disclaimer, the right to show the feed's pictures and names (AWIN and Trendyol terms), privacy policy (pictures served by Parla, no user data to the partner, the partner's own rules after "View in shop"), consumer law for products Parla shows and the partner sells | — | Lawyer, before the feed address is stored in prod |
+| Partner products in "Sənə özəl": does the rule "prefer a partner product only when it fits as well" keep advice independent of commission; dermatologist and make-up artist check of the approved categories and brands | — | Expert, before the feed address is stored in prod |
+| AWIN publisher account, Trendyol programme approval; does the feed cover trendyol.az in AZN and cosmetics | — | You, before the feed address is stored |
 | Barcode scanning | — | Later step |
 
 ## Known environment issue

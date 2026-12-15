@@ -37,6 +37,12 @@ const adminSections = [
     roles: {StaffRole.admin, StaffRole.editor, StaffRole.expert},
   ),
   AdminSection(
+    '/partners',
+    'Partnyor məhsulları',
+    Icons.storefront_outlined,
+    roles: {StaffRole.admin, StaffRole.expert},
+  ),
+  AdminSection(
     '/messages',
     'Dəstək',
     Icons.chat_bubble_outline,

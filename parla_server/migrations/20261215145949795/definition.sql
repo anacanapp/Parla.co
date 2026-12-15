@@ -332,7 +332,7 @@ CREATE TABLE "partner_product" (
     "id" bigserial PRIMARY KEY,
     "partner" text NOT NULL,
     "externalId" text NOT NULL,
-    "name" text NOT NULL,
+    "title" text NOT NULL,
     "brand" text NOT NULL,
     "brandKey" text NOT NULL,
     "category" text NOT NULL,
@@ -1325,9 +1325,9 @@ ALTER TABLE ONLY "serverpod_auth_core_session"
 -- MIGRATION VERSION FOR parla
 --
 INSERT INTO "serverpod_migrations" ("module", "version", "timestamp")
-    VALUES ('parla', '20261215144437153', now())
+    VALUES ('parla', '20261215145949795', now())
     ON CONFLICT ("module")
-    DO UPDATE SET "version" = '20261215144437153', "timestamp" = now();
+    DO UPDATE SET "version" = '20261215145949795', "timestamp" = now();
 
 --
 -- MIGRATION VERSION FOR serverpod

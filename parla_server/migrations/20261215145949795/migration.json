@@ -217,8 +217,8 @@
           },
           {
             "__className__": "serverpod.ColumnDefinition",
-            "name": "name",
-            "fieldName": "name",
+            "name": "title",
+            "fieldName": "title",
             "columnType": 0,
             "isNullable": false,
             "dartType": "String"

@@ -23,7 +23,7 @@ abstract class PartnerProduct
     this.id,
     required this.partner,
     required this.externalId,
-    required this.name,
+    required this.title,
     required this.brand,
     required this.brandKey,
     required this.category,
@@ -41,7 +41,7 @@ abstract class PartnerProduct
     int? id,
     required String partner,
     required String externalId,
-    required String name,
+    required String title,
     required String brand,
     required String brandKey,
     required String category,
@@ -60,7 +60,7 @@ abstract class PartnerProduct
       id: jsonSerialization['id'] as int?,
       partner: jsonSerialization['partner'] as String,
       externalId: jsonSerialization['externalId'] as String,
-      name: jsonSerialization['name'] as String,
+      title: jsonSerialization['title'] as String,
       brand: jsonSerialization['brand'] as String,
       brandKey: jsonSerialization['brandKey'] as String,
       category: jsonSerialization['category'] as String,
@@ -88,7 +88,8 @@ abstract class PartnerProduct
   /// The product's id in the feed.
   String externalId;
 
-  String name;
+  /// The product's name in the feed.
+  String title;
 
   String brand;
 
@@ -131,7 +132,7 @@ abstract class PartnerProduct
     int? id,
     String? partner,
     String? externalId,
-    String? name,
+    String? title,
     String? brand,
     String? brandKey,
     String? category,
@@ -151,7 +152,7 @@ abstract class PartnerProduct
       if (id != null) 'id': id,
       'partner': partner,
       'externalId': externalId,
-      'name': name,
+      'title': title,
       'brand': brand,
       'brandKey': brandKey,
       'category': category,
@@ -173,7 +174,7 @@ abstract class PartnerProduct
       if (id != null) 'id': id,
       'partner': partner,
       'externalId': externalId,
-      'name': name,
+      'title': title,
       'brand': brand,
       'brandKey': brandKey,
       'category': category,
@@ -223,7 +224,7 @@ class _PartnerProductImpl extends PartnerProduct {
     int? id,
     required String partner,
     required String externalId,
-    required String name,
+    required String title,
     required String brand,
     required String brandKey,
     required String category,
@@ -239,7 +240,7 @@ class _PartnerProductImpl extends PartnerProduct {
          id: id,
          partner: partner,
          externalId: externalId,
-         name: name,
+         title: title,
          brand: brand,
          brandKey: brandKey,
          category: category,
@@ -261,7 +262,7 @@ class _PartnerProductImpl extends PartnerProduct {
     Object? id = _Undefined,
     String? partner,
     String? externalId,
-    String? name,
+    String? title,
     String? brand,
     String? brandKey,
     String? category,
@@ -278,7 +279,7 @@ class _PartnerProductImpl extends PartnerProduct {
       id: id is int? ? id : this.id,
       partner: partner ?? this.partner,
       externalId: externalId ?? this.externalId,
-      name: name ?? this.name,
+      title: title ?? this.title,
       brand: brand ?? this.brand,
       brandKey: brandKey ?? this.brandKey,
       category: category ?? this.category,
@@ -307,8 +308,8 @@ class PartnerProductUpdateTable extends _is.UpdateTable<PartnerProductTable> {
     value,
   );
 
-  _is.ColumnValue<String, String> name(String value) => _is.ColumnValue(
-    table.name,
+  _is.ColumnValue<String, String> title(String value) => _is.ColumnValue(
+    table.title,
     value,
   );
 
@@ -380,8 +381,8 @@ class PartnerProductTable extends _is.Table<int?> {
       'externalId',
       this,
     );
-    name = _is.ColumnString(
-      'name',
+    title = _is.ColumnString(
+      'title',
       this,
     );
     brand = _is.ColumnString(
@@ -438,7 +439,8 @@ class PartnerProductTable extends _is.Table<int?> {
   /// The product's id in the feed.
   late final _is.ColumnString externalId;
 
-  late final _is.ColumnString name;
+  /// The product's name in the feed.
+  late final _is.ColumnString title;
 
   late final _is.ColumnString brand;
 
@@ -476,7 +478,7 @@ class PartnerProductTable extends _is.Table<int?> {
     id,
     partner,
     externalId,
-    name,
+    title,
     brand,
     brandKey,
     category,

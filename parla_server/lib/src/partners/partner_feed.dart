@@ -464,7 +464,7 @@ class PartnerImporter {
         id: old?.id,
         partner: partner,
         externalId: item.externalId,
-        name: item.name,
+        title: item.name,
         brand: item.brand,
         brandKey: PartnerFeed.key(item.brand),
         category: item.category,
@@ -516,7 +516,7 @@ class PartnerImporter {
   }
 
   static bool _changed(PartnerProduct a, PartnerProduct b) =>
-      a.name != b.name ||
+      a.title != b.title ||
       a.brand != b.brand ||
       a.category != b.category ||
       a.price != b.price ||

@@ -9,7 +9,8 @@ fields:
   partner: String
   ### The product's id in the feed.
   externalId: String
-  name: String
+  ### The product's name in the feed.
+  title: String
   brand: String
   ### [brand] lower-cased and trimmed, for approvals.
   brandKey: String

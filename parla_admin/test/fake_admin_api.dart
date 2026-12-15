@@ -554,6 +554,65 @@ class FakeAdminApi implements AdminApi {
     return report!;
   }
 
+  // Partner feeds: approvals by "kind:value" → section ('' for brands).
+  final partnerApprovals = <String, String>{};
+  bool partnerConfigured = false;
+  final partnerCategories = <String, int>{'Kozmetik > Makyaj': 12};
+  final partnerBrands = <String, int>{'Maybelline': 7};
+
+  @override
+  Future<PartnerOverview> partnerOverview(String partner) async {
+    calls.add('partnerOverview:$partner');
+    List<PartnerGroup> groups(String kind, Map<String, int> counts) => [
+      for (final MapEntry(:key, :value) in counts.entries)
+        PartnerGroup(
+          kind: kind,
+          value: key.toLowerCase(),
+          label: key,
+          count: value,
+          approved: partnerApprovals.containsKey('$kind:${key.toLowerCase()}'),
+          section: switch (partnerApprovals['$kind:${key.toLowerCase()}']) {
+            null || '' => null,
+            final s => s,
+          },
+        ),
+    ];
+    final categories = groups('category', partnerCategories);
+    final brands = groups('brand', partnerBrands);
+    final both =
+        categories.any((g) => g.approved) && brands.any((g) => g.approved);
+    return PartnerOverview(
+      partner: partner,
+      configured: partnerConfigured,
+      products: 19,
+      shown: both ? 7 : 0,
+      categories: categories,
+      brands: brands,
+    );
+  }
+
+  @override
+  Future<void> partnerApprove(
+    String partner,
+    String kind,
+    String value,
+    String? section,
+  ) async {
+    calls.add('partnerApprove:$kind:$value:$section');
+    partnerApprovals['$kind:${value.toLowerCase()}'] = section ?? '';
+  }
+
+  @override
+  Future<void> partnerRevoke(String partner, String kind, String value) async {
+    calls.add('partnerRevoke:$kind:$value');
+    partnerApprovals.remove('$kind:${value.toLowerCase()}');
+  }
+
+  @override
+  Future<void> partnerRunNow(String partner) async {
+    calls.add('partnerRunNow:$partner');
+  }
+
   // Shop orders.
   final orderRows = <ShopOrderView>[];
 

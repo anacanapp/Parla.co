@@ -1750,7 +1750,7 @@ class Protocol extends _is.DatabaseSerializationManager
           dartType: 'String',
         ),
         _isp.ColumnDefinition(
-          name: 'name',
+          name: 'title',
           columnType: _isp.ColumnType.text,
           isNullable: false,
           dartType: 'String',

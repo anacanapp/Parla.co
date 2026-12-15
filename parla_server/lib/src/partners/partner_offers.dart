@@ -83,7 +83,7 @@ abstract final class PartnerOffers {
       {
         'id': 'p${p.id}',
         'brand': p.brand,
-        'name': p.name,
+        'name': p.title,
         'category': p.category,
       },
   ];
@@ -138,7 +138,7 @@ abstract final class PartnerOffers {
     }
     return {
       'brand': chosen.brand,
-      'product': chosen.name,
+      'product': chosen.title,
       'offer': offerOf(chosen).toJson(),
     };
   }
@@ -158,7 +158,7 @@ abstract final class PartnerOffers {
     var bestScore = 0.0;
     for (final p in candidates) {
       if (p.brandKey != key) continue;
-      final score = words.intersection(_words(p.name)).length / words.length;
+      final score = words.intersection(_words(p.title)).length / words.length;
       if (score > bestScore) {
         best = p;
         bestScore = score;

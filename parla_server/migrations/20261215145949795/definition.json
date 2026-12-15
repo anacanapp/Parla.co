@@ -1675,8 +1675,8 @@
         },
         {
           "__className__": "serverpod.ColumnDefinition",
-          "name": "name",
-          "fieldName": "name",
+          "name": "title",
+          "fieldName": "title",
           "columnType": 0,
           "isNullable": false,
           "dartType": "String"
@@ -6217,7 +6217,7 @@
     {
       "__className__": "serverpod.DatabaseMigrationVersionModel",
       "module": "parla",
-      "version": "20261215144437153"
+      "version": "20261215145949795"
     },
     {
       "__className__": "serverpod.DatabaseMigrationVersion",

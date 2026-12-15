@@ -28,6 +28,9 @@ export 'package:parla_client/parla_client.dart'
         AdReportRow,
         ShopOrderView,
         ShopOrderStatus,
+        PartnerOverview,
+        PartnerGroup,
+        PartnerFeedRun,
         UuidValue;
 
 /// A rule the server refused, with its stable code.
@@ -113,6 +116,17 @@ abstract interface class AdminApi {
   Future<void> deleteAdCampaign(int id);
   Future<List<AdCampaignOption>> adCampaignOptions();
   Future<AdReport> adReport(int campaignId);
+
+  // Partner feeds (experts and admins; [partnerRunNow] admins only).
+  Future<PartnerOverview> partnerOverview(String partner);
+  Future<void> partnerApprove(
+    String partner,
+    String kind,
+    String value,
+    String? section,
+  );
+  Future<void> partnerRevoke(String partner, String kind, String value);
+  Future<void> partnerRunNow(String partner);
 
   // Shop orders (admins only).
   Future<List<ShopOrderView>> shopOrders();

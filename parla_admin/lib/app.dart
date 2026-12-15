@@ -10,6 +10,7 @@ import 'screens/auth_screens.dart';
 import 'screens/orders_screen.dart';
 import 'screens/content_screens.dart';
 import 'screens/overview_screen.dart';
+import 'screens/partners_screen.dart';
 import 'screens/dashboard_screen.dart';
 import 'screens/support_screen.dart';
 import 'screens/users_screen.dart';
@@ -136,6 +137,17 @@ GoRouter _buildRouter(StaffState state) => GoRouter(
           path: '/orders',
           redirect: (_, _) => state.isAdmin ? null : '/overview',
           builder: (_, _) => OrdersScreen(state: state),
+        ),
+        GoRoute(
+          path: '/partners',
+          redirect: (_, _) =>
+              const {
+                StaffRole.admin,
+                StaffRole.expert,
+              }.contains(state.me?.role)
+              ? null
+              : '/overview',
+          builder: (_, _) => PartnersScreen(state: state),
         ),
         GoRoute(
           path: '/ads',
