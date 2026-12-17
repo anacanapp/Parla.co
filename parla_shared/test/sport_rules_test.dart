@@ -465,4 +465,49 @@ void main() {
       expect(SportMonth.keyOf(DateTime(2026, 3, 4)), '2026-03-04');
     });
   });
+  test('stomach vacuum: pilates and fitness core days, short holds, never '
+      'during pregnancy, kept after birth', () {
+    bool has(SportPlan p) => _all(p).any((e) => e.id == 'stomach_vacuum');
+    WorkoutItem item(SportPlan p) => p.workouts
+        .expand((w) => w.items)
+        .firstWhere((i) => i.exercise.id == 'stomach_vacuum');
+    for (final type in ['fitness', 'pilates']) {
+      final plan = planSport(
+        _a(types: [type], areas: {'core'}, days: 5, minutes: 40),
+      );
+      expect(has(plan), isTrue, reason: type);
+      expect(item(plan).amount, lessThanOrEqualTo(20), reason: type);
+    }
+    expect(
+      has(planSport(_a(types: ['cardio'], areas: {'core'}, days: 5))),
+      isFalse,
+    );
+    expect(
+      has(
+        planSport(
+          _a(
+            types: ['pilates'],
+            areas: {'core'},
+            days: 5,
+            pregnancy: 'pregnant',
+          ),
+        ),
+      ),
+      isFalse,
+    );
+    expect(
+      has(
+        planSport(
+          _a(
+            types: ['pilates'],
+            areas: {'core'},
+            days: 5,
+            minutes: 40,
+            pregnancy: 'postpartum',
+          ),
+        ),
+      ),
+      isTrue,
+    );
+  });
 }

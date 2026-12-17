@@ -324,6 +324,14 @@ wording rules and open legal questions: `docs/INGREDIENTS.md`.
   stretching, low-impact cardio), level, days per week, minutes,
   dumbbells, and safety questions (pregnancy or the six months after
   birth, pain or injury, a doctor's limit).
+- **Exercises in two types** (owner, 2026-12-17): an exercise may also fit
+  other plan types (`Exercise.alsoTypes`, one video and one text) and may
+  cap its hold (`Exercise.maxSeconds`, also for the AI coach). Stomach
+  vacuum (`stomach_vacuum`) is a pilates move that fitness core days use
+  too, held at most 20 s. It is left out during pregnancy only (avoid tag
+  `pregnant`); after birth it stays in the gentle plan and its caution asks
+  for the doctor's or physiotherapist's approval. Draft for the
+  physiotherapist's review.
 - **Monthly plan** (owner, 2026-11-25): each planned section runs 28 days
   from `SportAnswers.start`, set when its answers are saved (a running
   month keeps its start; answers from before get this week's Monday).
@@ -1390,7 +1398,7 @@ idempotent).
 | Real-device test of reminders (Android 13+ permission, reboot, iOS foreground) | M7 | Before the beta |
 | Expert review of the preference ingredient lists (`product_preferences.dart`) | — | Before launch |
 | Dietitian check of the imported recipes, their plate groups and allergens; dermatologist review of the 32 blog articles (especially retinoid-first-steps, glp1-skin, gel-manicure-safety, exosomes-pdrn, ai-skin-analysis), stylist review of the fashion ones | — | Before publishing them |
-| Trainer or physiotherapist review of the exercises, numbers and safety rules (`sport_rules.dart`, `exercise_text.dart`) | — | Before launch |
+| Trainer or physiotherapist review of the exercises, numbers and safety rules (`sport_rules.dart`, `exercise_text.dart`), including stomach vacuum: 20 s holds, kept after birth (diastasis), cautions for high blood pressure, heart conditions and hernia | — | Before launch |
 | Licensed exercise photos (shown by exercise id) | — | When the photos arrive |
 | Optional on-device photo skin analysis (kept on branch `skin-photo`, not merged) | — | Postponed; needs lawyer approval and a DPIA, plus dermatologist review, before it returns |
 | Expert consent form to cover the profile photo; permission wording for people shown in content images | — | Lawyer, before publishing expert photos |

@@ -106,6 +106,8 @@ class AiEndpoint extends Endpoint {
             'areas': e.areas.toList(),
             'mode': e.mode.name,
             'level': e.level,
+            if (e.alsoTypes.isNotEmpty) 'alsoTypes': e.alsoTypes.toList(),
+            if (e.maxSeconds != null) 'maxSeconds': e.maxSeconds,
           },
     ];
     final user = jsonEncode({

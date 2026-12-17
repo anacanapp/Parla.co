@@ -254,10 +254,21 @@ class Exercise {
     this.level = 0,
     this.dumbbells = false,
     this.avoid = const {},
+    this.alsoTypes = const {},
+    this.maxSeconds,
   });
 
   final String id;
   final String type;
+
+  /// Other plan types it is picked for too (one video, one text).
+  final Set<String> alsoTypes;
+
+  /// The longest hold or timed round, or `null` for the usual dose.
+  final int? maxSeconds;
+
+  /// Whether a workout of [type] may use it.
+  bool fits(String type) => this.type == type || alsoTypes.contains(type);
   final Set<String> areas;
   final ExerciseMode mode;
 
@@ -267,11 +278,20 @@ class Exercise {
   /// Needs dumbbells.
   final bool dumbbells;
 
-  /// Left out for these: injuries, 'pregnancy' (also after birth).
+  /// Left out for these: injuries, 'pregnancy' (also after birth),
+  /// 'pregnant' (during pregnancy only).
   final Set<String> avoid;
 }
 
 const _p = 'pregnancy';
+const _pregnant = 'pregnant';
+
+/// The avoid tags of [a]'s safety answers.
+Set<String> _avoidOf(SportAnswers a) => {
+  ...a.injuries,
+  if (a.pregnancy != 'no') _p,
+  if (a.pregnancy == 'pregnant') _pregnant,
+};
 
 /// Every exercise, in a stable order. Text in the app by [Exercise.id].
 const exerciseCatalogue = <Exercise>[
@@ -341,6 +361,18 @@ const exerciseCatalogue = <Exercise>[
     avoid: {'shoulder', _p},
   ),
   Exercise('dead_bug', 'fitness', {'core'}, avoid: {_p}),
+  // Stomach vacuum: in pilates and fitness core days. Short holds only;
+  // left out during pregnancy, kept after birth (gentle plan, with the
+  // physiotherapist note in its caution).
+  Exercise(
+    'stomach_vacuum',
+    'pilates',
+    {'core'},
+    mode: ExerciseMode.hold,
+    alsoTypes: {'fitness'},
+    maxSeconds: 20,
+    avoid: {_pregnant},
+  ),
   Exercise('superman', 'fitness', {'back'}, avoid: {'back', _p}),
   // Added from the content sheet ("hereketler").
   Exercise(
@@ -630,7 +662,7 @@ final fixedWorkouts = [faceYogaWorkout, ...yogaWorkouts];
 /// pregnancy or after birth), like the weekly plan does.
 Workout withoutAvoided(Workout w, SportAnswers? a) {
   if (a == null) return w;
-  final avoid = {...a.injuries, if (a.pregnancy != 'no') _p};
+  final avoid = _avoidOf(a);
   if (avoid.isEmpty) return w;
   return Workout(
     id: w.id,
@@ -726,7 +758,7 @@ SportPlan planSport(
 }) {
   if (a.doctorLimit) return const SportPlan([], blocked: true);
   final gentle = a.pregnancy != 'no';
-  final avoid = {...a.injuries, if (gentle) _p};
+  final avoid = _avoidOf(a);
   final level = gentle ? 0 : a.levelIndex;
   final types = a.forSection(section).types;
   final prefix = SportOptions.idPrefixOf(section);
@@ -762,7 +794,7 @@ SportPlan planSport(
             areas[(day * 2 + 1) % areas.length],
           ];
     final pool = exerciseCatalogue
-        .where((e) => e.type == type && allowed(e))
+        .where((e) => e.fits(type) && allowed(e))
         .toList();
     // Exercises for the focus first, then the rest of the type, starting at
     // a different place each day so the week does not repeat.
@@ -825,9 +857,10 @@ WorkoutItem _dose(
   final goal = a.goals.isEmpty ? 'tone' : a.goals.first;
   final w = week.clamp(0, 3);
   if (e.mode != ExerciseMode.reps) {
-    final seconds = gentle
-        ? 20
-        : const [30, 40, 45][level] + sportWeekSeconds[w];
+    final usual = gentle ? 20 : const [30, 40, 45][level] + sportWeekSeconds[w];
+    final seconds = e.maxSeconds == null
+        ? usual
+        : usual.clamp(10, e.maxSeconds!);
     final sets = e.type == 'stretching' ? 1 : (level == 0 ? 2 : 3);
     return WorkoutItem(
       exercise: e,

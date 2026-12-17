@@ -82,6 +82,21 @@ void main() {
       expect(plan.notes, ['Isın və yavaş başla.']);
     });
 
+    test('a stomach vacuum hold is cut to its 20 seconds', () {
+      final plan = CoachPlan.fromAi(
+        _raw([
+          _item('glute_bridge'),
+          _item('stomach_vacuum', 3, 60),
+          _item('donkey_kick'),
+        ]),
+        request: _request,
+        start: '2026-12-14',
+        language: 'az',
+      )!;
+      final vacuum = plan.weeks.first.first.items[1];
+      expect((vacuum.id, vacuum.amount), ('stomach_vacuum', 20));
+    });
+
     test('too few usable exercises or weeks gives no plan', () {
       expect(
         CoachPlan.fromAi(
