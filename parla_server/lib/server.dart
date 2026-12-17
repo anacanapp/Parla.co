@@ -16,6 +16,7 @@ import 'src/content/content_import.dart';
 import 'src/generated/serverpod.dart';
 import 'src/health/health_kms.dart';
 import 'src/media/media_store.dart';
+import 'src/partners/partner_feed.dart';
 import 'src/media/s3_media_store.dart';
 import 'src/push/push.dart';
 import 'src/push/push_sender.dart';
@@ -126,6 +127,8 @@ void run(List<String> args) async {
   if (pod.runMode != ServerpodRunMode.test) {
     scheduleDailyRetention(pod);
     PushJobs.schedule(pod);
+    // Partner shop feeds (affiliate products for "Sənə özəl").
+    schedulePartnerFeeds(pod);
   }
 }
 

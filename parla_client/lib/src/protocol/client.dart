@@ -30,6 +30,8 @@ import 'package:parla_client/src/protocol/content/public_content.dart'
     as _iryaqqq7;
 import 'package:parla_client/src/protocol/media/media_admin_item.dart'
     as _izgab4v7;
+import 'package:parla_client/src/protocol/partners/partner_overview.dart'
+    as _i7igj7xl;
 import 'package:parla_client/src/protocol/products/product_summary.dart'
     as _isvy2zc1;
 import 'package:parla_client/src/protocol/profile/member_profile.dart'
@@ -918,6 +920,66 @@ class EndpointMediaAdmin extends _isc.EndpointRef {
   );
 }
 
+/// Partner feeds in the admin panel. Experts and admins approve brands and
+/// categories (a product is shown only when both are approved); admins
+/// start an import. Every change is audited (ids only).
+/// {@category Endpoint}
+class EndpointPartnerAdmin extends _isc.EndpointRef {
+  EndpointPartnerAdmin(_isc.EndpointCaller caller) : super(caller);
+
+  @override
+  String get name => 'partnerAdmin';
+
+  _ida.Future<_i7igj7xl.PartnerOverview> overview(String partner) =>
+      caller.callServerEndpoint<_i7igj7xl.PartnerOverview>(
+        'partnerAdmin',
+        'overview',
+        {'partner': partner},
+      );
+
+  /// Approves a brand, or a category for one "Sənə özəl" [section]
+  /// (approving it again changes the section).
+  _ida.Future<void> approve(
+    String partner,
+    String kind,
+    String value,
+    String? section,
+  ) => caller.callServerEndpoint<void>(
+    'partnerAdmin',
+    'approve',
+    {
+      'partner': partner,
+      'kind': kind,
+      'value': value,
+      'section': section,
+    },
+  );
+
+  /// Withdraws an approval: the brand's or category's products stop being
+  /// shown at once.
+  _ida.Future<void> revoke(
+    String partner,
+    String kind,
+    String value,
+  ) => caller.callServerEndpoint<void>(
+    'partnerAdmin',
+    'revoke',
+    {
+      'partner': partner,
+      'kind': kind,
+      'value': value,
+    },
+  );
+
+  /// Starts an import now (admins), for example after new approvals, so
+  /// their pictures are cleaned without waiting a day.
+  _ida.Future<void> runNow(String partner) => caller.callServerEndpoint<void>(
+    'partnerAdmin',
+    'runNow',
+    {'partner': partner},
+  );
+}
+
 /// Product search (M-20). Signed-in users only for now, which also limits
 /// load on Open Beauty Facts; guests get it with the guest flow.
 /// {@category Endpoint}
@@ -1615,6 +1677,7 @@ class Client extends _isc.ServerpodClientShared {
     contentAdmin = EndpointContentAdmin(this);
     content = EndpointContent(this);
     mediaAdmin = EndpointMediaAdmin(this);
+    partnerAdmin = EndpointPartnerAdmin(this);
     product = EndpointProduct(this);
     profile = EndpointProfile(this);
     push = EndpointPush(this);
@@ -1656,6 +1719,8 @@ class Client extends _isc.ServerpodClientShared {
   late final EndpointContent content;
 
   late final EndpointMediaAdmin mediaAdmin;
+
+  late final EndpointPartnerAdmin partnerAdmin;
 
   late final EndpointProduct product;
 
@@ -1709,6 +1774,7 @@ class Client extends _isc.ServerpodClientShared {
     'contentAdmin': contentAdmin,
     'content': content,
     'mediaAdmin': mediaAdmin,
+    'partnerAdmin': partnerAdmin,
     'product': product,
     'profile': profile,
     'push': push,

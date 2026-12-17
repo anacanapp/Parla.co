@@ -1410,6 +1410,8 @@
   "@forYouExampleNote": {},
   "forYouCheck": "Check it",
   "@forYouCheck": {},
+  "forYouOpenShop": "View in shop",
+  "@forYouOpenShop": {},
   "forYouDoctorTitle": "See a doctor first",
   "@forYouDoctorTitle": {},
   "forYouDoctorBody": "Because of the signs you chose, we don't suggest products. Let a dermatologist or doctor check the cause, then come back.",

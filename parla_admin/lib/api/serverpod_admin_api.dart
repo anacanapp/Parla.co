@@ -105,6 +105,28 @@ class ServerpodAdminApi implements AdminApi {
       _guard(() => _client.adAdmin.report(campaignId));
 
   @override
+  Future<PartnerOverview> partnerOverview(String partner) =>
+      _guard(() => _client.partnerAdmin.overview(partner));
+
+  @override
+  Future<void> partnerApprove(
+    String partner,
+    String kind,
+    String value,
+    String? section,
+  ) => _guard(
+    () => _client.partnerAdmin.approve(partner, kind, value, section),
+  );
+
+  @override
+  Future<void> partnerRevoke(String partner, String kind, String value) =>
+      _guard(() => _client.partnerAdmin.revoke(partner, kind, value));
+
+  @override
+  Future<void> partnerRunNow(String partner) =>
+      _guard(() => _client.partnerAdmin.runNow(partner));
+
+  @override
   Future<List<ContentAdminItem>> listContent(String kind) =>
       _guard(() => _client.contentAdmin.list(kind));
 

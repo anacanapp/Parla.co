@@ -1,0 +1,15 @@
+### One import of a partner feed, for the admin panel. Counts only.
+class: PartnerFeedRun
+table: partner_feed_run
+fields:
+  partner: String
+  startedAt: DateTime
+  finishedAt: DateTime?
+  ### Rows read from the feed.
+  rows: int
+  ### Beauty rows kept.
+  kept: int
+  ### Pictures cleaned in this run.
+  images: int
+  ### A short error code when the run failed (never the feed's URL).
+  error: String?

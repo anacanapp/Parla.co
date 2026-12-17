@@ -2532,6 +2532,9 @@ class AppLocalizationsAz extends AppLocalizations {
   String get forYouCheck => 'Tərkibini yoxla';
 
   @override
+  String get forYouOpenShop => 'Mağazada bax';
+
+  @override
   String get forYouDoctorTitle => 'Əvvəlcə həkimə göstər';
 
   @override

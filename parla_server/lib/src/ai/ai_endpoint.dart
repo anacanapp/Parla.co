@@ -6,6 +6,7 @@ import 'package:serverpod_auth_idp_server/core.dart';
 
 import '../consent/consent_endpoint.dart';
 import '../generated/protocol.dart';
+import '../partners/partner_offers.dart';
 import 'ai_gateway.dart';
 import 'ai_prompts.dart';
 
@@ -168,6 +169,7 @@ class AiEndpoint extends Endpoint {
       ForYouSections.productCategoryOf(section),
       lang,
     );
+    final partners = await PartnerOffers.candidates(session, section);
     final raw = await gateway.json(
       system: AiPrompts.forYouSystem(section, lang),
       user: jsonEncode({
@@ -175,6 +177,7 @@ class AiEndpoint extends Endpoint {
         'section': section,
         'answers': answers,
         'products': products,
+        'partners': PartnerOffers.forPrompt(partners),
       }),
       schemaName: 'for_you',
       schema: AiPrompts.forYouSchema,
@@ -183,7 +186,7 @@ class AiEndpoint extends Endpoint {
       maxTokens: 4000,
     );
     final advice = ForYouAdvice.fromJson(
-      raw,
+      PartnerOffers.attach(raw, partners),
       section: section,
       language: lang,
       productIds: {for (final p in products) p['id']! as int},

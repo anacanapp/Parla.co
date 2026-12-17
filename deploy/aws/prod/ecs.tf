@@ -44,6 +44,7 @@ data "aws_iam_policy_document" "execution_secrets" {
       aws_secretsmanager_secret.fcm.arn,
       aws_secretsmanager_secret.epoint.arn,
       aws_secretsmanager_secret.ai.arn,
+      aws_secretsmanager_secret.partner_feed.arn,
       aws_db_instance.main.master_user_secret[0].secret_arn,
     ]
   }
@@ -92,6 +93,10 @@ locals {
     var.enable_ai ? [{
       name      = "SERVERPOD_PASSWORD_anacanAiKey"
       valueFrom = aws_secretsmanager_secret_version.ai_placeholder.arn
+    }] : [],
+    var.enable_partner_feed ? [{
+      name      = "SERVERPOD_PASSWORD_partnerFeedTrendyol"
+      valueFrom = aws_secretsmanager_secret_version.partner_feed_placeholder.arn
     }] : [],
   )
 }

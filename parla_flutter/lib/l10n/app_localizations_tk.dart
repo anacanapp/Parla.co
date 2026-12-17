@@ -2537,6 +2537,9 @@ class AppLocalizationsTk extends AppLocalizations {
   String get forYouCheck => 'Düzümini barla';
 
   @override
+  String get forYouOpenShop => 'Dükanda gör';
+
+  @override
   String get forYouDoctorTitle => 'Ilki lukmana görün';
 
   @override

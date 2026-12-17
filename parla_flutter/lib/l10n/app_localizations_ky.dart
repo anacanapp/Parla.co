@@ -2544,6 +2544,9 @@ class AppLocalizationsKy extends AppLocalizations {
   String get forYouCheck => 'Курамын текшерүү';
 
   @override
+  String get forYouOpenShop => 'Дүкөндө көрүү';
+
+  @override
   String get forYouDoctorTitle => 'Адегенде дарыгерге көрүн';
 
   @override

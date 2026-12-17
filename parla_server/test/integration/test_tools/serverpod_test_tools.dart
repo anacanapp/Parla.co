@@ -31,6 +31,8 @@ import 'package:parla_server/src/generated/content/public_content.dart'
     as _ixzwgpmi;
 import 'package:parla_server/src/generated/media/media_admin_item.dart'
     as _i0szydc4;
+import 'package:parla_server/src/generated/partners/partner_overview.dart'
+    as _ilq342fk;
 import 'package:parla_server/src/generated/products/product_summary.dart'
     as _ivq5jofi;
 import 'package:parla_server/src/generated/profile/member_profile.dart'
@@ -222,6 +224,8 @@ class TestEndpoints {
 
   late final _MediaAdminEndpoint mediaAdmin;
 
+  late final _PartnerAdminEndpoint partnerAdmin;
+
   late final _ProductEndpoint product;
 
   late final _ProfileEndpoint profile;
@@ -305,6 +309,10 @@ class _InternalTestEndpoints extends TestEndpoints
       serializationManager,
     );
     mediaAdmin = _MediaAdminEndpoint(
+      endpoints,
+      serializationManager,
+    );
+    partnerAdmin = _PartnerAdminEndpoint(
       endpoints,
       serializationManager,
     );
@@ -2170,6 +2178,155 @@ class _MediaAdminEndpoint {
           endpointPath: 'mediaAdmin',
           methodName: 'delete',
           parameters: _ist.testObjectToJson({'id': id}),
+          serializationManager: _serializationManager,
+        );
+        var _localReturnValue =
+            await (_localCallContext.method.call(
+                  _localUniqueSession,
+                  _localCallContext.arguments,
+                )
+                as _ida.Future<void>);
+        return _localReturnValue;
+      } finally {
+        await _localUniqueSession.close();
+      }
+    });
+  }
+}
+
+class _PartnerAdminEndpoint {
+  _PartnerAdminEndpoint(
+    this._endpointDispatch,
+    this._serializationManager,
+  );
+
+  final _is.EndpointDispatch _endpointDispatch;
+
+  final _is.SerializationManager _serializationManager;
+
+  _ida.Future<_ilq342fk.PartnerOverview> overview(
+    _ist.TestSessionBuilder sessionBuilder,
+    String partner,
+  ) async {
+    return _ist.callAwaitableFunctionAndHandleExceptions(() async {
+      var _localUniqueSession =
+          (sessionBuilder as _ist.InternalTestSessionBuilder).internalBuild(
+            endpoint: 'partnerAdmin',
+            method: 'overview',
+          );
+      try {
+        var _localCallContext = await _endpointDispatch.getMethodCallContext(
+          createSessionCallback: (_) => _localUniqueSession,
+          endpointPath: 'partnerAdmin',
+          methodName: 'overview',
+          parameters: _ist.testObjectToJson({'partner': partner}),
+          serializationManager: _serializationManager,
+        );
+        var _localReturnValue =
+            await (_localCallContext.method.call(
+                  _localUniqueSession,
+                  _localCallContext.arguments,
+                )
+                as _ida.Future<_ilq342fk.PartnerOverview>);
+        return _localReturnValue;
+      } finally {
+        await _localUniqueSession.close();
+      }
+    });
+  }
+
+  _ida.Future<void> approve(
+    _ist.TestSessionBuilder sessionBuilder,
+    String partner,
+    String kind,
+    String value,
+    String? section,
+  ) async {
+    return _ist.callAwaitableFunctionAndHandleExceptions(() async {
+      var _localUniqueSession =
+          (sessionBuilder as _ist.InternalTestSessionBuilder).internalBuild(
+            endpoint: 'partnerAdmin',
+            method: 'approve',
+          );
+      try {
+        var _localCallContext = await _endpointDispatch.getMethodCallContext(
+          createSessionCallback: (_) => _localUniqueSession,
+          endpointPath: 'partnerAdmin',
+          methodName: 'approve',
+          parameters: _ist.testObjectToJson({
+            'partner': partner,
+            'kind': kind,
+            'value': value,
+            'section': section,
+          }),
+          serializationManager: _serializationManager,
+        );
+        var _localReturnValue =
+            await (_localCallContext.method.call(
+                  _localUniqueSession,
+                  _localCallContext.arguments,
+                )
+                as _ida.Future<void>);
+        return _localReturnValue;
+      } finally {
+        await _localUniqueSession.close();
+      }
+    });
+  }
+
+  _ida.Future<void> revoke(
+    _ist.TestSessionBuilder sessionBuilder,
+    String partner,
+    String kind,
+    String value,
+  ) async {
+    return _ist.callAwaitableFunctionAndHandleExceptions(() async {
+      var _localUniqueSession =
+          (sessionBuilder as _ist.InternalTestSessionBuilder).internalBuild(
+            endpoint: 'partnerAdmin',
+            method: 'revoke',
+          );
+      try {
+        var _localCallContext = await _endpointDispatch.getMethodCallContext(
+          createSessionCallback: (_) => _localUniqueSession,
+          endpointPath: 'partnerAdmin',
+          methodName: 'revoke',
+          parameters: _ist.testObjectToJson({
+            'partner': partner,
+            'kind': kind,
+            'value': value,
+          }),
+          serializationManager: _serializationManager,
+        );
+        var _localReturnValue =
+            await (_localCallContext.method.call(
+                  _localUniqueSession,
+                  _localCallContext.arguments,
+                )
+                as _ida.Future<void>);
+        return _localReturnValue;
+      } finally {
+        await _localUniqueSession.close();
+      }
+    });
+  }
+
+  _ida.Future<void> runNow(
+    _ist.TestSessionBuilder sessionBuilder,
+    String partner,
+  ) async {
+    return _ist.callAwaitableFunctionAndHandleExceptions(() async {
+      var _localUniqueSession =
+          (sessionBuilder as _ist.InternalTestSessionBuilder).internalBuild(
+            endpoint: 'partnerAdmin',
+            method: 'runNow',
+          );
+      try {
+        var _localCallContext = await _endpointDispatch.getMethodCallContext(
+          createSessionCallback: (_) => _localUniqueSession,
+          endpointPath: 'partnerAdmin',
+          methodName: 'runNow',
+          parameters: _ist.testObjectToJson({'partner': partner}),
           serializationManager: _serializationManager,
         );
         var _localReturnValue =

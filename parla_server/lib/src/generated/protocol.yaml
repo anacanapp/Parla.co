@@ -59,6 +59,11 @@ mediaAdmin:
   - preview:
   - update:
   - delete:
+partnerAdmin:
+  - overview:
+  - approve:
+  - revoke:
+  - runNow:
 product:
   - search:
 profile:

@@ -140,6 +140,17 @@ variable "enable_ai" {
   default     = true
 }
 
+variable "enable_partner_feed" {
+  description = <<-EOT
+    Pass the partner feed address to the server (Trendyol products in
+    "Sənə özəl"). The secret starts as the placeholder "unset", which the
+    server treats as no feed, so the task always starts; the daily import
+    runs once deploy/aws/put-prod-partner-feed-secret.sh stores the address.
+  EOT
+  type        = bool
+  default     = true
+}
+
 variable "enable_push" {
   description = <<-EOT
     Pass the Firebase service account to the server (push notifications).

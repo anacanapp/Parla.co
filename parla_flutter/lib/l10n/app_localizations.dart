@@ -4570,6 +4570,12 @@ abstract class AppLocalizations {
   /// **'Check it'**
   String get forYouCheck;
 
+  /// No description provided for @forYouOpenShop.
+  ///
+  /// In en, this message translates to:
+  /// **'View in shop'**
+  String get forYouOpenShop;
+
   /// No description provided for @forYouDoctorTitle.
   ///
   /// In en, this message translates to:

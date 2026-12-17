@@ -33,6 +33,12 @@ String errorText(Object error) {
     'ads.in_use' =>
       'Əvvəlcə bağlı olanları dəyişin: reklamçının kampaniyası və ya '
           'kampaniyanın banneri var (və ya banner yeni tarixlərə sığmır).',
+    'partner.unknown' => 'Belə partnyor yoxdur.',
+    'partner.invalid' =>
+      'Məlumat düzgün deyil: kateqoriya üçün "Sənə özəl" bölməsini seçin.',
+    'partner.not_configured' =>
+      'Feed ünvanı hələ Secrets Manager-də qeyd olunmayıb.',
+    'partner.running' => 'Yeniləmə artıq gedir. Bir az sonra baxın.',
     'shop.not_found' => 'Sifariş tapılmadı.',
     'shop.wrong_status' => 'Bu addım sifarişin indiki statusunda mümkün deyil.',
     'shop.payment_unavailable' =>

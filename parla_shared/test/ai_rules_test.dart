@@ -365,4 +365,60 @@ void main() {
       'prep',
     );
   });
+  test('a partner offer is kept only when every field is valid', () {
+    Map<String, Object?> offer([Map<String, Object?> change = const {}]) => {
+      'partner': 'trendyol',
+      'price': '24.90',
+      'currency': 'AZN',
+      'url': 'https://www.trendyol.com/p/1',
+      'imageUrl': 'https://media.parla.az/partner/a.jpg',
+      ...change,
+    };
+    final ok = ForYouOffer.fromJson(offer())!;
+    expect(ok.partnerName, 'Trendyol');
+    expect(ForYouOffer.fromJson(ok.toJson())!.toJson(), ok.toJson());
+    for (final bad in [
+      {'partner': 'Trendyol!'},
+      {'price': '24.9'},
+      {'price': '-1.00'},
+      {'currency': 'manat'},
+      {'url': 'http://www.trendyol.com/p/1'},
+      {'url': 'javascript:alert(1)'},
+    ]) {
+      expect(ForYouOffer.fromJson(offer(bad)), isNull, reason: '$bad');
+    }
+    expect(
+      ForYouOffer.fromJson(offer({'imageUrl': 'http://x.az/a.jpg'}))!.imageUrl,
+      isNull,
+    );
+    final advice = ForYouAdvice.fromJson(
+      {
+        'summary': 'S.',
+        'steps': [
+          {
+            'when': 'both',
+            'productType': 'Krem',
+            'ingredients': <String>[],
+            'why': 'W.',
+            'products': [
+              {'brand': 'B', 'product': 'P', 'offer': offer()},
+              {
+                'brand': 'C',
+                'product': 'Q',
+                'offer': offer({'price': 'x'}),
+              },
+            ],
+          },
+        ],
+        'avoid': <String>[],
+        'tips': <String>[],
+        'catalog': <int>[],
+      },
+      section: 'face',
+      language: 'az',
+    )!;
+    final products = advice.steps.single.products;
+    expect(products.first.offer?.price, '24.90');
+    expect(products.last.offer, isNull);
+  });
 }

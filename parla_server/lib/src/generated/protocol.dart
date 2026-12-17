@@ -69,6 +69,11 @@ import 'health/sport_record.dart' as _izi2p90l;
 import 'media/media_admin_item.dart' as _if8q33w5;
 import 'media/media_asset.dart' as _ijjfwapm;
 import 'media/public_image.dart' as _ig6ant5g;
+import 'partners/partner_approval.dart' as _iufmkspr;
+import 'partners/partner_feed_run.dart' as _ibb6h5mk;
+import 'partners/partner_group.dart' as _iouvzjk6;
+import 'partners/partner_overview.dart' as _i55oxcgd;
+import 'partners/partner_product.dart' as _iidhnwav;
 import 'products/product_summary.dart' as _ikmk0g5q;
 import 'profile/member_profile.dart' as _i1iocmvy;
 import 'push/device_token.dart' as _iqu8ign5;
@@ -126,6 +131,11 @@ export 'health/sport_record.dart';
 export 'media/media_admin_item.dart';
 export 'media/media_asset.dart';
 export 'media/public_image.dart';
+export 'partners/partner_approval.dart';
+export 'partners/partner_feed_run.dart';
+export 'partners/partner_group.dart';
+export 'partners/partner_overview.dart';
+export 'partners/partner_product.dart';
 export 'products/product_summary.dart';
 export 'profile/member_profile.dart';
 export 'push/device_token.dart';
@@ -197,6 +207,11 @@ class Protocol extends _is.DatabaseSerializationManager
           _is.getType<_if8q33w5.MediaAdminItem>,
           _is.getType<_ijjfwapm.MediaAsset>,
           _is.getType<_ig6ant5g.PublicImage>,
+          _is.getType<_iufmkspr.PartnerApproval>,
+          _is.getType<_ibb6h5mk.PartnerFeedRun>,
+          _is.getType<_iouvzjk6.PartnerGroup>,
+          _is.getType<_i55oxcgd.PartnerOverview>,
+          _is.getType<_iidhnwav.PartnerProduct>,
           _is.getType<_ikmk0g5q.ProductSummary>,
           _is.getType<_i1iocmvy.MemberProfile>,
           _is.getType<_iqu8ign5.DeviceToken>,
@@ -254,6 +269,11 @@ class Protocol extends _is.DatabaseSerializationManager
           _is.getType<_if8q33w5.MediaAdminItem?>,
           _is.getType<_ijjfwapm.MediaAsset?>,
           _is.getType<_ig6ant5g.PublicImage?>,
+          _is.getType<_iufmkspr.PartnerApproval?>,
+          _is.getType<_ibb6h5mk.PartnerFeedRun?>,
+          _is.getType<_iouvzjk6.PartnerGroup?>,
+          _is.getType<_i55oxcgd.PartnerOverview?>,
+          _is.getType<_iidhnwav.PartnerProduct?>,
           _is.getType<_ikmk0g5q.ProductSummary?>,
           _is.getType<_i1iocmvy.MemberProfile?>,
           _is.getType<_iqu8ign5.DeviceToken?>,
@@ -290,6 +310,7 @@ class Protocol extends _is.DatabaseSerializationManager
           _is.getType<List<_iohwiajb.AdReportRow>>,
           _is.getType<List<_ig6ant5g.PublicImage>>,
           _is.getType<List<_ig6ant5g.PublicImage>?>,
+          _is.getType<List<_iouvzjk6.PartnerGroup>>,
           _is.getType<List<String>>,
           _is.getType<List<_iu0qh84b.StatsCount>>,
           _is.getType<List<_imrurtjq.StatsGroup>>,
@@ -341,6 +362,11 @@ class Protocol extends _is.DatabaseSerializationManager
           'MediaAdminItem',
           'MediaAsset',
           'PublicImage',
+          'PartnerApproval',
+          'PartnerFeedRun',
+          'PartnerGroup',
+          'PartnerOverview',
+          'PartnerProduct',
           'ProductSummary',
           'MemberProfile',
           'DeviceToken',
@@ -1563,6 +1589,288 @@ class Protocol extends _is.DatabaseSerializationManager
       managed: true,
     ),
     _isp.TableDefinition(
+      name: 'partner_approval',
+      dartName: 'PartnerApproval',
+      schema: 'public',
+      module: 'parla',
+      columns: [
+        _isp.ColumnDefinition(
+          name: 'id',
+          columnType: _isp.ColumnType.bigint,
+          isNullable: false,
+          dartType: 'int?',
+          columnDefault: 'serial',
+        ),
+        _isp.ColumnDefinition(
+          name: 'partner',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'kind',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'value',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'section',
+          columnType: _isp.ColumnType.text,
+          isNullable: true,
+          dartType: 'String?',
+        ),
+        _isp.ColumnDefinition(
+          name: 'approvedBy',
+          columnType: _isp.ColumnType.uuid,
+          isNullable: false,
+          dartType: 'UuidValue',
+        ),
+        _isp.ColumnDefinition(
+          name: 'approvedAt',
+          columnType: _isp.ColumnType.timestampWithoutTimeZone,
+          isNullable: false,
+          dartType: 'DateTime',
+        ),
+      ],
+      foreignKeys: [],
+      indexes: [
+        _isp.IndexDefinition(
+          indexName: 'partner_approval_value_idx',
+          tableSpace: null,
+          elements: [
+            _isp.IndexElementDefinition(
+              type: _isp.IndexElementDefinitionType.column,
+              definition: 'partner',
+            ),
+            _isp.IndexElementDefinition(
+              type: _isp.IndexElementDefinitionType.column,
+              definition: 'kind',
+            ),
+            _isp.IndexElementDefinition(
+              type: _isp.IndexElementDefinitionType.column,
+              definition: 'value',
+            ),
+          ],
+          type: 'btree',
+          isUnique: true,
+          isPrimary: false,
+        ),
+      ],
+      managed: true,
+    ),
+    _isp.TableDefinition(
+      name: 'partner_feed_run',
+      dartName: 'PartnerFeedRun',
+      schema: 'public',
+      module: 'parla',
+      columns: [
+        _isp.ColumnDefinition(
+          name: 'id',
+          columnType: _isp.ColumnType.bigint,
+          isNullable: false,
+          dartType: 'int?',
+          columnDefault: 'serial',
+        ),
+        _isp.ColumnDefinition(
+          name: 'partner',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'startedAt',
+          columnType: _isp.ColumnType.timestampWithoutTimeZone,
+          isNullable: false,
+          dartType: 'DateTime',
+        ),
+        _isp.ColumnDefinition(
+          name: 'finishedAt',
+          columnType: _isp.ColumnType.timestampWithoutTimeZone,
+          isNullable: true,
+          dartType: 'DateTime?',
+        ),
+        _isp.ColumnDefinition(
+          name: 'rows',
+          columnType: _isp.ColumnType.bigint,
+          isNullable: false,
+          dartType: 'int',
+        ),
+        _isp.ColumnDefinition(
+          name: 'kept',
+          columnType: _isp.ColumnType.bigint,
+          isNullable: false,
+          dartType: 'int',
+        ),
+        _isp.ColumnDefinition(
+          name: 'images',
+          columnType: _isp.ColumnType.bigint,
+          isNullable: false,
+          dartType: 'int',
+        ),
+        _isp.ColumnDefinition(
+          name: 'error',
+          columnType: _isp.ColumnType.text,
+          isNullable: true,
+          dartType: 'String?',
+        ),
+      ],
+      foreignKeys: [],
+      indexes: [],
+      managed: true,
+    ),
+    _isp.TableDefinition(
+      name: 'partner_product',
+      dartName: 'PartnerProduct',
+      schema: 'public',
+      module: 'parla',
+      columns: [
+        _isp.ColumnDefinition(
+          name: 'id',
+          columnType: _isp.ColumnType.bigint,
+          isNullable: false,
+          dartType: 'int?',
+          columnDefault: 'serial',
+        ),
+        _isp.ColumnDefinition(
+          name: 'partner',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'externalId',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'title',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'brand',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'brandKey',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'category',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'categoryKey',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'price',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'currency',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'url',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'imageSource',
+          columnType: _isp.ColumnType.text,
+          isNullable: false,
+          dartType: 'String',
+        ),
+        _isp.ColumnDefinition(
+          name: 'imageId',
+          columnType: _isp.ColumnType.text,
+          isNullable: true,
+          dartType: 'String?',
+        ),
+        _isp.ColumnDefinition(
+          name: 'inStock',
+          columnType: _isp.ColumnType.boolean,
+          isNullable: false,
+          dartType: 'bool',
+        ),
+        _isp.ColumnDefinition(
+          name: 'seenAt',
+          columnType: _isp.ColumnType.timestampWithoutTimeZone,
+          isNullable: false,
+          dartType: 'DateTime',
+        ),
+      ],
+      foreignKeys: [],
+      indexes: [
+        _isp.IndexDefinition(
+          indexName: 'partner_product_ext_idx',
+          tableSpace: null,
+          elements: [
+            _isp.IndexElementDefinition(
+              type: _isp.IndexElementDefinitionType.column,
+              definition: 'partner',
+            ),
+            _isp.IndexElementDefinition(
+              type: _isp.IndexElementDefinitionType.column,
+              definition: 'externalId',
+            ),
+          ],
+          type: 'btree',
+          isUnique: true,
+          isPrimary: false,
+        ),
+        _isp.IndexDefinition(
+          indexName: 'partner_product_brand_idx',
+          tableSpace: null,
+          elements: [
+            _isp.IndexElementDefinition(
+              type: _isp.IndexElementDefinitionType.column,
+              definition: 'brandKey',
+            ),
+          ],
+          type: 'btree',
+          isUnique: false,
+          isPrimary: false,
+        ),
+        _isp.IndexDefinition(
+          indexName: 'partner_product_category_idx',
+          tableSpace: null,
+          elements: [
+            _isp.IndexElementDefinition(
+              type: _isp.IndexElementDefinitionType.column,
+              definition: 'categoryKey',
+            ),
+          ],
+          type: 'btree',
+          isUnique: false,
+          isPrimary: false,
+        ),
+      ],
+      managed: true,
+    ),
+    _isp.TableDefinition(
       name: 'push_job',
       dartName: 'PushJob',
       schema: 'public',
@@ -2550,6 +2858,21 @@ class Protocol extends _is.DatabaseSerializationManager
     if (t == _ig6ant5g.PublicImage) {
       return _ig6ant5g.PublicImage.fromJson(data) as T;
     }
+    if (t == _iufmkspr.PartnerApproval) {
+      return _iufmkspr.PartnerApproval.fromJson(data) as T;
+    }
+    if (t == _ibb6h5mk.PartnerFeedRun) {
+      return _ibb6h5mk.PartnerFeedRun.fromJson(data) as T;
+    }
+    if (t == _iouvzjk6.PartnerGroup) {
+      return _iouvzjk6.PartnerGroup.fromJson(data) as T;
+    }
+    if (t == _i55oxcgd.PartnerOverview) {
+      return _i55oxcgd.PartnerOverview.fromJson(data) as T;
+    }
+    if (t == _iidhnwav.PartnerProduct) {
+      return _iidhnwav.PartnerProduct.fromJson(data) as T;
+    }
     if (t == _ikmk0g5q.ProductSummary) {
       return _ikmk0g5q.ProductSummary.fromJson(data) as T;
     }
@@ -2735,6 +3058,25 @@ class Protocol extends _is.DatabaseSerializationManager
     if (t == _is.getType<_ig6ant5g.PublicImage?>()) {
       return (data != null ? _ig6ant5g.PublicImage.fromJson(data) : null) as T;
     }
+    if (t == _is.getType<_iufmkspr.PartnerApproval?>()) {
+      return (data != null ? _iufmkspr.PartnerApproval.fromJson(data) : null)
+          as T;
+    }
+    if (t == _is.getType<_ibb6h5mk.PartnerFeedRun?>()) {
+      return (data != null ? _ibb6h5mk.PartnerFeedRun.fromJson(data) : null)
+          as T;
+    }
+    if (t == _is.getType<_iouvzjk6.PartnerGroup?>()) {
+      return (data != null ? _iouvzjk6.PartnerGroup.fromJson(data) : null) as T;
+    }
+    if (t == _is.getType<_i55oxcgd.PartnerOverview?>()) {
+      return (data != null ? _i55oxcgd.PartnerOverview.fromJson(data) : null)
+          as T;
+    }
+    if (t == _is.getType<_iidhnwav.PartnerProduct?>()) {
+      return (data != null ? _iidhnwav.PartnerProduct.fromJson(data) : null)
+          as T;
+    }
     if (t == _is.getType<_ikmk0g5q.ProductSummary?>()) {
       return (data != null ? _ikmk0g5q.ProductSummary.fromJson(data) : null)
           as T;
@@ -2869,6 +3211,12 @@ class Protocol extends _is.DatabaseSerializationManager
                     .map((e) => deserialize<_ig6ant5g.PublicImage>(e))
                     .toList()
               : null)
+          as T;
+    }
+    if (t == List<_iouvzjk6.PartnerGroup>) {
+      return (data as List)
+              .map((e) => deserialize<_iouvzjk6.PartnerGroup>(e))
+              .toList()
           as T;
     }
     if (t == List<String>) {
@@ -3027,6 +3375,11 @@ class Protocol extends _is.DatabaseSerializationManager
       _if8q33w5.MediaAdminItem => 'MediaAdminItem',
       _ijjfwapm.MediaAsset => 'MediaAsset',
       _ig6ant5g.PublicImage => 'PublicImage',
+      _iufmkspr.PartnerApproval => 'PartnerApproval',
+      _ibb6h5mk.PartnerFeedRun => 'PartnerFeedRun',
+      _iouvzjk6.PartnerGroup => 'PartnerGroup',
+      _i55oxcgd.PartnerOverview => 'PartnerOverview',
+      _iidhnwav.PartnerProduct => 'PartnerProduct',
       _ikmk0g5q.ProductSummary => 'ProductSummary',
       _i1iocmvy.MemberProfile => 'MemberProfile',
       _iqu8ign5.DeviceToken => 'DeviceToken',
@@ -3122,6 +3475,16 @@ class Protocol extends _is.DatabaseSerializationManager
         return 'MediaAsset';
       case _ig6ant5g.PublicImage():
         return 'PublicImage';
+      case _iufmkspr.PartnerApproval():
+        return 'PartnerApproval';
+      case _ibb6h5mk.PartnerFeedRun():
+        return 'PartnerFeedRun';
+      case _iouvzjk6.PartnerGroup():
+        return 'PartnerGroup';
+      case _i55oxcgd.PartnerOverview():
+        return 'PartnerOverview';
+      case _iidhnwav.PartnerProduct():
+        return 'PartnerProduct';
       case _ikmk0g5q.ProductSummary():
         return 'ProductSummary';
       case _i1iocmvy.MemberProfile():
@@ -3285,6 +3648,21 @@ class Protocol extends _is.DatabaseSerializationManager
     }
     if (dataClassName == 'PublicImage') {
       return deserialize<_ig6ant5g.PublicImage>(data['data']);
+    }
+    if (dataClassName == 'PartnerApproval') {
+      return deserialize<_iufmkspr.PartnerApproval>(data['data']);
+    }
+    if (dataClassName == 'PartnerFeedRun') {
+      return deserialize<_ibb6h5mk.PartnerFeedRun>(data['data']);
+    }
+    if (dataClassName == 'PartnerGroup') {
+      return deserialize<_iouvzjk6.PartnerGroup>(data['data']);
+    }
+    if (dataClassName == 'PartnerOverview') {
+      return deserialize<_i55oxcgd.PartnerOverview>(data['data']);
+    }
+    if (dataClassName == 'PartnerProduct') {
+      return deserialize<_iidhnwav.PartnerProduct>(data['data']);
     }
     if (dataClassName == 'ProductSummary') {
       return deserialize<_ikmk0g5q.ProductSummary>(data['data']);
@@ -3458,6 +3836,12 @@ class Protocol extends _is.DatabaseSerializationManager
         return _izi2p90l.SportRecord.t;
       case _ijjfwapm.MediaAsset:
         return _ijjfwapm.MediaAsset.t;
+      case _iufmkspr.PartnerApproval:
+        return _iufmkspr.PartnerApproval.t;
+      case _ibb6h5mk.PartnerFeedRun:
+        return _ibb6h5mk.PartnerFeedRun.t;
+      case _iidhnwav.PartnerProduct:
+        return _iidhnwav.PartnerProduct.t;
       case _i1iocmvy.MemberProfile:
         return _i1iocmvy.MemberProfile.t;
       case _iqu8ign5.DeviceToken:

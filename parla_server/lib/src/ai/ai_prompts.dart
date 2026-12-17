@@ -145,6 +145,12 @@ Rules:
   product must not contain anything from "avoid" or anything unsafe for
   her answers (e.g. no salicylic acid or retinoid product in pregnancy);
   when you are not sure of a product's formula, leave it out.
+- "partnerId": "partners" in the request lists products a shop sells (id,
+  brand, name, category). Choose products only by how well they fit her
+  answers. When a product from "partners" fits as well as any other, you
+  may name it: copy its brand and name and give its id; otherwise "".
+  Never name a partner product only because it is listed, and never give
+  an id that is not in "partners".
 - Pregnancy or breastfeeding: no retinoids, no high-dose salicylic acid, no
   hydroquinone; suggest safe alternatives.
 - Sensitive skin or "fragrance-free": avoid fragrance, essential oils,
@@ -197,10 +203,11 @@ $_house''';
               'items': {
                 'type': 'object',
                 'additionalProperties': false,
-                'required': ['brand', 'product'],
+                'required': ['brand', 'product', 'partnerId'],
                 'properties': {
                   'brand': {'type': 'string'},
                   'product': {'type': 'string'},
+                  'partnerId': {'type': 'string'},
                 },
               },
             },

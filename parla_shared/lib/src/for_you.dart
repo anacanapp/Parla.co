@@ -12,6 +12,7 @@ library;
 import 'dart:convert';
 
 import 'ai_rules.dart';
+import 'content_rules.dart';
 import 'quiz.dart' show QuizOption;
 
 /// The five areas.
@@ -701,17 +702,94 @@ class ForYouStep {
 
 /// A brand example by the AI (not from the catalogue).
 class ForYouExample {
-  const ForYouExample(this.brand, this.product, this.productType);
+  const ForYouExample(this.brand, this.product, this.productType, [this.offer]);
 
   final String brand;
   final String product;
   final String productType;
 
+  /// The partner shop's offer for this product (picture, price, link), when
+  /// it is one of the approved partner products.
+  final ForYouOffer? offer;
+
   Map<String, Object?> toJson() => {
     'brand': brand,
     'product': product,
     'productType': productType,
+    if (offer != null) 'offer': offer!.toJson(),
   };
+}
+
+/// A partner shop's offer (affiliate): the picture Parla serves, the price
+/// when the advice was made, and the partner's link. Nothing about the user
+/// is in it.
+class ForYouOffer {
+  const ForYouOffer({
+    required this.partner,
+    required this.price,
+    required this.currency,
+    required this.url,
+    this.imageUrl,
+  });
+
+  /// Shown names of the partners.
+  static const partnerNames = {'trendyol': 'Trendyol'};
+
+  /// Partner id, e.g. `trendyol`.
+  final String partner;
+
+  /// The partner's shown name.
+  String get partnerName => partnerNames[partner] ?? partner;
+
+  /// "24.90".
+  final String price;
+
+  /// ISO code, e.g. AZN.
+  final String currency;
+
+  /// The partner's link (https).
+  final String url;
+
+  /// The picture's address on Parla's media host (https), or `null`.
+  final String? imageUrl;
+
+  Map<String, Object?> toJson() => {
+    'partner': partner,
+    'price': price,
+    'currency': currency,
+    'url': url,
+    if (imageUrl != null) 'imageUrl': imageUrl,
+  };
+
+  /// The offer of [raw], or `null` when anything is off.
+  static ForYouOffer? fromJson(Object? raw) {
+    if (raw is! Map) return null;
+    final partner = raw['partner'];
+    final price = raw['price'];
+    final currency = raw['currency'];
+    final url = raw['url'];
+    final image = raw['imageUrl'];
+    if (partner is! String || !RegExp(r'^[a-z]{2,20}$').hasMatch(partner)) {
+      return null;
+    }
+    if (price is! String || !RegExp(r'^\d{1,6}\.\d{2}$').hasMatch(price)) {
+      return null;
+    }
+    if (currency is! String || !RegExp(r'^[A-Z]{3}$').hasMatch(currency)) {
+      return null;
+    }
+    if (url is! String || !ContentRules.isAdUrl(url)) return null;
+    final imageUrl = image is String && ContentRules.isAdUrl(image)
+        ? image
+        : null;
+    return ForYouOffer(
+      partner: partner,
+      price: price,
+      currency: currency,
+      url: url,
+      imageUrl: imageUrl,
+    );
+  }
 }
 
 /// The advice for one area, checked.
@@ -833,10 +911,10 @@ class ForYouAdvice {
       if (e is Map)
         if ((
               AiText.clean(e['brand'], max: 40),
-              AiText.clean(e['product'], max: 80),
+              AiText.clean(e['product'], max: 120),
               type ?? AiText.clean(e['productType'], max: 60),
             )
             case (final String b, final String p, final String t))
-          ForYouExample(b, p, t),
+          ForYouExample(b, p, t, ForYouOffer.fromJson(e['offer'])),
   ];
 }

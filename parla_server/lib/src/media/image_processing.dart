@@ -35,9 +35,14 @@ String? sniffImageType(Uint8List b) {
 /// Decodes the upload, applies its rotation, shrinks it to
 /// [MediaRules.maxSide] and encodes a fresh JPEG. Only pixels survive: no
 /// EXIF, GPS, camera or date metadata is copied. `null` when the upload is
-/// not a readable JPEG, PNG or WebP image or is too large.
-CleanImage? cleanImage(Uint8List upload) {
-  if (upload.length > MediaRules.maxUploadBytes) return null;
+/// not a readable JPEG, PNG or WebP image or is too large ([maxBytes]).
+/// Partner feed pictures use a smaller [maxSide].
+CleanImage? cleanImage(
+  Uint8List upload, {
+  int maxBytes = MediaRules.maxUploadBytes,
+  int maxSide = MediaRules.maxSide,
+}) {
+  if (upload.length > maxBytes) return null;
   final type = sniffImageType(upload);
   if (type == null) return null;
   final decoded = switch (type) {
@@ -48,10 +53,10 @@ CleanImage? cleanImage(Uint8List upload) {
   if (decoded == null || decoded.width < 1 || decoded.height < 1) return null;
   var image = img.bakeOrientation(decoded);
   final longest = image.width > image.height ? image.width : image.height;
-  if (longest > MediaRules.maxSide) {
+  if (longest > maxSide) {
     image = image.width >= image.height
-        ? img.copyResize(image, width: MediaRules.maxSide)
-        : img.copyResize(image, height: MediaRules.maxSide);
+        ? img.copyResize(image, width: maxSide)
+        : img.copyResize(image, height: maxSide);
   }
   // A new image with pixels only, so no metadata can be carried over.
   final pixels = img.Image.from(image)

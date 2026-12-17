@@ -1,0 +1,10 @@
+### The partner feed page of the admin panel.
+class: PartnerOverview
+fields:
+  partner: String
+  configured: bool
+  lastRun: PartnerFeedRun?
+  products: int
+  shown: int
+  categories: List<PartnerGroup>
+  brands: List<PartnerGroup>
