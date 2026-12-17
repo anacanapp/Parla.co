@@ -46,7 +46,9 @@ Programme rules:
   them, longer rest (60-90 s). Toning and endurance: 12-20 reps, shorter rest.
 - Beginners and low activity: fewer sets (2), easier exercises, more rest.
 - "reps" exercises: "amount" is repetitions (4-30). "hold"/"timed"
-  exercises: "amount" is seconds (10-90). "rest" is seconds (10-120).
+  exercises: "amount" is seconds (10-90, at most "maxSeconds" when an
+  exercise has it). "rest" is seconds (10-120). An exercise with
+  "alsoTypes" fits those workout types too.
 - "focus" lists the areas the workout leans on.
 - "notes": 2-4 short coaching notes (technique, breathing, recovery, how to
   progress), written in ${_language(language)}.

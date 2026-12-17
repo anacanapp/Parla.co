@@ -338,7 +338,7 @@ class CoachPlan {
               number(i['sets'], 1, 5, 2),
               reps
                   ? number(i['amount'], 4, 30, 10)
-                  : number(i['amount'], 10, 90, 30),
+                  : number(i['amount'], 10, e.maxSeconds ?? 90, 30),
               number(i['rest'], 10, 120, 40),
             ),
           );

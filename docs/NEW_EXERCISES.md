@@ -54,3 +54,28 @@ and the alt text is written in az, ru and en.
   are the gentler options.
 - `overhead_triceps`, `lateral_raise`: shoulder pain → leave out.
 - `split_squat`: advanced only; balance near a wall.
+
+## Added: stomach vacuum (owner, 2026-12-17)
+
+`stomach_vacuum` (az "Vakuum") is in the catalogue: pilates, also used on
+fitness core days, held at most 20 s, left out during pregnancy only. Its
+texts and caution are in `exercise_sheet_texts.dart`. It needs a video,
+uploaded for this id in the admin panel. Prompt (add the style block):
+
+> Woman stands side-on to the camera, feet hip-width apart, knees soft,
+> hands resting on her thighs, torso hinged slightly forward with a long,
+> neutral spine. Camera at belly height. She breathes in through the nose,
+> breathes out fully through the mouth, then gently draws the belly button
+> in and up toward the spine so the stomach visibly hollows under the ribs.
+> She holds still for about 3 seconds, shoulders relaxed, back not
+> rounding, then releases and takes a calm breath. A fitted, plain
+> dark-espresso sports top so the belly movement is visible; no strain in
+> the neck.
+
+Alt text: az "Qadın yan tərəfdən: nəfəsini verib qarnını içəri çəkir və
+saxlayır"; ru "Женщина сбоку: выдыхает, втягивает живот и удерживает"; en
+"Woman side-on: breathes out, draws the belly in and holds".
+
+Cautions to check (physiotherapist): not during pregnancy; after birth only
+with approval (diastasis); not with high blood pressure, a heart condition
+or a hernia; at least 2 hours after eating; stop with dizziness or pain.

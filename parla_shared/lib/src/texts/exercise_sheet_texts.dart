@@ -104,6 +104,20 @@ const exerciseSheetTexts = <String, List<List<String>>>{
     ],
     ["db-shoulder-press-1.png", "db-shoulder-press-2.png"],
   ],
+  'stomach_vacuum': [
+    ["Vakuum", "Вакуум живота", "Stomach vacuum"],
+    [
+      "Ayaqlar omba genişliyində, dizlər yumşaq, əllər budlarda, bədən bir az önə əyilsin. Burnundan nəfəs al, ağzından tam ver, sonra göbəyini içəri və yuxarı, onurğaya doğru çək və saxla. Çiyinlər rahat, kürək düz. Buraxıb sakit nəfəs al.",
+      "Стопы на ширине бёдер, колени мягкие, руки на бёдрах, корпус слегка наклонён вперёд. Вдохни носом, полностью выдохни ртом, затем втяни пупок внутрь и вверх к позвоночнику и удерживай. Плечи расслаблены, спина прямая. Отпусти и спокойно вдохни.",
+      "Feet hip-width apart, knees soft, hands on your thighs, leaning slightly forward. Breathe in through your nose, breathe out fully through your mouth, then draw your belly button in and up toward your spine and hold. Shoulders relaxed, back straight. Release and breathe calmly.",
+    ],
+    [
+      "Hamiləlikdə etmə. Doğuşdan sonra yalnız həkim və ya fizioterapevt icazəsi ilə et. Yüksək təzyiq, ürək problemi və ya yırtıq varsa etmə. Yeməkdən ən azı 2 saat sonra et; başın gicəllənsə və ya ağrı olsa dayan.",
+      "Не делай во время беременности. После родов — только с разрешения врача или физиотерапевта. Не делай при высоком давлении, проблемах с сердцем или грыже. Делай не раньше чем через 2 часа после еды; при головокружении или боли остановись.",
+      "Skip during pregnancy. After birth, only with your doctor's or physiotherapist's approval. Skip with high blood pressure, a heart condition or a hernia. Wait at least 2 hours after eating; stop if you feel dizzy or any pain.",
+    ],
+    ["stomach-vacuum-1.png", "stomach-vacuum-2.png"],
+  ],
   'dead_bug': [
     ["Dead bug", "«Мёртвый жук»", "Dead bug"],
     [
