@@ -180,6 +180,7 @@ abstract final class ContentRules {
     'trainer',
     'dietitian',
     'trichologist',
+    'colorist',
   ];
 
   static const maxTitle = 120;

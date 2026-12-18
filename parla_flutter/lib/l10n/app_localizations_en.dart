@@ -2009,6 +2009,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get specTrichologist => 'Trichologist';
 
   @override
+  String get specColorist => 'Hair colourist';
+
+  @override
   String expertYears(int years) {
     return '$years years of experience';
   }

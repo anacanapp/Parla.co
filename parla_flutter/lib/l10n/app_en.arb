@@ -1094,6 +1094,7 @@
   "specTrainer": "Trainer",
   "specDietitian": "Dietitian",
   "specTrichologist": "Trichologist",
+  "specColorist": "Hair colourist",
   "expertYears": "{years} years of experience",
   "@expertYears": {
     "placeholders": {

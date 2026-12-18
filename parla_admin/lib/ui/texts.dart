@@ -131,6 +131,7 @@ String categoryLabel(String id) => switch (id) {
   'trainer' => 'Məşqçi',
   'dietitian' => 'Dietoloq',
   'trichologist' => 'Trixoloq',
+  'colorist' => 'Kolorist',
   'catalogue' => 'Tətbiqin kataloqu',
   'today' => 'Bu gün ekranı',
   'discover' => 'Kəşf ekranı',

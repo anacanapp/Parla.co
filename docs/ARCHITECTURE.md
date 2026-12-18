@@ -547,6 +547,13 @@ messages and push notifications (D) follow.
     The one-off task `PARLA_TASK=seed-sample-experts` adds them (audited
     `content.sample_published`). **Delete them all before registration
     opens.**
+  - **Real experts** (owner's request, 2026-12-18): dermatologists,
+    cosmetologists and hair colourists (`colorist`) from public
+    professional sources (clinic and salon pages, business Instagram). The
+    team sends each the invitation in `docs/legal/expert-invite.md` and
+    publishes the profile after the "yes" is recorded as the consent. No
+    rating is shown (no scores); public reviews only help choose whom to
+    invite.
   The app reads published items from `content.published` (no sign-in,
   nothing personal). Every step is audited.
 - **Hosting.** The server serves the panel at `/admin/` from the same
@@ -1409,6 +1416,7 @@ idempotent).
 | Partner feed (Trendyol through AWIN): affiliate links labelled as ads ("Reklam · Trendyol"), price and stock disclaimer, the right to show the feed's pictures and names (AWIN and Trendyol terms), privacy policy (pictures served by Parla, no user data to the partner, the partner's own rules after "View in shop"), consumer law for products Parla shows and the partner sells | — | Lawyer, before the feed address is stored in prod |
 | Partner products in "Sənə özəl": does the rule "prefer a partner product only when it fits as well" keep advice independent of commission; dermatologist and make-up artist check of the approved categories and brands | — | Expert, before the feed address is stored in prod |
 | AWIN publisher account, Trendyol programme approval; does the feed cover trendyol.az in AZN and cosmetics | — | You, before the feed address is stored |
+| Experts catalogue: invitation and consent text (`docs/legal/expert-invite.md`), listing professionals from public sources, privacy policy section for expert profiles; checking dermatologists' licences | — | Lawyer, before the first real profile is published |
 | Barcode scanning | — | Later step |
 
 ## Known environment issue
