@@ -1988,6 +1988,9 @@ class AppLocalizationsKk extends AppLocalizations {
   String get specTrichologist => 'Трихолог';
 
   @override
+  String get specColorist => 'Колорист';
+
+  @override
   String expertYears(int years) {
     return '$years жыл тәжірибе';
   }

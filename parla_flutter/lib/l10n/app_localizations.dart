@@ -3568,6 +3568,12 @@ abstract class AppLocalizations {
   /// **'Trichologist'**
   String get specTrichologist;
 
+  /// No description provided for @specColorist.
+  ///
+  /// In en, this message translates to:
+  /// **'Hair colourist'**
+  String get specColorist;
+
   /// No description provided for @expertYears.
   ///
   /// In en, this message translates to:

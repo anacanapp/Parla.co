@@ -2018,6 +2018,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get specTrichologist => 'Трихолог';
 
   @override
+  String get specColorist => 'Колорист';
+
+  @override
   String expertYears(int years) {
     return 'Опыт $years лет';
   }

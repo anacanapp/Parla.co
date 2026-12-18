@@ -1995,6 +1995,9 @@ class AppLocalizationsUz extends AppLocalizations {
   String get specTrichologist => 'Trixolog';
 
   @override
+  String get specColorist => 'Kolorist';
+
+  @override
   String expertYears(int years) {
     return '$years yillik tajriba';
   }

@@ -1991,6 +1991,9 @@ class AppLocalizationsTk extends AppLocalizations {
   String get specTrichologist => 'Triholog';
 
   @override
+  String get specColorist => 'Kolorist';
+
+  @override
   String expertYears(int years) {
     return '$years ýyl tejribe';
   }

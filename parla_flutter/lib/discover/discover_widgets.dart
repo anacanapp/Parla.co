@@ -27,6 +27,7 @@ String categoryText(AppLocalizations l10n, String id) => switch (id) {
   'trainer' => l10n.specTrainer,
   'dietitian' => l10n.specDietitian,
   'trichologist' => l10n.specTrichologist,
+  'colorist' => l10n.specColorist,
   _ => id,
 };
 
