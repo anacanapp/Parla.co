@@ -2563,4 +2563,154 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get sportReadyPlan => 'Hazır plan';
+
+  @override
+  String get coachBodyTitle => 'Boyun ve kilon (isteğe bağlı)';
+
+  @override
+  String get coachBodyIntro =>
+      'Bu sayılar yalnızca telefonunda kalır: ne sunucu ne de AI bunları alır. AI yalnızca seçtiğin hedefi öğrenir.';
+
+  @override
+  String get coachHeight => 'Boy (cm)';
+
+  @override
+  String get coachWeight => 'Kilo (kg)';
+
+  @override
+  String get coachTarget => 'Hedef kilo (kg, isteğe bağlı)';
+
+  @override
+  String coachBodyFat(String percent) {
+    return 'Tahmini vücut yağı: $percent%';
+  }
+
+  @override
+  String get coachBodyFatNote =>
+      'Boyuna, kilona ve yaşına göre bir tahmin (BMI formülü). Kas kütlesini hesaba katmaz ve tıbbi bir ölçüm değildir.';
+
+  @override
+  String get coachHeightInvalid => '140 ile 210 cm arasında bir boy gir.';
+
+  @override
+  String get coachWeightInvalid => '35 ile 200 kg arasında bir kilo gir.';
+
+  @override
+  String coachTargetLow(String min) {
+    return 'Bu hedef sağlıklı kilonun altında. En az $min kg seç.';
+  }
+
+  @override
+  String get coachUnderweight =>
+      'Kilon sağlıklı aralığın alt sınırında, bu yüzden kilo verme hedefi önermiyoruz. Seni endişelendiren bir şey varsa bir doktorla konuş.';
+
+  @override
+  String get coachBodySkip => 'Atla';
+
+  @override
+  String get coachBodyDelete => 'Sayılarımı sil';
+
+  @override
+  String get coachBodyDeleted => 'Sayıların silindi.';
+
+  @override
+  String get coachAim => 'Asıl hedefin ne?';
+
+  @override
+  String get coachAimFatLoss => 'Yağ yakmak, hafiflemek';
+
+  @override
+  String get coachAimMaintain => 'Formumu korumak';
+
+  @override
+  String get coachAimMuscle => 'Kas ve güç';
+
+  @override
+  String get coachAimTone => 'Sıkılık ve tonus';
+
+  @override
+  String get coachAimSuggested => 'Sayılarına göre seçtik, istersen değiştir.';
+
+  @override
+  String get coachAimNote =>
+      'Yağ tek bir bölgeden (kollar, bel) yakılamaz. Program tüm vücudunu güçlendirir ve seçtiğin bölgeler için sıkılaştırıcı hareketler ekler.';
+
+  @override
+  String get coachPlace => 'Nerede antrenman yapıyorsun?';
+
+  @override
+  String get coachPlaceHome => 'Evde';
+
+  @override
+  String get coachPlaceGym => 'Spor salonunda';
+
+  @override
+  String get coachPlaceOutdoor => 'Açık havada';
+
+  @override
+  String get coachPlaceNote =>
+      'Şimdilik program ev hareketlerinden oluşuyor. Spor salonu hareketleri daha sonra gelecek.';
+
+  @override
+  String get coachEqBand => 'Direnç bandı';
+
+  @override
+  String get coachEqKettlebell => 'Kettlebell';
+
+  @override
+  String get coachEqGym => 'Salon aletleri';
+
+  @override
+  String get coachAvoid => 'Nelerden kaçınmak istersin?';
+
+  @override
+  String get coachAvoidJumping => 'Zıplama ve gürültü (dizler, komşular)';
+
+  @override
+  String get coachAvoidFloor => 'Yerde uzanma ve diz çökme';
+
+  @override
+  String get coachAvoidNone => 'Fark etmez';
+
+  @override
+  String get coachFeel => 'Vücudunda ne hissetmek istersin?';
+
+  @override
+  String get coachFeelStrong => 'Güç';
+
+  @override
+  String get coachFeelLight => 'Hafiflik';
+
+  @override
+  String get coachFeelEnergetic => 'Enerji';
+
+  @override
+  String get coachFeelCalm => 'Huzur';
+
+  @override
+  String get coachEvent => 'Yaklaşan özel bir gün var mı?';
+
+  @override
+  String get coachEventWedding => 'Düğün';
+
+  @override
+  String get coachEventHoliday => 'Tatil';
+
+  @override
+  String get coachEventOther => 'Başka bir gün';
+
+  @override
+  String get coachEventNone => 'Hayır';
+
+  @override
+  String get coachEnergy => 'Bu aralar enerjin nasıl?';
+
+  @override
+  String get coachEnergyLow => 'Düşük';
+
+  @override
+  String get coachEnergyMedium => 'Orta';
+
+  @override
+  String get coachEnergyHigh => 'Yüksek';
 }

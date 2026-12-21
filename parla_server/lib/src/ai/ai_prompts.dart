@@ -45,6 +45,20 @@ Programme rules:
 - Muscle gain: more sets (3-4), 8-12 controlled reps, dumbbells when she has
   them, longer rest (60-90 s). Toning and endurance: 12-20 reps, shorter rest.
 - Beginners and low activity: fewer sets (2), easier exercises, more rest.
+- "aim": fat_loss = full-body strength plus more cardio and short intervals;
+  maintain = balanced strength, cardio and mobility; muscle = as muscle gain
+  above; tone = toning and endurance. Never mention calories, kilograms or
+  a target weight.
+- "place" and "equipment" say where she trains and what she has; still use
+  only catalogue exercises (some equipment has no exercises yet).
+- "leaveOut" was already removed from the catalogue; do not suggest it in
+  notes either.
+- "feel" is how she wants to feel (strong, light, energetic, calm): let it
+  shape the mix and the tone of the notes.
+- "event" (wedding, holiday, other): keep the same safe progression; never
+  promise a result by a date.
+- "energy" low: fewer sets and more rest; high: the upper end of the
+  ranges.
 - "reps" exercises: "amount" is repetitions (4-30). "hold"/"timed"
   exercises: "amount" is seconds (10-90, at most "maxSeconds" when an
   exercise has it). "rest" is seconds (10-120). An exercise with

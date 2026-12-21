@@ -4629,6 +4629,288 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Ready plan'**
   String get sportReadyPlan;
+
+  /// No description provided for @coachBodyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your height and weight (optional)'**
+  String get coachBodyTitle;
+
+  /// No description provided for @coachBodyIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'These numbers stay on your phone only: neither the server nor the AI gets them. The AI only learns the aim you pick.'**
+  String get coachBodyIntro;
+
+  /// No description provided for @coachHeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Height (cm)'**
+  String get coachHeight;
+
+  /// No description provided for @coachWeight.
+  ///
+  /// In en, this message translates to:
+  /// **'Weight (kg)'**
+  String get coachWeight;
+
+  /// No description provided for @coachTarget.
+  ///
+  /// In en, this message translates to:
+  /// **'Target weight (kg, optional)'**
+  String get coachTarget;
+
+  /// No description provided for @coachBodyFat.
+  ///
+  /// In en, this message translates to:
+  /// **'Estimated body fat: {percent}%'**
+  String coachBodyFat(String percent);
+
+  /// No description provided for @coachBodyFatNote.
+  ///
+  /// In en, this message translates to:
+  /// **'An estimate from your height, weight and age (BMI formula). It does not account for muscle and is not a medical measurement.'**
+  String get coachBodyFatNote;
+
+  /// No description provided for @coachHeightInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a height between 140 and 210 cm.'**
+  String get coachHeightInvalid;
+
+  /// No description provided for @coachWeightInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a weight between 35 and 200 kg.'**
+  String get coachWeightInvalid;
+
+  /// No description provided for @coachTargetLow.
+  ///
+  /// In en, this message translates to:
+  /// **'This target is below a healthy weight. Pick at least {min} kg.'**
+  String coachTargetLow(String min);
+
+  /// No description provided for @coachUnderweight.
+  ///
+  /// In en, this message translates to:
+  /// **'Your weight is at the low end of the healthy range, so we don\'t offer a weight-loss aim. If something worries you, talk to a doctor.'**
+  String get coachUnderweight;
+
+  /// No description provided for @coachBodySkip.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get coachBodySkip;
+
+  /// No description provided for @coachBodyDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete my numbers'**
+  String get coachBodyDelete;
+
+  /// No description provided for @coachBodyDeleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Your numbers were deleted.'**
+  String get coachBodyDeleted;
+
+  /// No description provided for @coachAim.
+  ///
+  /// In en, this message translates to:
+  /// **'What is your main aim?'**
+  String get coachAim;
+
+  /// No description provided for @coachAimFatLoss.
+  ///
+  /// In en, this message translates to:
+  /// **'Lose fat, feel lighter'**
+  String get coachAimFatLoss;
+
+  /// No description provided for @coachAimMaintain.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep my shape'**
+  String get coachAimMaintain;
+
+  /// No description provided for @coachAimMuscle.
+  ///
+  /// In en, this message translates to:
+  /// **'Muscle and strength'**
+  String get coachAimMuscle;
+
+  /// No description provided for @coachAimTone.
+  ///
+  /// In en, this message translates to:
+  /// **'Tone and firmness'**
+  String get coachAimTone;
+
+  /// No description provided for @coachAimSuggested.
+  ///
+  /// In en, this message translates to:
+  /// **'Picked from your numbers; change it if you like.'**
+  String get coachAimSuggested;
+
+  /// No description provided for @coachAimNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Fat can\'t be lost from just one spot (arms, waist). The programme strengthens your whole body and adds toning moves for the areas you chose.'**
+  String get coachAimNote;
+
+  /// No description provided for @coachPlace.
+  ///
+  /// In en, this message translates to:
+  /// **'Where do you train?'**
+  String get coachPlace;
+
+  /// No description provided for @coachPlaceHome.
+  ///
+  /// In en, this message translates to:
+  /// **'At home'**
+  String get coachPlaceHome;
+
+  /// No description provided for @coachPlaceGym.
+  ///
+  /// In en, this message translates to:
+  /// **'At the gym'**
+  String get coachPlaceGym;
+
+  /// No description provided for @coachPlaceOutdoor.
+  ///
+  /// In en, this message translates to:
+  /// **'Outdoors'**
+  String get coachPlaceOutdoor;
+
+  /// No description provided for @coachPlaceNote.
+  ///
+  /// In en, this message translates to:
+  /// **'For now the programme uses home exercises. Gym exercises will come later.'**
+  String get coachPlaceNote;
+
+  /// No description provided for @coachEqBand.
+  ///
+  /// In en, this message translates to:
+  /// **'Resistance band'**
+  String get coachEqBand;
+
+  /// No description provided for @coachEqKettlebell.
+  ///
+  /// In en, this message translates to:
+  /// **'Kettlebell'**
+  String get coachEqKettlebell;
+
+  /// No description provided for @coachEqGym.
+  ///
+  /// In en, this message translates to:
+  /// **'Gym machines'**
+  String get coachEqGym;
+
+  /// No description provided for @coachAvoid.
+  ///
+  /// In en, this message translates to:
+  /// **'What would you rather avoid?'**
+  String get coachAvoid;
+
+  /// No description provided for @coachAvoidJumping.
+  ///
+  /// In en, this message translates to:
+  /// **'Jumping and noise (knees, neighbours)'**
+  String get coachAvoidJumping;
+
+  /// No description provided for @coachAvoidFloor.
+  ///
+  /// In en, this message translates to:
+  /// **'Lying and kneeling on the floor'**
+  String get coachAvoidFloor;
+
+  /// No description provided for @coachAvoidNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No preference'**
+  String get coachAvoidNone;
+
+  /// No description provided for @coachFeel.
+  ///
+  /// In en, this message translates to:
+  /// **'How do you want your body to feel?'**
+  String get coachFeel;
+
+  /// No description provided for @coachFeelStrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Strong'**
+  String get coachFeelStrong;
+
+  /// No description provided for @coachFeelLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get coachFeelLight;
+
+  /// No description provided for @coachFeelEnergetic.
+  ///
+  /// In en, this message translates to:
+  /// **'Energetic'**
+  String get coachFeelEnergetic;
+
+  /// No description provided for @coachFeelCalm.
+  ///
+  /// In en, this message translates to:
+  /// **'Calm'**
+  String get coachFeelCalm;
+
+  /// No description provided for @coachEvent.
+  ///
+  /// In en, this message translates to:
+  /// **'Is a special day coming up?'**
+  String get coachEvent;
+
+  /// No description provided for @coachEventWedding.
+  ///
+  /// In en, this message translates to:
+  /// **'A wedding'**
+  String get coachEventWedding;
+
+  /// No description provided for @coachEventHoliday.
+  ///
+  /// In en, this message translates to:
+  /// **'A holiday'**
+  String get coachEventHoliday;
+
+  /// No description provided for @coachEventOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Another day'**
+  String get coachEventOther;
+
+  /// No description provided for @coachEventNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No'**
+  String get coachEventNone;
+
+  /// No description provided for @coachEnergy.
+  ///
+  /// In en, this message translates to:
+  /// **'How is your energy these days?'**
+  String get coachEnergy;
+
+  /// No description provided for @coachEnergyLow.
+  ///
+  /// In en, this message translates to:
+  /// **'Low'**
+  String get coachEnergyLow;
+
+  /// No description provided for @coachEnergyMedium.
+  ///
+  /// In en, this message translates to:
+  /// **'Medium'**
+  String get coachEnergyMedium;
+
+  /// No description provided for @coachEnergyHigh.
+  ///
+  /// In en, this message translates to:
+  /// **'High'**
+  String get coachEnergyHigh;
 }
 
 class _AppLocalizationsDelegate

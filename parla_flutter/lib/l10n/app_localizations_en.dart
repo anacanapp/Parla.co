@@ -2586,4 +2586,155 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sportReadyPlan => 'Ready plan';
+
+  @override
+  String get coachBodyTitle => 'Your height and weight (optional)';
+
+  @override
+  String get coachBodyIntro =>
+      'These numbers stay on your phone only: neither the server nor the AI gets them. The AI only learns the aim you pick.';
+
+  @override
+  String get coachHeight => 'Height (cm)';
+
+  @override
+  String get coachWeight => 'Weight (kg)';
+
+  @override
+  String get coachTarget => 'Target weight (kg, optional)';
+
+  @override
+  String coachBodyFat(String percent) {
+    return 'Estimated body fat: $percent%';
+  }
+
+  @override
+  String get coachBodyFatNote =>
+      'An estimate from your height, weight and age (BMI formula). It does not account for muscle and is not a medical measurement.';
+
+  @override
+  String get coachHeightInvalid => 'Enter a height between 140 and 210 cm.';
+
+  @override
+  String get coachWeightInvalid => 'Enter a weight between 35 and 200 kg.';
+
+  @override
+  String coachTargetLow(String min) {
+    return 'This target is below a healthy weight. Pick at least $min kg.';
+  }
+
+  @override
+  String get coachUnderweight =>
+      'Your weight is at the low end of the healthy range, so we don\'t offer a weight-loss aim. If something worries you, talk to a doctor.';
+
+  @override
+  String get coachBodySkip => 'Skip';
+
+  @override
+  String get coachBodyDelete => 'Delete my numbers';
+
+  @override
+  String get coachBodyDeleted => 'Your numbers were deleted.';
+
+  @override
+  String get coachAim => 'What is your main aim?';
+
+  @override
+  String get coachAimFatLoss => 'Lose fat, feel lighter';
+
+  @override
+  String get coachAimMaintain => 'Keep my shape';
+
+  @override
+  String get coachAimMuscle => 'Muscle and strength';
+
+  @override
+  String get coachAimTone => 'Tone and firmness';
+
+  @override
+  String get coachAimSuggested =>
+      'Picked from your numbers; change it if you like.';
+
+  @override
+  String get coachAimNote =>
+      'Fat can\'t be lost from just one spot (arms, waist). The programme strengthens your whole body and adds toning moves for the areas you chose.';
+
+  @override
+  String get coachPlace => 'Where do you train?';
+
+  @override
+  String get coachPlaceHome => 'At home';
+
+  @override
+  String get coachPlaceGym => 'At the gym';
+
+  @override
+  String get coachPlaceOutdoor => 'Outdoors';
+
+  @override
+  String get coachPlaceNote =>
+      'For now the programme uses home exercises. Gym exercises will come later.';
+
+  @override
+  String get coachEqBand => 'Resistance band';
+
+  @override
+  String get coachEqKettlebell => 'Kettlebell';
+
+  @override
+  String get coachEqGym => 'Gym machines';
+
+  @override
+  String get coachAvoid => 'What would you rather avoid?';
+
+  @override
+  String get coachAvoidJumping => 'Jumping and noise (knees, neighbours)';
+
+  @override
+  String get coachAvoidFloor => 'Lying and kneeling on the floor';
+
+  @override
+  String get coachAvoidNone => 'No preference';
+
+  @override
+  String get coachFeel => 'How do you want your body to feel?';
+
+  @override
+  String get coachFeelStrong => 'Strong';
+
+  @override
+  String get coachFeelLight => 'Light';
+
+  @override
+  String get coachFeelEnergetic => 'Energetic';
+
+  @override
+  String get coachFeelCalm => 'Calm';
+
+  @override
+  String get coachEvent => 'Is a special day coming up?';
+
+  @override
+  String get coachEventWedding => 'A wedding';
+
+  @override
+  String get coachEventHoliday => 'A holiday';
+
+  @override
+  String get coachEventOther => 'Another day';
+
+  @override
+  String get coachEventNone => 'No';
+
+  @override
+  String get coachEnergy => 'How is your energy these days?';
+
+  @override
+  String get coachEnergyLow => 'Low';
+
+  @override
+  String get coachEnergyMedium => 'Medium';
+
+  @override
+  String get coachEnergyHigh => 'High';
 }

@@ -178,6 +178,58 @@ void main() {
       final extra = {..._request.toJson(), 'weight': 60};
       expect(CoachRequest.isValid(jsonEncode(extra)), isFalse);
     });
+
+    test('the new answers are checked, and numbers are never accepted', () {
+      const full = CoachRequest(
+        answers: _answers,
+        experience: 'under_6m',
+        activity: 'some',
+        equipment: {'mat', 'band'},
+        aim: 'fat_loss',
+        place: 'home',
+        avoid: {'jumping', 'floor'},
+        feel: 'strong',
+        event: 'wedding',
+        energy: 'low',
+      );
+      final json = full.toJson();
+      expect(CoachRequest.isValid(jsonEncode(json)), isTrue);
+      final back = CoachRequest.fromJson(json);
+      expect(back.aim, 'fat_loss');
+      expect(back.avoid, {'jumping', 'floor'});
+      expect(back.energy, 'low');
+      for (final bad in [
+        {...json, 'aim': 'lose_10kg'},
+        {...json, 'energy': 'stressed'},
+        {
+          ...json,
+          'avoid': ['none', 'floor'],
+        },
+        {...json, 'targetWeight': 55},
+        {...json, 'height': 165},
+      ]) {
+        expect(CoachRequest.isValid(jsonEncode(bad)), isFalse, reason: '$bad');
+      }
+    });
+
+    test('what she leaves out is not in the plan', () {
+      const request = CoachRequest(
+        answers: _answers,
+        experience: 'none',
+        activity: 'low',
+        avoid: {'jumping', 'floor'},
+      );
+      expect(request.allows(exerciseById('jumping_jack')!), isFalse);
+      expect(request.allows(exerciseById('glute_bridge')!), isFalse);
+      expect(request.allows(exerciseById('squat')!), isTrue);
+      expect(_request.allows(exerciseById('jumping_jack')!), isTrue);
+      for (final id in {
+        ...CoachOptions.jumpingExercises,
+        ...CoachOptions.floorExercises,
+      }) {
+        expect(exerciseById(id), isNotNull, reason: id);
+      }
+    });
   });
 
   group('For you', () {

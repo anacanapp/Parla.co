@@ -17,6 +17,7 @@ import 'services/parla_api.dart';
 import 'services/usage_meter.dart';
 import 'state/app_settings.dart';
 import 'state/onboarding_state.dart';
+import 'sport/body_numbers.dart';
 
 /// Makes app-wide services available to every screen.
 class ParlaScope extends InheritedWidget {
@@ -130,7 +131,10 @@ class ParlaScope extends InheritedWidget {
 
   /// Account deletion: deletes the account's on-device data.
   Future<void> eraseAccountData() async {
-    if (api.accountId case final id?) await ForYouStore.erase(id);
+    if (api.accountId case final id?) {
+      await ForYouStore.erase(id);
+      await BodyStore.erase(id);
+    }
     await habits.erase();
     habits.detach();
     await routines.erase();
