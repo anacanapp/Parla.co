@@ -4629,6 +4629,72 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Ready plan'**
   String get sportReadyPlan;
+
+  /// No description provided for @skinProfileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your skin profile'**
+  String get skinProfileTitle;
+
+  /// No description provided for @skinProfileSkinType.
+  ///
+  /// In en, this message translates to:
+  /// **'Skin type'**
+  String get skinProfileSkinType;
+
+  /// No description provided for @skinProfileUndertone.
+  ///
+  /// In en, this message translates to:
+  /// **'Undertone (likely)'**
+  String get skinProfileUndertone;
+
+  /// No description provided for @skinProfileSensitivity.
+  ///
+  /// In en, this message translates to:
+  /// **'Sensitivity'**
+  String get skinProfileSensitivity;
+
+  /// No description provided for @skinProfileSun.
+  ///
+  /// In en, this message translates to:
+  /// **'Sun'**
+  String get skinProfileSun;
+
+  /// No description provided for @skinProfileTextures.
+  ///
+  /// In en, this message translates to:
+  /// **'Textures that suit you'**
+  String get skinProfileTextures;
+
+  /// No description provided for @skinProfileIngredients.
+  ///
+  /// In en, this message translates to:
+  /// **'Ingredients to look for'**
+  String get skinProfileIngredients;
+
+  /// No description provided for @skinProfileIngredientsNote.
+  ///
+  /// In en, this message translates to:
+  /// **'These are general examples. Try any new product on a small patch first.'**
+  String get skinProfileIngredientsNote;
+
+  /// No description provided for @skinProfileNote.
+  ///
+  /// In en, this message translates to:
+  /// **'This is a guide based on your answers, not a medical examination. If something about your skin worries you, see a dermatologist.'**
+  String get skinProfileNote;
+
+  /// No description provided for @skinProfileEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Answer the skin quiz first to see your skin profile.'**
+  String get skinProfileEmpty;
+
+  /// No description provided for @skinProfileRetake.
+  ///
+  /// In en, this message translates to:
+  /// **'Take the quiz again'**
+  String get skinProfileRetake;
 }
 
 class _AppLocalizationsDelegate

@@ -34,6 +34,7 @@ import 'screens/sign_in_screen.dart';
 import 'screens/start_screen.dart';
 import 'screens/underage_screen.dart';
 import 'screens/welcome_screen.dart';
+import 'screens/skin_profile_screen.dart';
 
 /// Which counted tool each screen belongs to (usage statistics).
 const routeTools = {
@@ -76,6 +77,7 @@ abstract final class Routes {
   static const home = '/home'; // M-14
   static const habits = '/habits'; // M-17, M-18
   static const reminders = '/habits/reminders'; // Part of M-26
+  static const skinProfile = '/habits/skin-profile'; // "Dəri profilin"
   static const routineBuilder = '/habits/builder'; // Own routine (step 2)
   static const products = '/products'; // M-20, M-22
   static const productDetail = '/products/detail'; // M-21, M-23
@@ -128,6 +130,10 @@ GoRouter buildRouter() => GoRouter(
     ),
     _page(path: Routes.home, builder: (_, _) => const HomeScreen()),
     _page(path: Routes.habits, builder: (_, _) => const HabitsScreen()),
+    _page(
+      path: Routes.skinProfile,
+      builder: (_, _) => const SkinProfileScreen(),
+    ),
     _page(
       path: Routes.reminders,
       builder: (_, _) => const RemindersScreen(),

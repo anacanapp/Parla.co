@@ -435,11 +435,12 @@ void main() {
       expect(start, findsOneWidget);
 
       await _tap(tester, start);
-      expect(find.text('Question 1 of 4'), findsOneWidget);
+      expect(find.text('Question 1 of 5'), findsOneWidget);
       for (final option in [
         'Almost never', // flushing
         'No', // marks
         'Rarely burns, tans easily', // sun reaction
+        'Green (warm)', // undertone
       ]) {
         await _tap(tester, find.text(option));
         await _tap(tester, find.widgetWithText(FilledButton, 'Next'));
@@ -452,8 +453,33 @@ void main() {
         'flushing',
         'marks_tendency',
         'sun_reaction',
+        'undertone',
       });
       expect(find.byKey(const ValueKey('home-quiz-new-start')), findsNothing);
+    });
+
+    testWidgets('only the questions not answered yet are asked', (
+      tester,
+    ) async {
+      final api = await _pumpHome(
+        tester,
+        quizAnswers: const QuizAnswers(
+          chosen: {
+            ..._standardAnswersChosen,
+            'flushing': ['never'],
+            'marks_tendency': ['no'],
+            'sun_reaction': ['tans'],
+          },
+        ),
+      );
+      await _tap(tester, find.byKey(const ValueKey('home-quiz-new-start')));
+      expect(find.text('Question 1 of 2'), findsOneWidget);
+      await _tap(tester, find.text('Blue, purple (cool)'));
+      await _tap(tester, find.widgetWithText(FilledButton, 'Next'));
+      await _tap(tester, find.text('Skip this section'));
+      expect(api.savedQuizAnswers.single.chosen, {
+        'undertone': ['cool'],
+      });
     });
 
     testWidgets('Later hides the card for good', (tester) async {
@@ -461,7 +487,7 @@ void main() {
       await _tap(tester, find.byKey(const ValueKey('home-quiz-new-later')));
       expect(find.byKey(const ValueKey('home-quiz-new-start')), findsNothing);
       final prefs = await SharedPreferences.getInstance();
-      expect(prefs.getBool('parla.quiz.derm1.card_dismissed'), isTrue);
+      expect(prefs.getBool('parla.quiz.tone1.card_dismissed'), isTrue);
     });
 
     testWidgets('no card when the new questions are answered', (tester) async {
@@ -473,6 +499,7 @@ void main() {
             'flushing': ['never'],
             'marks_tendency': ['no'],
             'sun_reaction': ['tans'],
+            'undertone': ['neutral'],
           },
         ),
       );

@@ -752,5 +752,16 @@
   "aiShort": "AI",
   "coachUseMine": "AI планымды колдонуу",
   "coachMyPlan": "AI планым",
-  "sportReadyPlan": "Даяр план"
+  "sportReadyPlan": "Даяр план",
+  "skinProfileTitle": "Териңдин профили",
+  "skinProfileSkinType": "Тери түрү",
+  "skinProfileUndertone": "Астыңкы түс (болжол)",
+  "skinProfileSensitivity": "Сезгичтик",
+  "skinProfileSun": "Күн",
+  "skinProfileTextures": "Сага ылайык текстуралар",
+  "skinProfileIngredients": "Издей турган курамдар",
+  "skinProfileIngredientsNote": "Булар жалпы мисалдар. Жаңы каражатты адегенде кичинекей жерде сынап көр.",
+  "skinProfileNote": "Бул сенин жоопторуңа негизделген көрсөтмө, медициналык текшерүү эмес. Териңе байланыштуу тынчсыздануу болсо, дерматологго кайрыл.",
+  "skinProfileEmpty": "Тери профилиңди көрүү үчүн адегенде тери тестине жооп бер.",
+  "skinProfileRetake": "Тестти кайра тапшыруу"
 }

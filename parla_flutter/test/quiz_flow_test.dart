@@ -82,6 +82,7 @@ Future<void> _answerCore(WidgetTester tester) async {
   await _answer(tester, ['Fine lines']); // concerns
   await _answer(tester, ['No']); // marks
   await _answer(tester, ['Rarely burns, tans easily']); // sun reaction
+  await _answer(tester, ['Green (warm)']); // undertone
   await _answer(tester, ['Less than an hour']); // sun
   await _answer(tester, ['No']); // makeup and SPF
   await _answer(tester, ['Standard: 4–5 steps']); // routine level
@@ -108,6 +109,19 @@ void main() {
 
     await _answer(tester, ['None of these']);
     expect(find.text('Your routine is ready'), findsOneWidget);
+    // The skin profile tells the skin type and the undertone.
+    expect(
+      find.byKey(const ValueKey('skin-profile'), skipOffstage: false),
+      findsOneWidget,
+    );
+    expect(
+      find.textContaining('Normal skin.', skipOffstage: false),
+      findsOneWidget,
+    );
+    expect(
+      find.textContaining('Warm undertone.', skipOffstage: false),
+      findsOneWidget,
+    );
 
     final sent = api.savedQuizAnswers.single;
     expect(sent.chosen.keys, isNot(contains('pregnancy')));
@@ -139,6 +153,12 @@ void main() {
     expect(sent.of('allergies'), ['lanolin']);
     expect(find.text('Your routine is ready'), findsOneWidget);
     // The lanolin rule explains itself (draft texts from the sheet).
+    // Below the skin profile: scroll down to it.
+    await tester.scrollUntilVisible(
+      find.textContaining('Lanolin is flagged'),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.textContaining('Lanolin is flagged'), findsOneWidget);
 
     await _tap(tester, find.text('Show my routine'));

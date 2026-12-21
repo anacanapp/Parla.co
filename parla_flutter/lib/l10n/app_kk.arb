@@ -752,5 +752,16 @@
   "aiShort": "AI",
   "coachUseMine": "AI жоспарымды қолдану",
   "coachMyPlan": "AI жоспарым",
-  "sportReadyPlan": "Дайын жоспар"
+  "sportReadyPlan": "Дайын жоспар",
+  "skinProfileTitle": "Тері профилің",
+  "skinProfileSkinType": "Тері түрі",
+  "skinProfileUndertone": "Астыңғы реңк (болжам)",
+  "skinProfileSensitivity": "Сезімталдық",
+  "skinProfileSun": "Күн",
+  "skinProfileTextures": "Саған лайық текстуралар",
+  "skinProfileIngredients": "Іздеуге болатын құрамдас бөліктер",
+  "skinProfileIngredientsNote": "Бұл жалпы мысалдар. Жаңа өнімді алдымен кішкене аймақта сынап көр.",
+  "skinProfileNote": "Бұл сенің жауаптарыңа негізделген нұсқаулық, медициналық тексеру емес. Теріңе қатысты алаңдаушылық болса, дерматологқа жүгін.",
+  "skinProfileEmpty": "Тері профилін көру үшін алдымен тері сауалнамасына жауап бер.",
+  "skinProfileRetake": "Тестті қайта өту"
 }
