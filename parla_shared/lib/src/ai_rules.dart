@@ -17,6 +17,9 @@ library;
 import 'dart:convert';
 
 import 'sport_rules.dart';
+import 'texts/exercise_draft_texts.dart';
+import 'texts/exercise_sheet_texts.dart';
+import 'texts/translations.dart';
 
 /// Common limits.
 abstract final class AiRules {
@@ -44,9 +47,28 @@ abstract final class AiText {
   /// diagnosis or promise to treat or cure; no scores).
   static final _banned = RegExp(
     r'zərərl|zararl|harmful|вредн|müalicə ed|tedavi ed|treats?\b|cures?\b|'
-    r'лечит|вылеч|diaqnoz|teşhis|diagnos|диагноз|\bscore|bal ver|балл',
+    r'лечит|вылеч|diaqnoz|teşhis|diagnos|диагноз|\bscore|bal ver|балл|'
+    // Health claims (no medical claims): heart, immunity, metabolism.
+    r'ürək-damar|ürək sağlam|kardiovaskulyar|cardiovascular|heart health|'
+    r'сердечно-сосуд|здоровье сердца|immunitet|иммунитет|immune|'
+    r'metabolizm|метаболизм|metabolism',
     caseSensitive: false,
   );
+
+  /// Lower-case words joined by `_`: how exercise ids look.
+  static final _idLike = RegExp(r'\b[a-z][a-z0-9]*(?:_[a-z0-9]+)+\b');
+
+  /// [text] with every exercise id written as its name ([nameOf]), or
+  /// `null` when an id-like word has no name (the note is then dropped).
+  static String? withNames(String text, String? Function(String id) nameOf) {
+    var unknown = false;
+    final named = text.replaceAllMapped(_idLike, (m) {
+      final name = nameOf(m[0]!);
+      if (name == null || name.isEmpty) unknown = true;
+      return name ?? m[0]!;
+    });
+    return unknown ? null : named;
+  }
 
   /// [text] trimmed and shortened to [max] characters, or `null` when it
   /// is empty, not a string or holds a banned word.
@@ -62,6 +84,15 @@ abstract final class AiText {
     if (list is! List) return const [];
     return [for (final v in list) ?clean(v, max: max)].take(count).toList();
   }
+}
+
+/// The name of exercise [id] in [language] from the shared texts, or
+/// `null` for an unknown id.
+String? exerciseNameOf(String id, String language) {
+  final sheet = exerciseSheetTexts[id];
+  if (sheet != null) return pickTriple(sheet[0], language);
+  return (exerciseDraftTexts[language] ?? exerciseDraftTexts['az']!)[id]?[0] ??
+      exerciseDraftTexts['az']![id]?[0];
 }
 
 /// Extra coach questions on top of the fitness answers.
@@ -363,7 +394,10 @@ class CoachPlan {
     return CoachPlan(
       start: start,
       weeks: parsed,
-      notes: AiText.cleanList(raw['notes'], count: 4),
+      notes: [
+        for (final note in AiText.cleanList(raw['notes'], count: 4))
+          ?AiText.withNames(note, (id) => exerciseNameOf(id, language)),
+      ],
       language: language,
     );
   }
