@@ -2756,4 +2756,29 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get skinProfileRetake => 'ტესტის ხელახლა გავლა';
+
+  @override
+  String get authContinueGoogle => 'გაგრძელება Google-ით';
+
+  @override
+  String get authContinueApple => 'გაგრძელება Apple-ით';
+
+  @override
+  String get authOrEmail => 'ან ელფოსტით';
+
+  @override
+  String get error_auth_social_unavailable =>
+      'შესვლის ეს გზა ჯერ არ მუშაობს. შედი ელფოსტით.';
+
+  @override
+  String get error_auth_social_email_unverified =>
+      'ამ ანგარიშის ელფოსტა დადასტურებული არ არის. აირჩიე სხვა ანგარიში ან შედი ელფოსტით.';
+
+  @override
+  String get error_auth_staff_use_password =>
+      'გუნდის წევრები შედიან მხოლოდ ელფოსტითა და პაროლით.';
+
+  @override
+  String get error_auth_blocked =>
+      'ამ ანგარიშით შესვლა დაბლოკილია. მიწერე მხარდაჭერას.';
 }

@@ -2750,4 +2750,29 @@ class AppLocalizationsKk extends AppLocalizations {
 
   @override
   String get skinProfileRetake => 'Тестті қайта өту';
+
+  @override
+  String get authContinueGoogle => 'Google арқылы жалғастыру';
+
+  @override
+  String get authContinueApple => 'Apple арқылы жалғастыру';
+
+  @override
+  String get authOrEmail => 'немесе email арқылы';
+
+  @override
+  String get error_auth_social_unavailable =>
+      'Бұл кіру тәсілі әлі жұмыс істемейді. Email арқылы кір.';
+
+  @override
+  String get error_auth_social_email_unverified =>
+      'Бұл аккаунттың email-і расталмаған. Басқа аккаунт таңда немесе email арқылы кір.';
+
+  @override
+  String get error_auth_staff_use_password =>
+      'Команда мүшелері тек email мен құпиясөз арқылы кіреді.';
+
+  @override
+  String get error_auth_blocked =>
+      'Бұл аккаунтқа кіру жабылған. Қолдау қызметіне жаз.';
 }

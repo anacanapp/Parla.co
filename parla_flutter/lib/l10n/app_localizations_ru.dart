@@ -2780,4 +2780,29 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get skinProfileRetake => 'Пройти тест заново';
+
+  @override
+  String get authContinueGoogle => 'Продолжить с Google';
+
+  @override
+  String get authContinueApple => 'Продолжить с Apple';
+
+  @override
+  String get authOrEmail => 'или по email';
+
+  @override
+  String get error_auth_social_unavailable =>
+      'Этот способ входа пока не работает. Войди по email.';
+
+  @override
+  String get error_auth_social_email_unverified =>
+      'Email этого аккаунта не подтверждён. Выбери другой аккаунт или войди по email.';
+
+  @override
+  String get error_auth_staff_use_password =>
+      'Участники команды входят только по email и паролю.';
+
+  @override
+  String get error_auth_blocked =>
+      'Вход в этот аккаунт закрыт. Напиши в поддержку.';
 }

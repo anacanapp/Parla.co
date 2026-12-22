@@ -76,6 +76,18 @@ wrong attempts, sign-in with that email is paused for a few minutes to protect
 the account. The sign-in session and the tokens that renew it are kept on the
 server; short-lived access tokens expire on their own.
 
+**Sign-in with Google or Apple (optional).** Instead of email and
+password you can sign in with your Google or Apple account. Google or Apple
+then confirms your address, and we keep only your account identifier at that
+service and your email address (with Apple's "Hide My Email", the relay
+address Apple gives us). We do not keep your name or profile photo: we never
+ask Apple for them, and if Google includes them in the sign-in token they are
+ignored. If you already have an account with the same confirmed email, the
+sign-in is linked to it. For Apple sign-in, the Apple token needed to end the
+link is kept on the server; when you delete your account, Parla's access to
+your Apple ID is also revoked at Apple. Google and Apple act independently
+under their own privacy policies for this sign-in.
+
 ### 4.3. Consent records
 
 Each consent decision (given or withdrawn) is stored as a separate record:
@@ -445,6 +457,8 @@ action is recorded in the audit log with ids only.
 
 **Not processors:**
 
+- **Google and Apple (sign-in):** if you sign in with them, they handle
+  the sign-in under their own rules; we only receive what section 4.2 lists.
 - **Cloudflare** only answers the domain name (DNS) and does not see the
   traffic.
 - **Open Beauty Facts** receives only the search text from our server;

@@ -2753,4 +2753,29 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get skinProfileRetake => 'Testi täzeden geç';
+
+  @override
+  String get authContinueGoogle => 'Google bilen dowam et';
+
+  @override
+  String get authContinueApple => 'Apple bilen dowam et';
+
+  @override
+  String get authOrEmail => 'ýa-da e-poçta bilen';
+
+  @override
+  String get error_auth_social_unavailable =>
+      'Bu giriş usuly entek işlänok. E-poçta bilen gir.';
+
+  @override
+  String get error_auth_social_email_unverified =>
+      'Bu hasabyň e-poçtasy tassyklanmadyk. Başga hasap saýla ýa-da e-poçta bilen gir.';
+
+  @override
+  String get error_auth_staff_use_password =>
+      'Topar agzalary diňe e-poçta we parol bilen girýär.';
+
+  @override
+  String get error_auth_blocked =>
+      'Bu hasaba giriş ýapyldy. Goldaw gullugyna ýaz.';
 }

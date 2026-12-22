@@ -2,6 +2,7 @@ import 'package:serverpod/serverpod.dart';
 import 'package:serverpod_auth_idp_server/core.dart';
 
 import '../audit/audit.dart';
+import '../auth/social_sign_in.dart';
 import '../generated/protocol.dart';
 import '../health/health_store.dart';
 import '../stats/activity.dart';
@@ -14,7 +15,8 @@ import 'pseudonym.dart';
 /// In one transaction: health data, own routines, care list, sport and
 /// nutrition documents and their key (crypto-shredding), quiz answers,
 /// profile, today's activity marks and the sign-in account with its
-/// sessions and tokens are deleted. Consent records and audit rows are kept
+/// sessions and tokens (and its Google or Apple link; Apple's access is
+/// revoked first) are deleted. Consent records and audit rows are kept
 /// as proof, and Shop orders for accounting, but the user's id in them is
 /// replaced by a pseudonym.
 Future<UuidValue> eraseAccount(
@@ -23,6 +25,8 @@ Future<UuidValue> eraseAccount(
   UuidValue? staffActorId,
 }) async {
   final pseudonym = await pseudonymFor(session, userId);
+  // Sign in with Apple: Apple is told before the account row goes.
+  await SocialSignIn.current.revokeApple(session, userId);
 
   await session.db.transaction((transaction) async {
     await HealthStore.of(

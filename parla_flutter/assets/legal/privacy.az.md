@@ -73,6 +73,19 @@ həmin e-poçtla giriş bir neçə dəqiqəlik dayandırılır. Giriş sessiyas�
 yeniləmək üçün tokenlər serverdə saxlanılır; qısamüddətli giriş tokenlərinin
 müddəti öz-özünə bitir.
 
+**Google və ya Apple ilə giriş (könüllü).** E-poçt və parol əvəzinə
+Google və ya Apple hesabınızla da daxil ola bilərsiniz. Bu zaman Google və ya
+Apple ünvanınızın təsdiqləndiyini bildirir və biz yalnız həmin xidmətdəki
+hesab identifikatorunuzu və e-poçt ünvanınızı saxlayırıq (Apple-da
+"E-poçtumu gizlət" seçsəniz, Apple-ın verdiyi əvəzedici ünvanı). Adınızı və
+profil şəklinizi saxlamırıq: Apple-dan onları ümumiyyətlə istəmirik, Google
+onları giriş tokenində göndərsə belə, nəzərə alınmır. Eyni təsdiqlənmiş
+e-poçtla artıq hesabınız varsa, giriş həmin hesaba bağlanır. Apple ilə
+girişdə Apple ilə əlaqəni kəsmək üçün lazım olan Apple tokeni serverdə
+saxlanılır;
+hesabınızı silərkən Parla-nın Apple ID-nizə çıxışı Apple-da da ləğv edilir.
+Google və Apple bu girişdə öz məxfilik siyasətləri ilə müstəqil işləyir.
+
 ### 4.3. Razılıq qeydləri
 
 Hər razılıq qərarınız (verilməsi və ya geri götürülməsi) ayrıca qeyd kimi
@@ -447,6 +460,8 @@ identifikatorlarla yazılır.
 
 **Emalçı olmayanlar:**
 
+- **Google və Apple (giriş)** ilə daxil olsanız, onlar girişi öz
+  qaydaları ilə həyata keçirir; biz yalnız 4.2-də yazılanları alırıq.
 - **Cloudflare** yalnız domen adını (DNS) cavablandırır, trafiki görmür.
 - **Open Beauty Facts** yalnız serverimizdən axtarış mətnini alır; sizin
   haqqınızda heç nə almır.

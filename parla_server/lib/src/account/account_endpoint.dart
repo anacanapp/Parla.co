@@ -33,6 +33,14 @@ class AccountEndpoint extends Endpoint {
       session,
       where: (t) => t.authUserId.equals(userId),
     );
+    final google = await GoogleAccount.db.find(
+      session,
+      where: (t) => t.authUserId.equals(userId),
+    );
+    final apple = await AppleAccount.db.find(
+      session,
+      where: (t) => t.authUserId.equals(userId),
+    );
     final consents = await ConsentRecord.db.find(
       session,
       where: (t) => t.authUserId.equals(userId),
@@ -70,6 +78,9 @@ class AccountEndpoint extends Endpoint {
       'account': {
         'id': userId.toString(),
         'emails': [for (final e in emails) e.email],
+        // Google and Apple sign-in: only the address is kept.
+        'googleSignIn': [for (final g in google) g.email],
+        'appleSignIn': [for (final a in apple) ?a.email],
       },
       'profile': profile == null
           ? null

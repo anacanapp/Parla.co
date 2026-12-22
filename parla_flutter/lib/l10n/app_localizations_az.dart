@@ -2748,4 +2748,29 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get skinProfileRetake => 'Testi yenidən keç';
+
+  @override
+  String get authContinueGoogle => 'Google ilə davam et';
+
+  @override
+  String get authContinueApple => 'Apple ilə davam et';
+
+  @override
+  String get authOrEmail => 'və ya e-poçtla';
+
+  @override
+  String get error_auth_social_unavailable =>
+      'Bu giriş üsulu hələ işləmir. E-poçtla daxil ol.';
+
+  @override
+  String get error_auth_social_email_unverified =>
+      'Bu hesabın e-poçtu təsdiqlənməyib. Başqa hesab seç və ya e-poçtla daxil ol.';
+
+  @override
+  String get error_auth_staff_use_password =>
+      'Komanda üzvləri yalnız e-poçt və parolla daxil olur.';
+
+  @override
+  String get error_auth_blocked =>
+      'Bu hesabla giriş bağlanıb. Dəstək xidmətinə yaz.';
 }

@@ -11,6 +11,10 @@
 #     FIREBASE_SENDER_ID, FIREBASE_ANDROID_APP_ID, FIREBASE_IOS_APP_ID
 #     (Firebase app settings; not secret, but kept out of the repository).
 #     Without them the build has no push.
+#     Google and Apple sign-in (docs/SOCIAL_SIGN_IN.md):
+#     GOOGLE_SERVER_CLIENT_ID (the web OAuth client), GOOGLE_IOS_CLIENT_ID,
+#     and APPLE_SIGN_IN=true once the app id has the capability. Client ids
+#     are not secret; without them the buttons are hidden.
 #   - "google_play": GCLOUD_SERVICE_ACCOUNT_CREDENTIALS (secure)
 #   - "app_store": APP_STORE_CONNECT_ISSUER_ID, APP_STORE_CONNECT_KEY_IDENTIFIER,
 #     APP_STORE_CONNECT_PRIVATE_KEY (secure), CERTIFICATE_PRIVATE_KEY (secure)
@@ -57,7 +61,10 @@ workflows:
             --dart-define=FIREBASE_PROJECT_ID="${FIREBASE_PROJECT_ID:-}" \
             --dart-define=FIREBASE_SENDER_ID="${FIREBASE_SENDER_ID:-}" \
             --dart-define=FIREBASE_ANDROID_APP_ID="${FIREBASE_ANDROID_APP_ID:-}" \
-            --dart-define=FIREBASE_IOS_APP_ID="${FIREBASE_IOS_APP_ID:-}"
+            --dart-define=FIREBASE_IOS_APP_ID="${FIREBASE_IOS_APP_ID:-}" \
+            --dart-define=GOOGLE_SERVER_CLIENT_ID="${GOOGLE_SERVER_CLIENT_ID:-}" \
+            --dart-define=GOOGLE_IOS_CLIENT_ID="${GOOGLE_IOS_CLIENT_ID:-}" \
+            --dart-define=APPLE_SIGN_IN="${APPLE_SIGN_IN:-false}"
     artifacts:
       - parla_flutter/build/app/outputs/flutter-apk/*.apk
       - parla_flutter/build/**/outputs/**/mapping.txt
@@ -88,7 +95,10 @@ workflows:
             --dart-define=FIREBASE_PROJECT_ID="${FIREBASE_PROJECT_ID:-}" \
             --dart-define=FIREBASE_SENDER_ID="${FIREBASE_SENDER_ID:-}" \
             --dart-define=FIREBASE_ANDROID_APP_ID="${FIREBASE_ANDROID_APP_ID:-}" \
-            --dart-define=FIREBASE_IOS_APP_ID="${FIREBASE_IOS_APP_ID:-}"
+            --dart-define=FIREBASE_IOS_APP_ID="${FIREBASE_IOS_APP_ID:-}" \
+            --dart-define=GOOGLE_SERVER_CLIENT_ID="${GOOGLE_SERVER_CLIENT_ID:-}" \
+            --dart-define=GOOGLE_IOS_CLIENT_ID="${GOOGLE_IOS_CLIENT_ID:-}" \
+            --dart-define=APPLE_SIGN_IN="${APPLE_SIGN_IN:-false}"
     artifacts:
       - parla_flutter/build/**/outputs/**/*.aab
       - parla_flutter/build/**/outputs/**/mapping.txt
@@ -149,6 +159,9 @@ workflows:
             --dart-define=FIREBASE_SENDER_ID="${FIREBASE_SENDER_ID:-}" \
             --dart-define=FIREBASE_ANDROID_APP_ID="${FIREBASE_ANDROID_APP_ID:-}" \
             --dart-define=FIREBASE_IOS_APP_ID="${FIREBASE_IOS_APP_ID:-}" \
+            --dart-define=GOOGLE_SERVER_CLIENT_ID="${GOOGLE_SERVER_CLIENT_ID:-}" \
+            --dart-define=GOOGLE_IOS_CLIENT_ID="${GOOGLE_IOS_CLIENT_ID:-}" \
+            --dart-define=APPLE_SIGN_IN="${APPLE_SIGN_IN:-false}" \
             --export-options-plist=/Users/builder/export_options.plist
     artifacts:
       - parla_flutter/build/ios/ipa/*.ipa

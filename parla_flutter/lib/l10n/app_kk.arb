@@ -810,5 +810,12 @@
   "skinProfileIngredientsNote": "Бұл жалпы мысалдар. Жаңа өнімді алдымен кішкене аймақта сынап көр.",
   "skinProfileNote": "Бұл сенің жауаптарыңа негізделген нұсқаулық, медициналық тексеру емес. Теріңе қатысты алаңдаушылық болса, дерматологқа жүгін.",
   "skinProfileEmpty": "Тері профилін көру үшін алдымен тері сауалнамасына жауап бер.",
-  "skinProfileRetake": "Тестті қайта өту"
+  "skinProfileRetake": "Тестті қайта өту",
+  "authContinueGoogle": "Google арқылы жалғастыру",
+  "authContinueApple": "Apple арқылы жалғастыру",
+  "authOrEmail": "немесе email арқылы",
+  "error_auth_social_unavailable": "Бұл кіру тәсілі әлі жұмыс істемейді. Email арқылы кір.",
+  "error_auth_social_email_unverified": "Бұл аккаунттың email-і расталмаған. Басқа аккаунт таңда немесе email арқылы кір.",
+  "error_auth_staff_use_password": "Команда мүшелері тек email мен құпиясөз арқылы кіреді.",
+  "error_auth_blocked": "Бұл аккаунтқа кіру жабылған. Қолдау қызметіне жаз."
 }

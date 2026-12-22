@@ -2760,4 +2760,29 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get skinProfileRetake => 'Testni qayta topshirish';
+
+  @override
+  String get authContinueGoogle => 'Google orqali davom etish';
+
+  @override
+  String get authContinueApple => 'Apple orqali davom etish';
+
+  @override
+  String get authOrEmail => 'yoki email orqali';
+
+  @override
+  String get error_auth_social_unavailable =>
+      'Bu kirish usuli hali ishlamaydi. Email orqali kir.';
+
+  @override
+  String get error_auth_social_email_unverified =>
+      'Bu hisobning emaili tasdiqlanmagan. Boshqa hisobni tanla yoki email orqali kir.';
+
+  @override
+  String get error_auth_staff_use_password =>
+      'Jamoa a’zolari faqat email va parol bilan kiradi.';
+
+  @override
+  String get error_auth_blocked =>
+      'Bu hisobga kirish yopilgan. Qo‘llab-quvvatlash xizmatiga yoz.';
 }

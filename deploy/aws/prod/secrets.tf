@@ -92,3 +92,26 @@ resource "aws_secretsmanager_secret_version" "partner_feed_placeholder" {
     ignore_changes = [secret_string]
   }
 }
+
+# Google and Apple sign-in (owner 2026-12-22): one JSON value with the
+# Google web OAuth client and the Sign in with Apple key (see
+# parla_server/lib/src/auth/social_sign_in.dart). Created with the
+# placeholder "unset", which the server treats as "both off", so the task
+# always starts; deploy/aws/put-prod-sign-in-secret.sh stores the real value
+# once, so the client secret and the .p8 key never pass through Terraform,
+# its state or chat.
+resource "aws_secretsmanager_secret" "sign_in" {
+  name                    = "${var.name}/sign-in"
+  description             = "Google and Apple sign-in settings (SERVERPOD_PASSWORD_socialSignIn)"
+  kms_key_id              = aws_kms_key.main.arn
+  recovery_window_in_days = 7
+}
+
+resource "aws_secretsmanager_secret_version" "sign_in_placeholder" {
+  secret_id     = aws_secretsmanager_secret.sign_in.id
+  secret_string = "unset"
+
+  lifecycle {
+    ignore_changes = [secret_string]
+  }
+}

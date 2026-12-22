@@ -45,6 +45,7 @@ data "aws_iam_policy_document" "execution_secrets" {
       aws_secretsmanager_secret.epoint.arn,
       aws_secretsmanager_secret.ai.arn,
       aws_secretsmanager_secret.partner_feed.arn,
+      aws_secretsmanager_secret.sign_in.arn,
       aws_db_instance.main.master_user_secret[0].secret_arn,
     ]
   }
@@ -98,6 +99,11 @@ locals {
       name      = "SERVERPOD_PASSWORD_partnerFeedTrendyol"
       valueFrom = aws_secretsmanager_secret_version.partner_feed_placeholder.arn
     }] : [],
+    # Always passed: "unset" keeps Google and Apple sign-in off.
+    [{
+      name      = "SERVERPOD_PASSWORD_socialSignIn"
+      valueFrom = aws_secretsmanager_secret_version.sign_in_placeholder.arn
+    }],
   )
 }
 

@@ -2,10 +2,12 @@ import 'dart:io';
 
 import 'package:serverpod_auth_idp_server/core.dart';
 import 'package:parla_shared/parla_shared.dart';
+import 'package:serverpod_auth_idp_server/providers/apple.dart';
 import 'package:serverpod_auth_idp_server/providers/email.dart';
 
 import 'src/account/retention.dart';
 import 'src/audit/append_only.dart';
+import 'src/auth/social_sign_in.dart';
 import 'src/auth/staff_password_reset.dart';
 import 'src/auth/verification_code_sender.dart';
 import 'src/content/content_images_task.dart';
@@ -28,6 +30,14 @@ void run(List<String> args) async {
 
   // Staging/production send through SMTP and fail fast without settings.
   final codeSender = verificationCodeSenderFor(pod.runMode, pod.getPassword);
+
+  // Google and Apple sign-in (owner 2026-12-22): on only when their
+  // settings are stored (Secrets Manager parla-prod/sign-in).
+  final social = SocialSignIn.fromPassword(
+    pod.getPassword('socialSignIn'),
+    log: stderr.writeln,
+  );
+  SocialSignIn.current = social;
 
   pod.initializeAuthServices(
     tokenManagerBuilders: [
@@ -88,8 +98,13 @@ void run(List<String> args) async {
               code: verificationCode,
             ),
       ),
+      ...social.builders,
     ],
   );
+  // Apple tells the server when a user stops using Sign in with Apple.
+  if (social.apple != null) {
+    pod.configureAppleIdpRoutes(webAuthenticationCallbackRoutePath: null);
+  }
 
   Media.instance = mediaFor(pod.runMode, Platform.environment);
   // Health data keys wrapped by AWS KMS when configured (ENC-3).

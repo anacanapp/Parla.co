@@ -810,5 +810,12 @@
   "skinProfileIngredientsNote": "Булар жалпы мисалдар. Жаңы каражатты адегенде кичинекей жерде сынап көр.",
   "skinProfileNote": "Бул сенин жоопторуңа негизделген көрсөтмө, медициналык текшерүү эмес. Териңе байланыштуу тынчсыздануу болсо, дерматологго кайрыл.",
   "skinProfileEmpty": "Тери профилиңди көрүү үчүн адегенде тери тестине жооп бер.",
-  "skinProfileRetake": "Тестти кайра тапшыруу"
+  "skinProfileRetake": "Тестти кайра тапшыруу",
+  "authContinueGoogle": "Google аркылуу улантуу",
+  "authContinueApple": "Apple аркылуу улантуу",
+  "authOrEmail": "же email аркылуу",
+  "error_auth_social_unavailable": "Бул кирүү ыкмасы азырынча иштебейт. Email аркылуу кир.",
+  "error_auth_social_email_unverified": "Бул аккаунттун email’и тастыкталган эмес. Башка аккаунт танда же email аркылуу кир.",
+  "error_auth_staff_use_password": "Команда мүчөлөрү email жана сырсөз менен гана кирет.",
+  "error_auth_blocked": "Бул аккаунтка кирүү жабылган. Колдоо кызматына жаз."
 }

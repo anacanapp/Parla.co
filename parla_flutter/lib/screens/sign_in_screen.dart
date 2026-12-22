@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:go_router/go_router.dart';
 import 'package:parla_shared/parla_shared.dart';
 
@@ -154,6 +155,19 @@ class _SignInScreenState extends State<SignInScreen> {
     }
   }
 
+  /// Google or Apple: the provider's sheet, then the same next step as an
+  /// email sign-in (a new account goes through the age gate and consent).
+  void _social(Future<void> Function() signIn) => _run(() async {
+    try {
+      await signIn();
+    } on ApiError catch (e) {
+      // Closing the provider's sheet is not an error.
+      if (e.code == 'auth.cancelled') return;
+      rethrow;
+    }
+    if (mounted) await _afterSignIn(context);
+  });
+
   Future<void> _afterSignIn(BuildContext context) async {
     final scope = ParlaScope.of(context);
     final l10n = AppLocalizations.of(context);
@@ -252,7 +266,46 @@ class _SignInScreenState extends State<SignInScreen> {
       onSubmitted: _mode == _Mode.login ? null : (_) => _primary(),
       decoration: InputDecoration(labelText: l10n.authEmail),
     );
+    final social = scope.api.socialSignIn;
+    final showSocial =
+        _step == _Step.email &&
+        _mode != _Mode.reset &&
+        (social.google || social.apple);
     final fields = <Widget>[
+      if (showSocial) ...[
+        if (social.apple)
+          _ProviderButton(
+            key: const ValueKey('auth-apple'),
+            label: l10n.authContinueApple,
+            logo: 'apple.svg',
+            dark: true,
+            onPressed: _busy ? null : () => _social(scope.api.signInWithApple),
+          ),
+        if (social.apple && social.google) const SizedBox(height: 12),
+        if (social.google)
+          _ProviderButton(
+            key: const ValueKey('auth-google'),
+            label: l10n.authContinueGoogle,
+            logo: 'google.svg',
+            dark: false,
+            onPressed: _busy ? null : () => _social(scope.api.signInWithGoogle),
+          ),
+        const SizedBox(height: 16),
+        Row(
+          children: [
+            const Expanded(child: Divider()),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              child: Text(
+                l10n.authOrEmail,
+                style: text.bodySmall?.copyWith(color: ParlaColors.muted),
+              ),
+            ),
+            const Expanded(child: Divider()),
+          ],
+        ),
+        const SizedBox(height: 16),
+      ],
       email,
       const SizedBox(height: 12),
       if (_mode == _Mode.login) ...[
@@ -353,7 +406,8 @@ class _SignInScreenState extends State<SignInScreen> {
           ),
         ),
         const SizedBox(height: 20),
-        if (_mode == _Mode.register) const _LegalNote(),
+        // A Google or Apple sign-in may create the account too.
+        if (_mode == _Mode.register || showSocial) const _LegalNote(),
       ],
     );
   }
@@ -390,6 +444,68 @@ class _LegalNote extends StatelessWidget {
           ],
         ),
       ],
+    );
+  }
+}
+
+/// "Continue with Google" / "Continue with Apple", with the provider's
+/// logo as their brand rules ask (Apple: black button, white logo).
+class _ProviderButton extends StatelessWidget {
+  const _ProviderButton({
+    super.key,
+    required this.label,
+    required this.logo,
+    required this.dark,
+    required this.onPressed,
+  });
+
+  final String label;
+  final String logo;
+  final bool dark;
+  final VoidCallback? onPressed;
+
+  @override
+  Widget build(BuildContext context) {
+    final foreground = dark ? Colors.white : Colors.black87;
+    return SizedBox(
+      height: 52,
+      child: OutlinedButton(
+        style: OutlinedButton.styleFrom(
+          backgroundColor: dark ? Colors.black : Colors.white,
+          foregroundColor: foreground,
+          side: BorderSide(color: dark ? Colors.black : Colors.black26),
+          shape: const StadiumBorder(),
+        ),
+        onPressed: onPressed,
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            ExcludeSemantics(
+              child: SvgPicture.asset(
+                'assets/images/$logo',
+                package: 'serverpod_auth_idp_flutter',
+                width: 20,
+                height: 20,
+                colorFilter: dark
+                    ? const ColorFilter.mode(Colors.white, BlendMode.srcIn)
+                    : null,
+              ),
+            ),
+            const SizedBox(width: 12),
+            Flexible(
+              child: Text(
+                label,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w500,
+                  color: foreground,
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }

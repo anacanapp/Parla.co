@@ -2773,4 +2773,29 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get skinProfileRetake => 'Take the quiz again';
+
+  @override
+  String get authContinueGoogle => 'Continue with Google';
+
+  @override
+  String get authContinueApple => 'Continue with Apple';
+
+  @override
+  String get authOrEmail => 'or with email';
+
+  @override
+  String get error_auth_social_unavailable =>
+      'This sign-in option is not available yet. Sign in with email.';
+
+  @override
+  String get error_auth_social_email_unverified =>
+      'This account’s email is not confirmed. Choose another account or sign in with email.';
+
+  @override
+  String get error_auth_staff_use_password =>
+      'Team members sign in with email and password only.';
+
+  @override
+  String get error_auth_blocked =>
+      'Sign-in to this account is blocked. Contact support.';
 }

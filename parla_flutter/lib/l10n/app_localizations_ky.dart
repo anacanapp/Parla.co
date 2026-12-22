@@ -2760,4 +2760,29 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get skinProfileRetake => 'Тестти кайра тапшыруу';
+
+  @override
+  String get authContinueGoogle => 'Google аркылуу улантуу';
+
+  @override
+  String get authContinueApple => 'Apple аркылуу улантуу';
+
+  @override
+  String get authOrEmail => 'же email аркылуу';
+
+  @override
+  String get error_auth_social_unavailable =>
+      'Бул кирүү ыкмасы азырынча иштебейт. Email аркылуу кир.';
+
+  @override
+  String get error_auth_social_email_unverified =>
+      'Бул аккаунттун email’и тастыкталган эмес. Башка аккаунт танда же email аркылуу кир.';
+
+  @override
+  String get error_auth_staff_use_password =>
+      'Команда мүчөлөрү email жана сырсөз менен гана кирет.';
+
+  @override
+  String get error_auth_blocked =>
+      'Бул аккаунтка кирүү жабылган. Колдоо кызматына жаз.';
 }

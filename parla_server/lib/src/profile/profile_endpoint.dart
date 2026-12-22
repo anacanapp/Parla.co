@@ -4,6 +4,7 @@ import 'package:serverpod_auth_idp_server/core.dart';
 
 import '../audit/audit.dart';
 import '../generated/protocol.dart';
+import '../auth/social_sign_in.dart';
 
 /// Error codes returned by [ProfileEndpoint]. The app translates them.
 abstract final class ProfileErrors {
@@ -34,11 +35,7 @@ class ProfileEndpoint extends Endpoint {
   /// email account.
   Future<String?> email(Session session) async {
     final userId = session.authenticated!.authUserId;
-    final account = await EmailAccount.db.findFirstRow(
-      session,
-      where: (t) => t.authUserId.equals(userId),
-    );
-    return account?.email;
+    return (await signInEmailsOf(session, {userId}))[userId];
   }
 
   /// Creates the profile once, after the age gate and country choice.

@@ -2749,4 +2749,29 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get skinProfileRetake => 'Testi yeniden çöz';
+
+  @override
+  String get authContinueGoogle => 'Google ile devam et';
+
+  @override
+  String get authContinueApple => 'Apple ile devam et';
+
+  @override
+  String get authOrEmail => 'veya e-postayla';
+
+  @override
+  String get error_auth_social_unavailable =>
+      'Bu giriş yöntemi henüz çalışmıyor. E-postayla giriş yap.';
+
+  @override
+  String get error_auth_social_email_unverified =>
+      'Bu hesabın e-postası doğrulanmamış. Başka bir hesap seç veya e-postayla giriş yap.';
+
+  @override
+  String get error_auth_staff_use_password =>
+      'Ekip üyeleri yalnızca e-posta ve şifreyle giriş yapar.';
+
+  @override
+  String get error_auth_blocked =>
+      'Bu hesapla giriş kapatıldı. Destek ekibine yaz.';
 }

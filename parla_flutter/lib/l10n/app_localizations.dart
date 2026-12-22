@@ -4977,6 +4977,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Take the quiz again'**
   String get skinProfileRetake;
+
+  /// No description provided for @authContinueGoogle.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue with Google'**
+  String get authContinueGoogle;
+
+  /// No description provided for @authContinueApple.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue with Apple'**
+  String get authContinueApple;
+
+  /// No description provided for @authOrEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'or with email'**
+  String get authOrEmail;
+
+  /// No description provided for @error_auth_social_unavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'This sign-in option is not available yet. Sign in with email.'**
+  String get error_auth_social_unavailable;
+
+  /// No description provided for @error_auth_social_email_unverified.
+  ///
+  /// In en, this message translates to:
+  /// **'This account’s email is not confirmed. Choose another account or sign in with email.'**
+  String get error_auth_social_email_unverified;
+
+  /// No description provided for @error_auth_staff_use_password.
+  ///
+  /// In en, this message translates to:
+  /// **'Team members sign in with email and password only.'**
+  String get error_auth_staff_use_password;
+
+  /// No description provided for @error_auth_blocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign-in to this account is blocked. Contact support.'**
+  String get error_auth_blocked;
 }
 
 class _AppLocalizationsDelegate

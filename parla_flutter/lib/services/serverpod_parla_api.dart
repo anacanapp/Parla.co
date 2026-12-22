@@ -2,10 +2,12 @@ import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
+import 'package:google_sign_in/google_sign_in.dart';
 import 'package:parla_client/parla_client.dart';
 import 'package:parla_shared/parla_shared.dart';
 import 'package:serverpod_auth_idp_client/serverpod_auth_idp_client.dart';
 import 'package:serverpod_auth_idp_flutter/serverpod_auth_idp_flutter.dart';
+import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 
 import 'parla_api.dart';
 
@@ -268,6 +270,88 @@ class ServerpodParlaApi implements ParlaApi {
     }
   }
 
+  /// Google's OAuth client ids (not secrets), set at build time:
+  /// `GOOGLE_SERVER_CLIENT_ID` is the web client the server checks tokens
+  /// against; iPhone also needs its own `GOOGLE_IOS_CLIENT_ID`.
+  static const _googleServerClientId = String.fromEnvironment(
+    'GOOGLE_SERVER_CLIENT_ID',
+  );
+  static const _googleIosClientId = String.fromEnvironment(
+    'GOOGLE_IOS_CLIENT_ID',
+  );
+
+  /// `APPLE_SIGN_IN=true` once the app id has the Sign in with Apple
+  /// capability.
+  static const _appleSignIn = bool.fromEnvironment('APPLE_SIGN_IN');
+
+  static bool get _isIos =>
+      !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
+
+  @override
+  ({bool google, bool apple}) get socialSignIn => (
+    google:
+        !kIsWeb &&
+        _googleServerClientId.isNotEmpty &&
+        (defaultTargetPlatform == TargetPlatform.android ||
+            (_isIos && _googleIosClientId.isNotEmpty)),
+    apple: _isIos && _appleSignIn,
+  );
+
+  @override
+  Future<void> signInWithGoogle() => _auth(() async {
+    if (!socialSignIn.google) throw const ApiError('auth.social_unavailable');
+    // Also signs out of Google when the user signs out of Parla.
+    await _client.auth.initializeGoogleSignIn(
+      clientId: _isIos ? _googleIosClientId : null,
+      serverClientId: _googleServerClientId,
+    );
+    final String? idToken;
+    try {
+      final account = await GoogleSignIn.instance.authenticate();
+      idToken = account.authentication.idToken;
+    } on GoogleSignInException catch (e) {
+      throw ApiError(
+        e.code == GoogleSignInExceptionCode.canceled ||
+                e.code == GoogleSignInExceptionCode.interrupted
+            ? 'auth.cancelled'
+            : 'auth.failed',
+      );
+    }
+    if (idToken == null) throw const ApiError('auth.failed');
+    // The ID token only: the access token would add the name and photo.
+    final success = await _client.googleIdp.login(
+      idToken: idToken,
+      accessToken: null,
+    );
+    await _client.auth.updateSignedInUser(success);
+  });
+
+  @override
+  Future<void> signInWithApple() => _auth(() async {
+    if (!socialSignIn.apple) throw const ApiError('auth.social_unavailable');
+    final AuthorizationCredentialAppleID credential;
+    try {
+      // The email only; Apple's name scope is never asked for.
+      credential = await SignInWithApple.getAppleIDCredential(
+        scopes: [AppleIDAuthorizationScopes.email],
+      );
+    } on SignInWithAppleAuthorizationException catch (e) {
+      throw ApiError(
+        e.code == AuthorizationErrorCode.canceled
+            ? 'auth.cancelled'
+            : 'auth.failed',
+      );
+    }
+    final identityToken = credential.identityToken;
+    if (identityToken == null) throw const ApiError('auth.failed');
+    final success = await _client.appleIdp.login(
+      identityToken: identityToken,
+      authorizationCode: credential.authorizationCode,
+      isNativeApplePlatformSignIn: true,
+    );
+    await _client.auth.updateSignedInUser(success);
+  });
+
   @override
   Future<void> signInWithPassword(String email, String password) =>
       _auth(() async {
@@ -344,6 +428,10 @@ class ServerpodParlaApi implements ParlaApi {
       throw ApiError(_requestError(e.reason.name));
     } on ApiError {
       rethrow;
+    } on ParlaException catch (e) {
+      throw ApiError(e.code);
+    } on AuthUserBlockedException {
+      throw const ApiError('auth.blocked');
     } on Object {
       throw const ApiError('auth.failed');
     }

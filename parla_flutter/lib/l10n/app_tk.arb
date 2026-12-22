@@ -810,5 +810,12 @@
   "skinProfileIngredientsNote": "Bular umumy mysallar. Täze önümi ilki kiçijik ýerde synap gör.",
   "skinProfileNote": "Bu seniň jogaplaryňa esaslanýan gollanma, lukmançylyk barlagy däl. Deriň barada aladaň bar bolsa, dermatologa ýüz tut.",
   "skinProfileEmpty": "Deri profiliňi görmek üçin ilki deri testine jogap ber.",
-  "skinProfileRetake": "Testi täzeden geç"
+  "skinProfileRetake": "Testi täzeden geç",
+  "authContinueGoogle": "Google bilen dowam et",
+  "authContinueApple": "Apple bilen dowam et",
+  "authOrEmail": "ýa-da e-poçta bilen",
+  "error_auth_social_unavailable": "Bu giriş usuly entek işlänok. E-poçta bilen gir.",
+  "error_auth_social_email_unverified": "Bu hasabyň e-poçtasy tassyklanmadyk. Başga hasap saýla ýa-da e-poçta bilen gir.",
+  "error_auth_staff_use_password": "Topar agzalary diňe e-poçta we parol bilen girýär.",
+  "error_auth_blocked": "Bu hasaba giriş ýapyldy. Goldaw gullugyna ýaz."
 }

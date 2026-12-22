@@ -232,6 +232,10 @@ String errorMessage(AppLocalizations l10n, Object error) {
     'auth.code_invalid' => l10n.error_auth_code_invalid,
     'auth.password_weak' => l10n.error_auth_password_weak,
     'auth.failed' => l10n.signInFailed,
+    'auth.social_unavailable' => l10n.error_auth_social_unavailable,
+    'auth.social_email_unverified' => l10n.error_auth_social_email_unverified,
+    'auth.staff_use_password' => l10n.error_auth_staff_use_password,
+    'auth.blocked' => l10n.error_auth_blocked,
     _ => l10n.errorGeneric,
   };
 }
