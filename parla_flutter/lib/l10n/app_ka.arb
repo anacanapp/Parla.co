@@ -752,5 +752,16 @@
   "aiShort": "AI",
   "coachUseMine": "ჩემი AI გეგმის გამოყენება",
   "coachMyPlan": "ჩემი AI გეგმა",
-  "sportReadyPlan": "მზა გეგმა"
+  "sportReadyPlan": "მზა გეგმა",
+  "skinProfileTitle": "შენი კანის პროფილი",
+  "skinProfileSkinType": "კანის ტიპი",
+  "skinProfileUndertone": "ქვეტონი (სავარაუდო)",
+  "skinProfileSensitivity": "მგრძნობელობა",
+  "skinProfileSun": "მზე",
+  "skinProfileTextures": "შენთვის შესაფერისი ტექსტურები",
+  "skinProfileIngredients": "ინგრედიენტები, რომლებიც შეგიძლია მოძებნო",
+  "skinProfileIngredientsNote": "ეს ზოგადი მაგალითებია. ახალი საშუალება ჯერ კანის პატარა უბანზე გამოსცადე.",
+  "skinProfileNote": "ეს შენს პასუხებზე დაფუძნებული გზამკვლევია და არა სამედიცინო გასინჯვა. თუ კანთან დაკავშირებით რამე გაწუხებს, მიმართე დერმატოლოგს.",
+  "skinProfileEmpty": "კანის პროფილის სანახავად ჯერ კანის ტესტს უპასუხე.",
+  "skinProfileRetake": "ტესტის ხელახლა გავლა"
 }

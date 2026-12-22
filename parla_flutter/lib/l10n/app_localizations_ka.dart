@@ -2568,4 +2568,41 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get sportReadyPlan => 'მზა გეგმა';
+
+  @override
+  String get skinProfileTitle => 'შენი კანის პროფილი';
+
+  @override
+  String get skinProfileSkinType => 'კანის ტიპი';
+
+  @override
+  String get skinProfileUndertone => 'ქვეტონი (სავარაუდო)';
+
+  @override
+  String get skinProfileSensitivity => 'მგრძნობელობა';
+
+  @override
+  String get skinProfileSun => 'მზე';
+
+  @override
+  String get skinProfileTextures => 'შენთვის შესაფერისი ტექსტურები';
+
+  @override
+  String get skinProfileIngredients =>
+      'ინგრედიენტები, რომლებიც შეგიძლია მოძებნო';
+
+  @override
+  String get skinProfileIngredientsNote =>
+      'ეს ზოგადი მაგალითებია. ახალი საშუალება ჯერ კანის პატარა უბანზე გამოსცადე.';
+
+  @override
+  String get skinProfileNote =>
+      'ეს შენს პასუხებზე დაფუძნებული გზამკვლევია და არა სამედიცინო გასინჯვა. თუ კანთან დაკავშირებით რამე გაწუხებს, მიმართე დერმატოლოგს.';
+
+  @override
+  String get skinProfileEmpty =>
+      'კანის პროფილის სანახავად ჯერ კანის ტესტს უპასუხე.';
+
+  @override
+  String get skinProfileRetake => 'ტესტის ხელახლა გავლა';
 }

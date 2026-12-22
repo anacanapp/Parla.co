@@ -2562,4 +2562,40 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get sportReadyPlan => 'Hazır plan';
+
+  @override
+  String get skinProfileTitle => 'Dəri profilin';
+
+  @override
+  String get skinProfileSkinType => 'Dəri tipi';
+
+  @override
+  String get skinProfileUndertone => 'Alt ton (ehtimal)';
+
+  @override
+  String get skinProfileSensitivity => 'Həssaslıq';
+
+  @override
+  String get skinProfileSun => 'Günəş';
+
+  @override
+  String get skinProfileTextures => 'Sənə uyğun teksturalar';
+
+  @override
+  String get skinProfileIngredients => 'Axtara biləcəyin tərkiblər';
+
+  @override
+  String get skinProfileIngredientsNote =>
+      'Bunlar ümumi nümunələrdir. Yeni məhsulu əvvəlcə kiçik sahədə sına.';
+
+  @override
+  String get skinProfileNote =>
+      'Bu, cavablarına əsaslanan bələdçidir, tibbi müayinə deyil. Dərinlə bağlı narahatlığın varsa, dermatoloqa müraciət et.';
+
+  @override
+  String get skinProfileEmpty =>
+      'Dəri profilin üçün əvvəlcə dəri testinə cavab ver.';
+
+  @override
+  String get skinProfileRetake => 'Testi yenidən keç';
 }

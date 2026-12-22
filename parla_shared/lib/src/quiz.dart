@@ -101,15 +101,18 @@ class QuizQuestion {
 }
 
 /// Version of the question set; stored with answers.
-const quizContentVersion = 'quiz-2026-12-derm1';
+const quizContentVersion = 'quiz-2026-12-tone1';
 
-/// Questions added in [quizContentVersion]: people who took the quiz
-/// before are offered just these (Home card).
-const quizQuestionsAddedInDerm1 = {
+/// Questions added since the first question set: people who took the quiz
+/// before are offered just the ones they have not answered (Home card).
+/// `undertone` came with `quiz-2026-12-tone1`, the others with
+/// `quiz-2026-12-derm1`.
+const quizQuestionsAddedLater = {
   'flushing',
   'marks_tendency',
   'sun_reaction',
   'diagnosed_conditions',
+  'undertone',
 };
 
 /// The text in az, ru and en, plus its translations into the other
@@ -342,6 +345,39 @@ final List<QuizQuestion> quizQuestions = [
           "Almost never burns",
         ),
       ),
+    ],
+  ),
+  QuizQuestion(
+    id: 'undertone',
+    section: QuizSection.skin,
+    text: _t(
+      "Gün işığında biləyinin içindəki damarlar hansı rəngdə görünür?",
+      "Какого цвета вены на внутренней стороне запястья при дневном свете?",
+      "In daylight, what colour do the veins on the inside of your wrist look?",
+    ),
+    why: _t(
+      "Dəri profilində alt tonunu və sənə yaraşan çalarları buna görə yazırıq.",
+      "По этому описываем в профиле кожи подтон и подходящие тебе оттенки.",
+      "This tells your skin profile your undertone and the shades that suit you.",
+    ),
+    options: [
+      QuizOption(
+        'cool',
+        _t(
+          "Göy, bənövşəyi (soyuq)",
+          "Синие, фиолетовые (холодный)",
+          "Blue, purple (cool)",
+        ),
+      ),
+      QuizOption(
+        'warm',
+        _t("Yaşıl (isti)", "Зелёные (тёплый)", "Green (warm)"),
+      ),
+      QuizOption(
+        'neutral',
+        _t("Qarışıq (neytral)", "Смешанные (нейтральный)", "Mixed (neutral)"),
+      ),
+      QuizOption('unsure', _t("Bilmirəm", "Не знаю", "Not sure")),
     ],
   ),
   QuizQuestion(

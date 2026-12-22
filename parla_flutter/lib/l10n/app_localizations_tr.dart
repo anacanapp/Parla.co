@@ -2563,4 +2563,40 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get sportReadyPlan => 'Hazır plan';
+
+  @override
+  String get skinProfileTitle => 'Cilt profilin';
+
+  @override
+  String get skinProfileSkinType => 'Cilt tipi';
+
+  @override
+  String get skinProfileUndertone => 'Alt ton (muhtemel)';
+
+  @override
+  String get skinProfileSensitivity => 'Hassasiyet';
+
+  @override
+  String get skinProfileSun => 'Güneş';
+
+  @override
+  String get skinProfileTextures => 'Sana uygun dokular';
+
+  @override
+  String get skinProfileIngredients => 'Arayabileceğin içerikler';
+
+  @override
+  String get skinProfileIngredientsNote =>
+      'Bunlar genel örneklerdir. Yeni bir ürünü önce küçük bir alanda dene.';
+
+  @override
+  String get skinProfileNote =>
+      'Bu, cevaplarına dayanan bir rehberdir, tıbbi muayene değildir. Cildinle ilgili bir endişen varsa bir dermatoloğa başvur.';
+
+  @override
+  String get skinProfileEmpty =>
+      'Cilt profilini görmek için önce cilt testini yanıtla.';
+
+  @override
+  String get skinProfileRetake => 'Testi yeniden çöz';
 }

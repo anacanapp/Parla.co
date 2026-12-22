@@ -752,5 +752,16 @@
   "aiShort": "AI",
   "coachUseMine": "AI planımı kullan",
   "coachMyPlan": "AI planım",
-  "sportReadyPlan": "Hazır plan"
+  "sportReadyPlan": "Hazır plan",
+  "skinProfileTitle": "Cilt profilin",
+  "skinProfileSkinType": "Cilt tipi",
+  "skinProfileUndertone": "Alt ton (muhtemel)",
+  "skinProfileSensitivity": "Hassasiyet",
+  "skinProfileSun": "Güneş",
+  "skinProfileTextures": "Sana uygun dokular",
+  "skinProfileIngredients": "Arayabileceğin içerikler",
+  "skinProfileIngredientsNote": "Bunlar genel örneklerdir. Yeni bir ürünü önce küçük bir alanda dene.",
+  "skinProfileNote": "Bu, cevaplarına dayanan bir rehberdir, tıbbi muayene değildir. Cildinle ilgili bir endişen varsa bir dermatoloğa başvur.",
+  "skinProfileEmpty": "Cilt profilini görmek için önce cilt testini yanıtla.",
+  "skinProfileRetake": "Testi yeniden çöz"
 }

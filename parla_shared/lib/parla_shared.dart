@@ -22,6 +22,7 @@ export 'src/pregnancy_recheck.dart';
 export 'src/product_preferences.dart';
 export 'src/quiz.dart';
 export 'src/routine_rules.dart';
+export 'src/skin_profile.dart';
 export 'src/sport_rules.dart';
 export 'src/usage_rules.dart';
 export 'src/texts/exercise_draft_texts.dart';

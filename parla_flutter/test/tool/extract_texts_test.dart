@@ -39,6 +39,7 @@ void main() {
     for (final r in routineRuleList) {
       map(r.note);
     }
+    skinProfileTexts.forEach(map);
     texts.addAll(requestedTexts);
     for (final t in routineStepTexts.values) {
       for (final part in t.take(4)) {

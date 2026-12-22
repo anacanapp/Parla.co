@@ -752,5 +752,16 @@
   "aiShort": "AI",
   "coachUseMine": "AI meýilnamamy ulan",
   "coachMyPlan": "AI meýilnamam",
-  "sportReadyPlan": "Taýýar meýilnama"
+  "sportReadyPlan": "Taýýar meýilnama",
+  "skinProfileTitle": "Deri profiliň",
+  "skinProfileSkinType": "Deri görnüşi",
+  "skinProfileUndertone": "Aşaky öwüşgin (çak)",
+  "skinProfileSensitivity": "Duýgurlyk",
+  "skinProfileSun": "Gün",
+  "skinProfileTextures": "Saňa laýyk dokumalar",
+  "skinProfileIngredients": "Gözläp boljak düzümler",
+  "skinProfileIngredientsNote": "Bular umumy mysallar. Täze önümi ilki kiçijik ýerde synap gör.",
+  "skinProfileNote": "Bu seniň jogaplaryňa esaslanýan gollanma, lukmançylyk barlagy däl. Deriň barada aladaň bar bolsa, dermatologa ýüz tut.",
+  "skinProfileEmpty": "Deri profiliňi görmek üçin ilki deri testine jogap ber.",
+  "skinProfileRetake": "Testi täzeden geç"
 }
