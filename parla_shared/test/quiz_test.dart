@@ -87,6 +87,7 @@ void main() {
       'concerns',
       'marks_tendency',
       'sun_reaction',
+      'undertone',
       'pregnancy',
       'diagnosed_conditions',
       'medications',
@@ -106,7 +107,7 @@ void main() {
       'hair_treated',
       'warning_signs',
     ]);
-    expect(quizContentVersion, 'quiz-2026-12-derm1');
+    expect(quizContentVersion, 'quiz-2026-12-tone1');
     // The age comes from the birth year; under 18 cannot sign up.
     expect(quizQuestion('age_range'), isNull);
     for (final q in quizQuestions.where(
@@ -120,7 +121,7 @@ void main() {
       [for (final q in quizQuestions.where((q) => q.sensitive)) q.id],
       ['pregnancy', 'diagnosed_conditions', 'medications', 'allergies'],
     );
-    for (final id in quizQuestionsAddedInDerm1) {
+    for (final id in quizQuestionsAddedLater) {
       expect(quizQuestion(id), isNotNull, reason: id);
     }
   });

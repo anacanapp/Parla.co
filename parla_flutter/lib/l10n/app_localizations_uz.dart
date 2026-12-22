@@ -2724,4 +2724,40 @@ class AppLocalizationsUz extends AppLocalizations {
 
   @override
   String get coachEnergyHigh => 'Koʻp';
+
+  @override
+  String get skinProfileTitle => 'Teri profiling';
+
+  @override
+  String get skinProfileSkinType => 'Teri turi';
+
+  @override
+  String get skinProfileUndertone => 'Ost ton (taxminiy)';
+
+  @override
+  String get skinProfileSensitivity => 'Sezgirlik';
+
+  @override
+  String get skinProfileSun => 'Quyosh';
+
+  @override
+  String get skinProfileTextures => 'Senga mos teksturalar';
+
+  @override
+  String get skinProfileIngredients => 'Qidirsa bo\'ladigan tarkibiy qismlar';
+
+  @override
+  String get skinProfileIngredientsNote =>
+      'Bular umumiy misollar. Yangi mahsulotni avval kichik joyda sinab ko\'r.';
+
+  @override
+  String get skinProfileNote =>
+      'Bu javoblaringga asoslangan yo\'riqnoma, tibbiy ko\'rik emas. Teringdan xavotiring bo\'lsa, dermatologga murojaat qil.';
+
+  @override
+  String get skinProfileEmpty =>
+      'Teri profilingni ko\'rish uchun avval teri testiga javob ber.';
+
+  @override
+  String get skinProfileRetake => 'Testni qayta topshirish';
 }

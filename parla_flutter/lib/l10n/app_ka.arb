@@ -799,5 +799,16 @@
   "coachEnergy": "როგორ გაქვს ენერგია ამ დღეებში?",
   "coachEnergyLow": "დაბალი",
   "coachEnergyMedium": "საშუალო",
-  "coachEnergyHigh": "მაღალი"
+  "coachEnergyHigh": "მაღალი",
+  "skinProfileTitle": "შენი კანის პროფილი",
+  "skinProfileSkinType": "კანის ტიპი",
+  "skinProfileUndertone": "ქვეტონი (სავარაუდო)",
+  "skinProfileSensitivity": "მგრძნობელობა",
+  "skinProfileSun": "მზე",
+  "skinProfileTextures": "შენთვის შესაფერისი ტექსტურები",
+  "skinProfileIngredients": "ინგრედიენტები, რომლებიც შეგიძლია მოძებნო",
+  "skinProfileIngredientsNote": "ეს ზოგადი მაგალითებია. ახალი საშუალება ჯერ კანის პატარა უბანზე გამოსცადე.",
+  "skinProfileNote": "ეს შენს პასუხებზე დაფუძნებული გზამკვლევია და არა სამედიცინო გასინჯვა. თუ კანთან დაკავშირებით რამე გაწუხებს, მიმართე დერმატოლოგს.",
+  "skinProfileEmpty": "კანის პროფილის სანახავად ჯერ კანის ტესტს უპასუხე.",
+  "skinProfileRetake": "ტესტის ხელახლა გავლა"
 }

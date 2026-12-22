@@ -103,6 +103,7 @@ class AiEndpoint extends Endpoint {
             request.allows(e))
           {
             'id': e.id,
+            'name': ?exerciseNameOf(e.id, lang),
             'type': e.type,
             'areas': e.areas.toList(),
             'mode': e.mode.name,

@@ -799,5 +799,16 @@
   "coachEnergy": "Сколько у тебя сейчас энергии?",
   "coachEnergyLow": "Мало",
   "coachEnergyMedium": "Средне",
-  "coachEnergyHigh": "Много"
+  "coachEnergyHigh": "Много",
+  "skinProfileTitle": "Твой профиль кожи",
+  "skinProfileSkinType": "Тип кожи",
+  "skinProfileUndertone": "Подтон (вероятно)",
+  "skinProfileSensitivity": "Чувствительность",
+  "skinProfileSun": "Солнце",
+  "skinProfileTextures": "Подходящие текстуры",
+  "skinProfileIngredients": "Компоненты, на которые стоит смотреть",
+  "skinProfileIngredientsNote": "Это общие примеры. Любое новое средство сначала попробуй на небольшом участке.",
+  "skinProfileNote": "Это подсказка на основе твоих ответов, а не медицинский осмотр. Если что-то в коже беспокоит, обратись к дерматологу.",
+  "skinProfileEmpty": "Сначала ответь на вопросы о коже, чтобы увидеть профиль.",
+  "skinProfileRetake": "Пройти тест заново"
 }

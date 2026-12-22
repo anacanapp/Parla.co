@@ -2717,4 +2717,40 @@ class AppLocalizationsTk extends AppLocalizations {
 
   @override
   String get coachEnergyHigh => 'Köp';
+
+  @override
+  String get skinProfileTitle => 'Deri profiliň';
+
+  @override
+  String get skinProfileSkinType => 'Deri görnüşi';
+
+  @override
+  String get skinProfileUndertone => 'Aşaky öwüşgin (çak)';
+
+  @override
+  String get skinProfileSensitivity => 'Duýgurlyk';
+
+  @override
+  String get skinProfileSun => 'Gün';
+
+  @override
+  String get skinProfileTextures => 'Saňa laýyk dokumalar';
+
+  @override
+  String get skinProfileIngredients => 'Gözläp boljak düzümler';
+
+  @override
+  String get skinProfileIngredientsNote =>
+      'Bular umumy mysallar. Täze önümi ilki kiçijik ýerde synap gör.';
+
+  @override
+  String get skinProfileNote =>
+      'Bu seniň jogaplaryňa esaslanýan gollanma, lukmançylyk barlagy däl. Deriň barada aladaň bar bolsa, dermatologa ýüz tut.';
+
+  @override
+  String get skinProfileEmpty =>
+      'Deri profiliňi görmek üçin ilki deri testine jogap ber.';
+
+  @override
+  String get skinProfileRetake => 'Testi täzeden geç';
 }

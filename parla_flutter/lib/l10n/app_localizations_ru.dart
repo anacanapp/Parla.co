@@ -2744,4 +2744,40 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get coachEnergyHigh => 'Много';
+
+  @override
+  String get skinProfileTitle => 'Твой профиль кожи';
+
+  @override
+  String get skinProfileSkinType => 'Тип кожи';
+
+  @override
+  String get skinProfileUndertone => 'Подтон (вероятно)';
+
+  @override
+  String get skinProfileSensitivity => 'Чувствительность';
+
+  @override
+  String get skinProfileSun => 'Солнце';
+
+  @override
+  String get skinProfileTextures => 'Подходящие текстуры';
+
+  @override
+  String get skinProfileIngredients => 'Компоненты, на которые стоит смотреть';
+
+  @override
+  String get skinProfileIngredientsNote =>
+      'Это общие примеры. Любое новое средство сначала попробуй на небольшом участке.';
+
+  @override
+  String get skinProfileNote =>
+      'Это подсказка на основе твоих ответов, а не медицинский осмотр. Если что-то в коже беспокоит, обратись к дерматологу.';
+
+  @override
+  String get skinProfileEmpty =>
+      'Сначала ответь на вопросы о коже, чтобы увидеть профиль.';
+
+  @override
+  String get skinProfileRetake => 'Пройти тест заново';
 }

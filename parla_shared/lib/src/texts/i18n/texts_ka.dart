@@ -36,6 +36,8 @@ const textsKa = <String, String>{
       'მოინიშნება ალერგიასთან ყველაზე ხშირად დაკავშირებული კონსერვანტები (მაგ. მეთილიზოთიაზოლინონი).',
   'Aloe vera şirəsi; dərini nəmləndirir və sərinləşdirir.':
       'ალოე ვერას წვენი; ატენიანებს და აგრილებს კანს.',
+  'Alt tonu yoxlamaq üçün gün işığında üzünün yanında ağ və krem rəngli parça tut: ağ daha çox yaraşırsa soyuq, krem daha çox yaraşırsa isti, ikisi də yaraşırsa neytral ola bilər.':
+      'ქვეტონის შესამოწმებლად დღის სინათლეზე სახესთან მიიდე თეთრი და კრემისფერი ქსოვილი: თუ თეთრი უფრო გიხდება, შესაძლოა ცივი იყოს, თუ კრემისფერი — თბილი, თუ ორივე — ნეიტრალური.',
   'Alçaq hamla': 'დაბალი ლანჯი',
   'Alın hamarlama': 'შუბლის გასწორება',
   'Alın, burun, çənə parlayır, yanaqlar normal və ya quru':
@@ -83,6 +85,8 @@ const textsKa = <String, String>{
   'Ayaq üstə önə əyilmə': 'დგომით წინ დახრა',
   'Ayaq üstə əyilmə': 'დგომით დახრა',
   'Ayaqla dairə': 'ფეხით წრეები',
+  'Ayaqlar omba genişliyində, dizlər yumşaq, əllər budlarda, bədən bir az önə əyilsin. Burnundan nəfəs al, ağzından tam ver, sonra göbəyini içəri və yuxarı, onurğaya doğru çək və saxla. Çiyinlər rahat, kürək düz. Buraxıb sakit nəfəs al.':
+      'ფეხები მენჯის სიგანეზე, მუხლები ოდნავ მოხრილი, ხელები ბარძაყებზე, სხეული ოდნავ წინ დახრილი. ჩაისუნთქე ცხვირით, ამოისუნთქე ბოლომდე პირით, შემდეგ ჭიპი შეიწიე შიგნით და ზემოთ, ხერხემლისკენ, და გააჩერე. მხრები მოდუნებული, ზურგი სწორი. მოეშვი და მშვიდად ისუნთქე.',
   'Ayaqlar çiyin genişliyində. Ombanı arxaya ver, dizlər ayaq barmaqları istiqamətində. Dabanlardan itələyib qalx.':
       'ფეხები მხრების სიგანეზე. მენჯი უკან გაწიე, მუხლები ფეხის თითების მიმართულებით. ქუსლებით მოიწიე და წამოდექი.',
   'Ayaqları geniş aç, barmaqlar bir az çölə. Kürək düz, aşağı en və ombanı sıxaraq qalx.':
@@ -250,6 +254,7 @@ const textsKa = <String, String>{
       'ზოგიერთ კვლევაში ძროხის რძე (ცხიმიანი, დაბალცხიმიანი და უცხიმო) გამონაყართან იყო დაკავშირებული. იოგურტისა და ყველისთვის ასეთი კავშირი არ გამოვლენილა; ცვლილებები ექიმთან განიხილე.',
   'Bəzi məhsullarda': 'ზოგიერთ პროდუქტზე',
   'Bəzən': 'ზოგჯერ',
+  'C vitamini': 'C ვიტამინი',
   'C vitamini ilə zəngin qidalar (bibər, kivi, sitrus) dərinin kollagen istehsalında rol oynayır.':
       'C ვიტამინით მდიდარი საკვები (წიწაკა, კივი, ციტრუსები) მონაწილეობს კანის კოლაგენის წარმოქმნაში.',
   'C vitamini serumu': 'C ვიტამინის შრატი',
@@ -354,10 +359,14 @@ const textsKa = <String, String>{
       'რკინის ნაკლებობა თმის ცვენასთან ასოცირდება. რკინით მდიდარი საკვები (ოსპი, ისპანახი, წითელი ხორცი) C ვიტამინიან საკვებთან ერთად მიირთვი. თუ ცვენა გრძელდება, ანალიზისთვის მიმართე ექიმს.',
   'Dəri baryerində təbii olan lipid; seramidlərlə birlikdə baryeri dəstəkləyir.':
       'კანის ბარიერში ბუნებრივად არსებული ლიპიდი; ცერამიდებთან ერთად ამაგრებს ბარიერს.',
+  'Dəri profilində alt tonunu və sənə yaraşan çalarları buna görə yazırıq.':
+      'ამის მიხედვით ვწერთ კანის პროფილში შენს ქვეტონს და შენთვის შესაფერის ფერებს.',
   'Dəri qulluğu': 'კანის მოვლა',
   'Dəri qulluğu, deodorant': 'კანის მოვლა, დეზოდორანტი',
   'Dəri qulluğu, nəmlik saxlayıcı': 'კანის მოვლა, ტენის შემნარჩუნებელი',
   'Dəri qulluğu, sakitləşdirici': 'კანის მოვლა, დამამშვიდებელი',
+  'Dəri tipin hələ bəlli deyil. Üzünü yumşaq təmizləyici ilə yu və 1–2 saat heç nə sürtmə: dartılırsa quru, hər yeri parlayırsa yağlı, yalnız alın, burun və çənə parlayırsa qarışıq ola bilər.':
+      'შენი კანის ტიპი ჯერ არ არის გარკვეული. დაიბანე სახე რბილი დამბანით და 1–2 საათი არაფერი წაისვა: თუ იჭიმება — მშრალია, თუ ყველგან ბზინავს — ცხიმიანი, თუ მხოლოდ შუბლი, ცხვირი და ნიკაპი ბზინავს — შესაძლოა შერეული იყოს.',
   'Dəri və saç qulluğu': 'კანისა და თმის მოვლა',
   'Dəri üçün başqa həb: antibiotik və ya hormonal':
       'სხვა ტაბლეტები კანისთვის: ანტიბიოტიკი ან ჰორმონული',
@@ -365,12 +374,24 @@ const textsKa = <String, String>{
       'სანამ კანისთვის ტაბლეტებს იღებ, ძლიერ აქტიურ საშუალებებს მოგვიანებისთვის ვტოვებთ. ზოგი ანტიბიოტიკი კანს მზის მიმართ მგრძნობიარეს ხდის: SPF არ დაგავიწყდეს.',
   'Dəridə təbii olaraq olan maddə; suyu saxlayaraq dərini dolu və nəmli göstərir.':
       'კანში ბუნებრივად არსებული ნივთიერება; წყალს აკავებს და კანს სავსე და დატენიანებულ იერს აძლევს.',
+  'Dərin asan qaralır, amma günəş yenə də ona təsir edir. Hər gün geniş spektrli SPF 30 və ya daha yüksəyini sürt.':
+      'შენი კანი ადვილად ირუჯება, მაგრამ მზე მაინც მოქმედებს მასზე. ყოველდღე წაისვი ფართო სპექტრის SPF 30 ან უფრო მაღალი.',
+  'Dərin bəzən reaksiya verir. Yeni məhsulları bir-bir əlavə et ki, hansının yaraşmadığını görəsən.':
+      'შენი კანი ზოგჯერ რეაგირებს. ახალი საშუალებები სათითაოდ დაამატე, რომ გაიგო, რომელი არ გერგება.',
+  'Dərin demək olar ki, yanmır, amma günəş ləkə yarada bilər. Hər gün geniş spektrli SPF 30 və ya daha yüksəyini sürt.':
+      'შენი კანი თითქმის არ იწვება, მაგრამ მზემ შეიძლება ლაქები დატოვოს. ყოველდღე წაისვი ფართო სპექტრის SPF 30 ან უფრო მაღალი.',
+  'Dərin günəşdə tez yanır. Hər gün geniş spektrli SPF 50 sürt və uzun müddət çöldə olanda 2 saatdan bir yenilə.':
+      'შენი კანი მზეზე სწრაფად იწვება. ყოველდღე წაისვი ფართო სპექტრის SPF 50 და დიდხანს გარეთ ყოფნისას ყოველ 2 საათში განაახლე.',
   'Dərin hələ bir az nəmkən noxud boyda kremi üzünə və boynuna yay.':
       'ჯერ კიდევ ოდნავ ნესტიან კანზე ცერცვის ოდენა კრემი სახესა და კისერზე გაანაწილე.',
   'Dərin nəfəs alın. Nəfəs verərkən ağzı geniş açın, dili çənəyə doğru çıxarın, gözləri geniş açıb yuxarı baxın.':
       'ღრმად ჩაისუნთქეთ. ამოსუნთქვისას პირი ფართოდ გააღეთ, ენა ნიკაპისკენ გამოყავით, თვალები ფართოდ გაახილეთ და ზემოთ აიხედეთ.',
+  'Dərin tez reaksiya verir. Ətirsiz, qısa tərkibli məhsullar seç və hər yeni məhsulu əvvəlcə kiçik sahədə sına.':
+      'შენი კანი სწრაფად რეაგირებს. აირჩიე უსუნო, მოკლე შემადგენლობის საშუალებები და ყოველი ახალი საშუალება ჯერ კანის პატარა უბანზე გამოსცადე.',
   'Dərin tez yanır: geniş spektrli SPF 50 seç və çöldə hər 2 saatdan bir təzələ.':
       'შენი კანი სწრაფად იწვება: აირჩიე ფართო სპექტრის SPF 50 და გარეთ ყოველ 2 საათში განაახლე.',
+  'Dərin əvvəl yanır, sonra qaralır. Hər gün geniş spektrli SPF 50 sürt və uzun müddət çöldə olanda 2 saatdan bir yenilə.':
+      'შენი კანი ჯერ იწვება, მერე ირუჯება. ყოველდღე წაისვი ფართო სპექტრის SPF 50 და დიდხანს გარეთ ყოფნისას ყოველ 2 საათში განაახლე.',
   'Dərin, ağrılı, çapıq qoyan sızanaqlar':
       'ღრმა, მტკივნეული მუწუკები, რომლებიც ნაწიბურებს ტოვებს',
   'Dərini dartmayın.': 'კანს ნუ გაჭიმავთ.',
@@ -420,11 +441,14 @@ const textsKa = <String, String>{
   'Gicgah masajı': 'საფეთქლების მასაჟი',
   'Göbələk və maya artmasının qarşısını alan yumşaq konservant.':
       'რბილი კონსერვანტი, რომელიც სოკოსა და საფუარის გამრავლებას აფერხებს.',
+  'Göy, bənövşəyi (soyuq)': 'ლურჯი, იისფერი (ცივი)',
   'Göz almasına toxunmayın.': 'თვალის კაკალს არ შეეხოთ.',
   'Güclü köpüklənən sulfatlı təmizləyicilər olmasın. Quru dəri və boyanmış saç üçün tez-tez seçilir.':
       'ძლიერად ქაფიანი სულფატიანი დამბანების გარეშე. ხშირად ირჩევენ მშრალი კანისა და შეღებილი თმისთვის.',
   'Güclü köpüklənən təmizləyici; uzun təmasda həssas dərini qıcıqlandıra bilər.':
       'ძლიერად ქაფიანი დამბანი; ხანგრძლივი კონტაქტისას შეიძლება მგრძნობიარე კანი გააღიზიანოს.',
+  'Gün işığında biləyinin içindəki damarlar hansı rəngdə görünür?':
+      'დღის სინათლეზე რა ფერის ჩანს ვენები მაჯის შიდა მხარეს?',
   'Gün ərzində ehtiyac olduqca sürt. Gündüz SPF-li balzam seç.':
       'დღის განმავლობაში წაისვი საჭიროებისამებრ. დღისით აირჩიე SPF-იანი ბალზამი.',
   'Gündə 100 dəfə daramaq faydalı deyil — bu mifdir, saç uclarını parçalayır.':
@@ -441,6 +465,8 @@ const textsKa = <String, String>{
       'ორსულობისას ზურგზე დიდხანს ნუ დაწვები; ექიმს გაესაუბრე.',
   'Hamiləlikdə dizlərini geniş aç; diz zədəsində altına yastıq qoy.':
       'ორსულობისას მუხლები ფართოდ გაშალე; მუხლის ტრავმისას ქვეშ ბალიში დადე.',
+  'Hamiləlikdə etmə. Doğuşdan sonra yalnız həkim və ya fizioterapevt icazəsi ilə et. Yüksək təzyiq, ürək problemi və ya yırtıq varsa etmə. Yeməkdən ən azı 2 saat sonra et; başın gicəllənsə və ya ağrı olsa dayan.':
+      'ორსულობისას არ გააკეთო. მშობიარობის შემდეგ მხოლოდ ექიმის ან ფიზიოთერაპევტის ნებართვით გააკეთე. არ გააკეთო, თუ მაღალი წნევა, გულის პრობლემა ან თიაქარი გაქვს. გააკეთე ჭამიდან სულ მცირე 2 საათის შემდეგ; თუ თავბრუ დაგეხვა ან ტკივილი იგრძენი, შეწყვიტე.',
   'Hamiləlikdə sol yanı üstə uzan.': 'ორსულობისას მარცხენა გვერდზე დაწექი.',
   'Hamiləlikdə və bel ağrısında etmə.':
       'ორსულობისას და წელის ტკივილისას არ გააკეთო.',
@@ -481,6 +507,7 @@ const textsKa = <String, String>{
       'ცხოველური წარმოშობის ინგრედიენტების გარეშე. INCI სია ზოგიერთი ნივთიერების წარმოშობას არ აჩვენებს, ამიტომ ეს შემოწმება მიახლოებითია.',
   'Heç biri': 'არცერთი',
   'Heç vaxt': 'არასდროს',
+  'Hialuron turşusu': 'ჰიალურონის მჟავა',
   'Hialuron turşusunun duz forması. Dərinin üst qatında suyu saxlayır. “Turşu” adına baxmayaraq pilinq etmir.':
       'ჰიალურონის მჟავის მარილის ფორმა. კანის ზედა შრეში წყალს აკავებს. სახელში „მჟავის“ მიუხედავად, პილინგს არ აკეთებს.',
   'Həftədə 1 axşam təmiz quru dəriyə sürt, sonra krem. Həmin axşam retinoid istifadə etmə.':
@@ -548,6 +575,8 @@ const textsKa = <String, String>{
       'კრემამდე წაისვი 2–3 წვეთი. შეგიძლია გამოიყენო დილით ან საღამოს.',
   'Kremi qatılaşdırır və sabit saxlayır.':
       'კრემს ასქელებს და სტაბილურს ინარჩუნებს.',
+  'Kremli və ya süd kimi yumşaq təmizləyici, qalın krem və ya balzam.':
+      'კრემისებრი ან რძისებრი რბილი დამბანი, მკვრივი კრემი ან ბალზამი.',
   'Körpü': 'ხიდი',
   'Kürək və baş divarda. Qolları "W" şəklində divar boyu yuxarı-aşağı sürüşdür.':
       'ზურგი და თავი კედელზე. ხელები „W“-ს ფორმით კედლის გასწვრივ ზემოთ-ქვემოთ გაასრიალე.',
@@ -586,6 +615,8 @@ const textsKa = <String, String>{
       'ლიმონმჟავა. ჩვეულებრივ მცირე რაოდენობით, პროდუქტის pH-ის კანთან მოსარგებად.',
   'Ləkə qalmağa meyilli dəriyə gündəlik SPF və yumşaq aktivlər seçirik.':
       'ლაქებისკენ მიდრეკილი კანისთვის ვირჩევთ ყოველდღიურ SPF-ს და რბილ აქტიურ საშუალებებს.',
+  'Ləkə qalmağa meyillisən, ona görə SPF xüsusilə vacibdir.':
+      'ლაქების დარჩენისკენ მიდრეკილება გაქვს, ამიტომ SPF განსაკუთრებით მნიშვნელოვანია.',
   'Ləkələr üçün səhər C vitamini, axşam azelain turşusu. SPF hər gün.':
       'ლაქებისთვის დილით C ვიტამინი, საღამოს აზელაინის მჟავა. SPF ყოველდღე.',
   'Ləkələr, qeyri-bərabər ton': 'ლაქები, არათანაბარი ტონი',
@@ -633,10 +664,15 @@ const textsKa = <String, String>{
       'ბროწეული პოლიფენოლებით მდიდარია. მარცვლები სალათსა და იოგურტს დაამატე.',
   'Narincı və tünd yaşıl tərəvəzlər (yerkökü, balqabaq, ispanaq) A vitamini mənbəyidir; A vitamini dəri hüceyrələrinin normal yenilənməsi üçün lazımdır.':
       'ნარინჯისფერი და მუქი მწვანე ბოსტნეული (სტაფილო, გოგრა, ისპანახი) A ვიტამინის წყაროა; A ვიტამინი კანის უჯრედების ნორმალური განახლებისთვისაა საჭირო.',
+  'Neytral alt ton. Dərində soyuq və isti çalarlar balanslıdır, ona görə həm gümüşü, həm qızılı yaraşa bilər. Tonal krem seçəndə neytral alt tonlu çalarlara bax.':
+      'ნეიტრალური ქვეტონი. შენს კანში ცივი და თბილი ელფერები დაბალანსებულია, ამიტომ შეიძლება მოგიხდეს როგორც ვერცხლისფერი, ისე ოქროსფერი. ტონალური კრემის არჩევისას ნეიტრალური ქვეტონის ფერებს მიაქციე ყურადღება.',
+  'Niasinamid': 'ნიაცინამიდი',
   'Niasinamid serumu': 'ნიაცინამიდის შრატი',
   'Niasinamid yağ ifrazını balanslaşdırmağa kömək edir.':
       'ნიაცინამიდი ცხიმის გამოყოფის დაბალანსებას უწყობს ხელს.',
   'Normal': 'ნორმალური',
+  'Normal dəri. Yağ və nəm balansdadır: dərin nə dartılır, nə parlayır. Əsas məqsəd bu balansı qorumaqdır.':
+      'ნორმალური კანი. ცხიმი და ტენი ბალანსშია: შენი კანი არც იჭიმება და არც ბზინავს. მთავარი მიზანი ამ ბალანსის შენარჩუნებაა.',
   'Nəfəs alarkən qolları yanlardan yuxarı qaldır, nəfəs verərkən endir. Hərəkəti nəfəslə birləşdir, çiyinləri qulaqlardan uzaq saxla.':
       'ჩასუნთქვისას ხელები გვერდებიდან ზემოთ აწიე, ამოსუნთქვისას დაუშვი. მოძრაობა სუნთქვას შეუთანხმე, მხრები ყურებს მოაშორე.',
   'Nəfəsini saxlama; yüksək qan təzyiqin varsa, qısa müddət et.':
@@ -669,11 +705,13 @@ const textsKa = <String, String>{
       'PHA. ძალიან რბილად აპილინგებელი და დამატენიანებელი მჟავა; მგრძნობიარე კანი მას უკეთ იტანს.',
   'PPD allergiyası: saç boyası seçməzdən əvvəl həkiminlə danış və tərkibdə p-fenilendiamin (PPD) olub-olmadığını yoxla.':
       'PPD-ზე ალერგია: თმის საღებავის არჩევამდე ექიმს დაელაპარაკე და შეამოწმე, შეიცავს თუ არა შემადგენლობა პ-ფენილენდიამინს (PPD).',
+  'Pantenol': 'პანთენოლი',
   'Parabensiz': 'პარაბენების გარეშე',
   'Parlaqlıq yoxdur': 'ბზინვარება აკლია',
   'Parlaqlıq üçün həftəlik maska.': 'კვირის ნიღაბი ბზინვარებისთვის.',
   'Peptid — amin turşularının qısa zənciri. Dərinin elastik görünməsi üçün kremlərə əlavə edilir.':
       'პეპტიდი — ამინომჟავების მოკლე ჯაჭვი. კრემებს ემატება, რომ კანი უფრო ელასტიური ჩანდეს.',
+  'Peptidlər': 'პეპტიდები',
   'Pilinq 2 həftədə bir.': 'პილინგი 2 კვირაში ერთხელ.',
   'Pilinq yumşaq və 2 həftədə bir: güclü pilinq də ləkə qoya bilər.':
       'პილინგი რბილი და 2 კვირაში ერთხელ: ძლიერმა პილინგმაც შეიძლება ლაქა დატოვოს.',
@@ -695,6 +733,9 @@ const textsKa = <String, String>{
   'Qara nöqtələr, tıxanmış məsamələr': 'შავი წერტილები, დახშული ფორები',
   'Qarnı üstə uzan, əllər çiyinlərin altında. Nəfəs alarkən sinəni bir az qaldır, dirsəklər bükülü və bədənə yaxın qalsın. Belini sıxma, nəfəs verərkən en.':
       'დაწექი მუცელზე, ხელები მხრების ქვეშ. ჩასუნთქვისას მკერდი ოდნავ აწიე, იდაყვები მოხრილი და სხეულთან ახლოს დარჩეს. წელს ნუ დაძაბავ, ამოსუნთქვისას დაეშვი.',
+  'Qarışıq (neytral)': 'შერეული (ნეიტრალური)',
+  'Qarışıq dəri. Alın, burun və çənədə (T-zona) yağ çox, yanaqlarda isə normal və ya azdır. Hər zonaya bir az fərqli yanaşmaq olar.':
+      'შერეული კანი. შუბლზე, ცხვირსა და ნიკაპზე (T-ზონა) ცხიმი მეტია, ლოყებზე კი ნორმალური ან ნაკლები. თითოეულ ზონას შეიძლება ოდნავ განსხვავებული მოვლა დასჭირდეს.',
   'Qasıq və ya diz ağrısında hərəkətin amplitudunu azalt.':
       'საზარდულის ან მუხლის ტკივილისას მოძრაობის ამპლიტუდა შეამცირე.',
   'Qatılaşdırıcı': 'შემასქელებელი',
@@ -705,6 +746,7 @@ const textsKa = <String, String>{
   'Qaşınır, qızarır': 'იქავება, წითლდება',
   'Qidalarda da istifadə olunan konservant; adətən kalium sorbatla birlikdə gəlir.':
       'კონსერვანტი, რომელიც საკვებშიც გამოიყენება; ჩვეულებრივ კალიუმის სორბატთან ერთად.',
+  'Qliserin': 'გლიცერინი',
   'Qollarda/budlarda kobud düyünlər': 'უხეში ბურთულები მკლავებზე/ბარძაყებზე',
   'Qolları yuxarı uzat. Bir dizi qaldırarkən qolları dizə doğru endir. Tərəfləri növbələ.':
       'ხელები ზემოთ გაჭიმე. მუხლის აწევისას ხელები მუხლისკენ დაუშვი. მხარეები მონაცვლეობით.',
@@ -714,6 +756,8 @@ const textsKa = <String, String>{
   'Quru': 'მშრალი',
   'Quru bədən dərisi üçün əl və ayaq kremləri.':
       'ხელისა და ფეხის კრემები სხეულის მშრალი კანისთვის.',
+  'Quru dəri. Dərin az yağ ifraz edir, ona görə tez dartılır və qabıq verə bilər. Nəmi saxlayan, qidalandırıcı baxım ona rahatlıq verir.':
+      'მშრალი კანი. შენი კანი ცოტა ცხიმს გამოყოფს, ამიტომ სწრაფად იჭიმება და შეიძლება აიქერცლოს. ტენის შემნარჩუნებელი, მკვებავი მოვლა მას კომფორტს მისცემს.',
   'Quru dəridə səhər yalnız su ilə yaxalamaq da kifayət edə bilər.':
       'მშრალი კანისთვის დილით შეიძლება მხოლოდ წყლით ჩამობანაც საკმარისი იყოს.',
   'Quru dəriyə 3–4 damcı sürt, 1 dəqiqə gözlə, sonra kremə keç.':
@@ -814,11 +858,13 @@ const textsKa = <String, String>{
   'Seboreik dermatitdə kəpək əleyhinə şampun həftədə 2 dəfə; həkimin başqa vasitə yazıbsa, onu istifadə et.':
       'სებორეული დერმატიტის დროს ქერტლის საწინააღმდეგო შამპუნი კვირაში 2-ჯერ; თუ ექიმმა სხვა საშუალება გამოგიწერა, ის გამოიყენე.',
   'Sellülozdan alınan qatılaşdırıcı.': 'ცელულოზისგან მიღებული შემასქელებელი.',
+  'Sentella': 'ცენტელა',
   'Sentelladan alınan aktiv maddə; baryeri və rahatlığı dəstəkləyir.':
       'ცენტელადან მიღებული აქტიური ნივთიერება; ამაგრებს ბარიერს და კანს კომფორტს უნარჩუნებს.',
   'Seramid — dəri baryerinin “təməl daşı” olan lipidlərdən biri. Nəmi saxlamağa kömək edir.':
       'ცერამიდი — ერთ-ერთი ლიპიდი, რომელიც კანის ბარიერის „საძირკველია“. ტენის შენარჩუნებას უწყობს ხელს.',
   'Seramidli bərpaedici krem': 'აღმდგენი კრემი ცერამიდებით',
+  'Seramidlər': 'კერამიდები',
   'Silikon əsaslı tərkiblər olmasın. Bu, şəxsi seçimdir; silikonlar saç və dəri məhsullarında geniş istifadə olunur.':
       'სილიკონის ბაზაზე დამზადებული ინგრედიენტების გარეშე. ეს პირადი არჩევანია; სილიკონები თმისა და კანის პროდუქტებში ფართოდ გამოიყენება.',
   'Silikon. Dəridə və saçda hamar, ipəkvəri təbəqə yaradır, nəm itkisini azaldır.':
@@ -837,6 +883,8 @@ const textsKa = <String, String>{
       'სკრაბით ხეხვას მჟავიანი პილინგი უფრო რბილად ცვლის.',
   'Son vaxtlar bunlardan hər hansı birini görmüsən?':
       'ბოლო დროს რომელიმე მათგანი შეგიმჩნევია?',
+  'Soyuq alt ton. Dərində çəhrayı və mavimtıl çalar üstündür. Adətən gümüşü bəzək, soyuq çəhrayı, gavalı və mavi çalarlar yaraşır. Tonal krem seçəndə çəhrayı alt tonlu çalarlara bax.':
+      'ცივი ქვეტონი. შენს კანში ვარდისფერი და მოლურჯო ელფერები ჭარბობს. ჩვეულებრივ გიხდება ვერცხლის სამკაულები, ცივი ვარდისფერი, ქლიავისფერი და ლურჯი ტონები. ტონალური კრემის არჩევისას ვარდისფერი ქვეტონის ფერებს მიაქციე ყურადღება.',
   'Soyuq havada çölə çıxanda, qab yuyanda və təmizlik işlərində əlcək gey.':
       'ცივ ამინდში გარეთ გასვლისას, ჭურჭლის რეცხვისა და დალაგებისას ხელთათმანი გაიკეთე.',
   'Spirtli içkilər dərini susuzlaşdıra və qızartını artıra bilər. Nə qədər az olsa, bir o qədər yaxşıdır.':
@@ -941,6 +989,7 @@ const textsKa = <String, String>{
   'Uşaq duruşu': 'ბავშვის პოზა',
   'Uşaq pozası': 'ბავშვის პოზა',
   'V hərəkəti': 'V მოძრაობა',
+  'Vakuum': 'ვაკუუმი',
   'Vazelin. Dərinin üstündə suyun buxarlanmasını azaldan ən güclü təbəqələrdən birini yaradır.':
       'ვაზელინი. ქმნის ერთ-ერთ ყველაზე ძლიერ ფენას, რომელიც კანის ზედაპირიდან წყლის აორთქლებას ამცირებს.',
   'Vegan': 'ვეგანური',
@@ -989,6 +1038,8 @@ const textsKa = <String, String>{
   'Yağlı': 'ცხიმიანი',
   'Yağlı balıq (somon, skumbriya, kütüm) omeqa-3 yağ turşuları ilə zəngindir. Həftədə 1–2 dəfə balıq yeməyə çalış.':
       'ცხიმიანი თევზი (ორაგული, სკუმბრია, კუტუმი) ომეგა-3 ცხიმოვანი მჟავებით მდიდარია. ეცადე, კვირაში 1–2-ჯერ მიირთვა თევზი.',
+  'Yağlı dəri. Dərin bütün üzdə çox yağ ifraz edir, ona görə gün ərzində parlayır və məsamələr daha çox görünə bilər. Yüngül, balanslaşdıran baxım ona yaraşır.':
+      'ცხიმიანი კანი. შენი კანი მთელ სახეზე ბევრ ცხიმს გამოყოფს, ამიტომ დღის განმავლობაში ბზინავს და ფორები შეიძლება უფრო შესამჩნევი იყოს. მას უხდება მსუბუქი, მაბალანსებელი მოვლა.',
   'Yağlı spirt; kremin teksturasını və yumşaqlığını təmin edir.':
       'ცხიმოვანი სპირტი; კრემს ტექსტურასა და რბილობას აძლევს.',
   'Yağlı təmizləyici / misel su': 'გამწმენდი ზეთი / მიცელარული წყალი',
@@ -998,6 +1049,7 @@ const textsKa = <String, String>{
       'ცხიმიანი და გამონაყარისკენ მიდრეკილი კანისთვის. თუ სიმშრალე გაჩნდა, სიხშირე შეამცირე.',
   'Yağı alnından və gicgahlarından uzaq tut: orada səpgiyə səbəb ola bilər.':
       'ზეთი შუბლსა და საფეთქლებს მოარიდე: იქ შეიძლება გამონაყარი გამოიწვიოს.',
+  'Yaşıl (isti)': 'მწვანე (თბილი)',
   'Yaşıl çay antioksidant olan katexinlər ehtiva edir. Şəkərsiz iç; kofeininə diqqət et.':
       'მწვანე ჩაი შეიცავს კატექინებს, რომლებიც ანტიოქსიდანტებია. დალიე უშაქროდ; კოფეინს მიაქციე ყურადღება.',
   'Yaşıl çay ekstraktı; antioksidant və rahatladıcı komponent.':
@@ -1026,7 +1078,13 @@ const textsKa = <String, String>{
   'Yumşaldıcı, qoruyucu təbəqə': 'დამარბილებელი, დამცავი ფენა',
   'Yumşaq bədən təmizləyicisi': 'სხეულის რბილი დამბანი',
   'Yumşaq daranma': 'რბილი დავარცხნა',
+  'Yumşaq gel təmizləyici, yüngül gel-krem; yanaqlar quruyanda onlara bir az daha qidalandırıcı krem.':
+      'რბილი გელისებრი დამბანი, მსუბუქი გელ-კრემი; როცა ლოყები გიშრება, მათზე ოდნავ უფრო მკვებავი კრემი.',
+  'Yumşaq köpüklənən təmizləyici, yüngül gel və ya fluid, məsamələri tıxamayan (qeyri-komedogen) məhsullar.':
+      'რბილი ქაფიანი დამბანი, მსუბუქი გელი ან ფლუიდი, საშუალებები, რომლებიც ფორებს არ ხშობს (არაკომედოგენური).',
   'Yumşaq təmizləyici': 'რბილი დამბანი',
+  'Yumşaq təmizləyici və yüngül krem və ya losyon. Yayda daha yüngül, qışda daha qidalandırıcı seçə bilərsən.':
+      'რბილი დამბანი და მსუბუქი კრემი ან ლოსიონი. ზაფხულში შეგიძლია უფრო მსუბუქი აირჩიო, ზამთარში — უფრო მკვებავი.',
   'Yumşaq, kremli köpük verən təmizləyici; sulfat deyil.':
       'რბილი, კრემისებრი ქაფის მქონე დამბანი; სულფატი არ არის.',
   'Yüngül yan addımlarla irəli yumruq vur, qarnı sıx. Çiyinləri gərginləşdirmə.':
@@ -1084,6 +1142,8 @@ const textsKa = <String, String>{
       'დაწექი მუცელზე. ხელები და ფეხები ოდნავ მოსწიე იატაკს, კისერი გაჭიმული შეინარჩუნე. ნელა დაეშვი.',
   'Üzü üstə, qollar irəli. Əks qol və ayağı kiçik hərəkətlə növbə ilə qaldır, nəfəsi sabit saxla.':
       'მუცელზე, ხელები წინ. საპირისპირო ხელი და ფეხი პატარა მოძრაობით მონაცვლეობით აწიე, სუნთქვა თანაბარი შეინარჩუნე.',
+  'Üzün tez qızarır. Çox isti su və sərt skrablar əvəzinə ılıq su və yumşaq toxunuş seç.':
+      'შენი სახე სწრაფად წითლდება. ძალიან ცხელი წყლისა და უხეში სკრაბების ნაცვლად აირჩიე თბილი წყალი და ნაზი შეხება.',
   'Üzünü gündə iki dəfədən çox yumaq baryeri zəiflədə bilər.':
       'დღეში ორჯერ მეტად სახის დაბანამ შეიძლება ბარიერი დაასუსტოს.',
   'Üzünü yumşaq təmizləyici ilə yuyandan 1–2 saat sonra, heç nə sürtmədən dərin necə olur?':
@@ -1099,6 +1159,8 @@ const textsKa = <String, String>{
       'რეტინოიდი წვრილი ხაზებისთვის (ორსულობის წესს უპირატესობა აქვს).',
   'İndi sənin üçün ən vacib olan məsələləri seç.':
       'აირჩიე, რა არის ახლა შენთვის ყველაზე მნიშვნელოვანი.',
+  'İsti alt ton. Dərində sarı və qızılı çalar üstündür. Adətən qızılı bəzək, şaftalı, mərcan və terrakota çalarları yaraşır. Tonal krem seçəndə sarı və ya qızılı alt tonlu çalarlara bax.':
+      'თბილი ქვეტონი. შენს კანში ყვითელი და ოქროსფერი ელფერები ჭარბობს. ჩვეულებრივ გიხდება ოქროს სამკაულები, ატმისფერი, მარჯნისფერი და ტერაკოტის ტონები. ტონალური კრემის არჩევისას ყვითელი ან ოქროსფერი ქვეტონის ფერებს მიაქციე ყურადღება.',
   'İstidə, isti içkidən, ədviyyatlı yeməkdən və ya həyəcandan sonra üzün tez qızarır və qızartı uzun qalır?':
       'სიცხეში, ცხელი სასმლის, ცხარე საჭმლის ან ღელვის შემდეგ სახე სწრაფად გიწითლდება და სიწითლე დიდხანს გრჩება?',
   'İstidən qoruyucu addımı buna görə əlavə edirik.':

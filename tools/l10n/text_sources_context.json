@@ -75,6 +75,10 @@
     "Сок алоэ вера; увлажняет и освежает кожу.",
     "Aloe vera juice; hydrates and cools skin."
   ],
+  "Alt tonu yoxlamaq üçün gün işığında üzünün yanında ağ və krem rəngli parça tut: ağ daha çox yaraşırsa soyuq, krem daha çox yaraşırsa isti, ikisi də yaraşırsa neytral ola bilər.": [
+    "Чтобы понять подтон, при дневном свете приложи к лицу белую и кремовую ткань: если больше идёт белая — подтон холодный, кремовая — тёплый, обе — нейтральный.",
+    "To check your undertone, hold white and cream fabric next to your face in daylight: if white suits you more it may be cool, cream means warm, both means neutral."
+  ],
   "Alçaq hamla": [
     "Низкий выпад",
     "Low lunge"
@@ -194,6 +198,10 @@
   "Ayaqla dairə": [
     "Круги ногой",
     "Leg circles"
+  ],
+  "Ayaqlar omba genişliyində, dizlər yumşaq, əllər budlarda, bədən bir az önə əyilsin. Burnundan nəfəs al, ağzından tam ver, sonra göbəyini içəri və yuxarı, onurğaya doğru çək və saxla. Çiyinlər rahat, kürək düz. Buraxıb sakit nəfəs al.": [
+    "Стопы на ширине бёдер, колени мягкие, руки на бёдрах, корпус слегка наклонён вперёд. Вдохни носом, полностью выдохни ртом, затем втяни пупок внутрь и вверх к позвоночнику и удерживай. Плечи расслаблены, спина прямая. Отпусти и спокойно вдохни.",
+    "Feet hip-width apart, knees soft, hands on your thighs, leaning slightly forward. Breathe in through your nose, breathe out fully through your mouth, then draw your belly button in and up toward your spine and hold. Shoulders relaxed, back straight. Release and breathe calmly."
   ],
   "Ayaqlar çiyin genişliyində. Ombanı arxaya ver, dizlər ayaq barmaqları istiqamətində. Dabanlardan itələyib qalx.": [
     "Стопы на ширине плеч. Отводи таз назад, колени по направлению носков. Поднимайся, отталкиваясь пятками.",
@@ -591,6 +599,10 @@
     "Иногда",
     "Sometimes"
   ],
+  "C vitamini": [
+    "Витамин C",
+    "Vitamin C"
+  ],
   "C vitamini ilə zəngin qidalar (bibər, kivi, sitrus) dərinin kollagen istehsalında rol oynayır.": [
     "Продукты, богатые витамином C (перец, киви, цитрусовые), участвуют в выработке коллагена в коже.",
     "Vitamin C-rich foods (peppers, kiwi, citrus) play a role in skin's collagen production."
@@ -859,6 +871,10 @@
     "Естественный липид барьера; вместе с церамидами поддерживает его.",
     "A natural barrier lipid; supports the barrier together with ceramides."
   ],
+  "Dəri profilində alt tonunu və sənə yaraşan çalarları buna görə yazırıq.": [
+    "По этому описываем в профиле кожи подтон и подходящие тебе оттенки.",
+    "This tells your skin profile your undertone and the shades that suit you."
+  ],
   "Dəri qulluğu": [
     "Уход за кожей",
     "Skin conditioning"
@@ -874,6 +890,10 @@
   "Dəri qulluğu, sakitləşdirici": [
     "Уход за кожей, успокаивающий",
     "Skin conditioning, soothing"
+  ],
+  "Dəri tipin hələ bəlli deyil. Üzünü yumşaq təmizləyici ilə yu və 1–2 saat heç nə sürtmə: dartılırsa quru, hər yeri parlayırsa yağlı, yalnız alın, burun və çənə parlayırsa qarışıq ola bilər.": [
+    "Тип кожи пока неясен. Умойся мягким средством и 1–2 часа ничего не наноси: если стягивает — кожа сухая, если блестит всё лицо — жирная, если только лоб, нос и подбородок — комбинированная.",
+    "Your skin type is not clear yet. Wash with a gentle cleanser and apply nothing for 1–2 hours: tight means dry, shiny all over means oily, shiny only on the forehead, nose and chin means combination."
   ],
   "Dəri və saç qulluğu": [
     "Уход за кожей и волосами",
@@ -891,6 +911,22 @@
     "Естественный компонент кожи; удерживает воду, кожа выглядит упругой и увлажнённой.",
     "Naturally found in skin; holds water so skin looks plump and hydrated."
   ],
+  "Dərin asan qaralır, amma günəş yenə də ona təsir edir. Hər gün geniş spektrli SPF 30 və ya daha yüksəyini sürt.": [
+    "Кожа легко загорает, но солнце всё равно на неё действует. Каждый день наноси SPF 30 широкого спектра или выше.",
+    "Your skin tans easily, but the sun still affects it. Use broad-spectrum SPF 30 or higher every day."
+  ],
+  "Dərin bəzən reaksiya verir. Yeni məhsulları bir-bir əlavə et ki, hansının yaraşmadığını görəsən.": [
+    "Кожа иногда реагирует. Добавляй новые средства по одному, чтобы видеть, какое не подходит.",
+    "Your skin sometimes reacts. Add new products one at a time so you can tell which one does not suit you."
+  ],
+  "Dərin demək olar ki, yanmır, amma günəş ləkə yarada bilər. Hər gün geniş spektrli SPF 30 və ya daha yüksəyini sürt.": [
+    "Кожа почти не сгорает, но солнце может оставлять пятна. Каждый день наноси SPF 30 широкого спектра или выше.",
+    "Your skin hardly burns, but the sun can still leave marks. Use broad-spectrum SPF 30 or higher every day."
+  ],
+  "Dərin günəşdə tez yanır. Hər gün geniş spektrli SPF 50 sürt və uzun müddət çöldə olanda 2 saatdan bir yenilə.": [
+    "Кожа быстро сгорает на солнце. Каждый день наноси SPF 50 широкого спектра и обновляй каждые 2 часа, если долго на улице.",
+    "Your skin burns quickly in the sun. Use broad-spectrum SPF 50 every day and reapply every 2 hours when you are outside for long."
+  ],
   "Dərin hələ bir az nəmkən noxud boyda kremi üzünə və boynuna yay.": [
     "Нанеси крем размером с горошину на слегка влажную кожу лица и шеи.",
     "Apply a pea-sized amount to slightly damp skin on your face and neck."
@@ -899,9 +935,17 @@
     "Глубоко вдохните. На выдохе широко откройте рот, вытяните язык к подбородку, широко откройте глаза и посмотрите вверх.",
     "Take a deep breath. As you breathe out, open your mouth wide, stretch your tongue towards your chin, open your eyes wide and look up."
   ],
+  "Dərin tez reaksiya verir. Ətirsiz, qısa tərkibli məhsullar seç və hər yeni məhsulu əvvəlcə kiçik sahədə sına.": [
+    "Кожа быстро реагирует. Выбирай средства без отдушек с коротким составом и каждое новое сначала пробуй на небольшом участке.",
+    "Your skin reacts quickly. Choose fragrance-free products with short ingredient lists and try each new one on a small patch first."
+  ],
   "Dərin tez yanır: geniş spektrli SPF 50 seç və çöldə hər 2 saatdan bir təzələ.": [
     "Кожа быстро сгорает: выбирай SPF 50 широкого спектра и обновляй его на улице каждые 2 часа.",
     "Your skin burns easily: choose broad-spectrum SPF 50 and reapply every 2 hours outdoors."
+  ],
+  "Dərin əvvəl yanır, sonra qaralır. Hər gün geniş spektrli SPF 50 sürt və uzun müddət çöldə olanda 2 saatdan bir yenilə.": [
+    "Кожа сначала сгорает, потом загорает. Каждый день наноси SPF 50 широкого спектра и обновляй каждые 2 часа, если долго на улице.",
+    "Your skin burns first, then tans. Use broad-spectrum SPF 50 every day and reapply every 2 hours when you are outside for long."
   ],
   "Dərin, ağrılı, çapıq qoyan sızanaqlar": [
     "Глубокие болезненные прыщи, оставляющие рубцы",
@@ -1035,6 +1079,10 @@
     "Мягкий консервант против плесени и дрожжей.",
     "A gentle preservative against mould and yeast."
   ],
+  "Göy, bənövşəyi (soyuq)": [
+    "Синие, фиолетовые (холодный)",
+    "Blue, purple (cool)"
+  ],
   "Göz almasına toxunmayın.": [
     "Не касайтесь глазного яблока.",
     "Don't touch the eyeball."
@@ -1046,6 +1094,10 @@
   "Güclü köpüklənən təmizləyici; uzun təmasda həssas dərini qıcıqlandıra bilər.": [
     "Сильно пенящееся ПАВ; при долгом контакте может раздражать чувствительную кожу.",
     "A strong-lathering cleanser; with longer contact it can irritate sensitive skin."
+  ],
+  "Gün işığında biləyinin içindəki damarlar hansı rəngdə görünür?": [
+    "Какого цвета вены на внутренней стороне запястья при дневном свете?",
+    "In daylight, what colour do the veins on the inside of your wrist look?"
   ],
   "Gün ərzində ehtiyac olduqca sürt. Gündüz SPF-li balzam seç.": [
     "Наноси по мере необходимости. Днём выбирай бальзам с SPF.",
@@ -1082,6 +1134,10 @@
   "Hamiləlikdə dizlərini geniş aç; diz zədəsində altına yastıq qoy.": [
     "При беременности разведи колени шире; при травме колена подложи подушку.",
     "Widen your knees during pregnancy; use a cushion with a knee injury."
+  ],
+  "Hamiləlikdə etmə. Doğuşdan sonra yalnız həkim və ya fizioterapevt icazəsi ilə et. Yüksək təzyiq, ürək problemi və ya yırtıq varsa etmə. Yeməkdən ən azı 2 saat sonra et; başın gicəllənsə və ya ağrı olsa dayan.": [
+    "Не делай во время беременности. После родов — только с разрешения врача или физиотерапевта. Не делай при высоком давлении, проблемах с сердцем или грыже. Делай не раньше чем через 2 часа после еды; при головокружении или боли остановись.",
+    "Skip during pregnancy. After birth, only with your doctor's or physiotherapist's approval. Skip with high blood pressure, a heart condition or a hernia. Wait at least 2 hours after eating; stop if you feel dizzy or any pain."
   ],
   "Hamiləlikdə sol yanı üstə uzan.": [
     "При беременности ложись на левый бок.",
@@ -1182,6 +1238,10 @@
   "Heç vaxt": [
     "Никогда",
     "Never"
+  ],
+  "Hialuron turşusu": [
+    "Гиалуроновая кислота",
+    "Hyaluronic acid"
   ],
   "Hialuron turşusunun duz forması. Dərinin üst qatında suyu saxlayır. “Turşu” adına baxmayaraq pilinq etmir.": [
     "Соль гиалуроновой кислоты. Удерживает воду в верхнем слое кожи. Несмотря на «кислоту», не отшелушивает.",
@@ -1351,6 +1411,10 @@
     "Загущает и стабилизирует крем.",
     "Thickens and stabilises creams."
   ],
+  "Kremli və ya süd kimi yumşaq təmizləyici, qalın krem və ya balzam.": [
+    "Мягкое кремовое очищение или молочко, плотный крем или бальзам.",
+    "A creamy or milky gentle cleanser, a rich cream or balm."
+  ],
   "Körpü": [
     "Ягодичный мост",
     "Glute bridge"
@@ -1442,6 +1506,10 @@
   "Ləkə qalmağa meyilli dəriyə gündəlik SPF və yumşaq aktivlər seçirik.": [
     "Для кожи, склонной к пятнам, выбираем ежедневный SPF и мягкие активы.",
     "Skin prone to marks gets daily SPF and gentle actives."
+  ],
+  "Ləkə qalmağa meyillisən, ona görə SPF xüsusilə vacibdir.": [
+    "Ты склонна к пятнам, поэтому SPF особенно важен.",
+    "You tend to get marks, so SPF matters even more."
   ],
   "Ləkələr üçün səhər C vitamini, axşam azelain turşusu. SPF hər gün.": [
     "При пятнах: утром витамин C, вечером азелаиновая кислота. SPF каждый день.",
@@ -1547,6 +1615,14 @@
     "Оранжевые и тёмно-зелёные овощи (морковь, тыква, шпинат) — источник витамина A, нужного для нормального обновления клеток кожи.",
     "Orange and dark green veg (carrot, pumpkin, spinach) provide vitamin A, needed for normal skin cell renewal."
   ],
+  "Neytral alt ton. Dərində soyuq və isti çalarlar balanslıdır, ona görə həm gümüşü, həm qızılı yaraşa bilər. Tonal krem seçəndə neytral alt tonlu çalarlara bax.": [
+    "Нейтральный подтон. Холодные и тёплые оттенки в коже уравновешены, поэтому может идти и серебро, и золото. Тональный крем ищи с нейтральным подтоном.",
+    "Neutral undertone. Cool and warm hues are balanced in your skin, so both silver and gold can suit you. Look for foundation shades with a neutral undertone."
+  ],
+  "Niasinamid": [
+    "Ниацинамид",
+    "Niacinamide"
+  ],
   "Niasinamid serumu": [
     "Сыворотка с ниацинамидом",
     "Niacinamide serum"
@@ -1558,6 +1634,10 @@
   "Normal": [
     "Нормальная",
     "Normal"
+  ],
+  "Normal dəri. Yağ və nəm balansdadır: dərin nə dartılır, nə parlayır. Əsas məqsəd bu balansı qorumaqdır.": [
+    "Нормальная кожа. Себум и влага в балансе: кожа не стягивается и не блестит. Главное — сохранить этот баланс.",
+    "Normal skin. Oil and moisture are in balance: your skin is neither tight nor shiny. The aim is to keep that balance."
   ],
   "Nəfəs alarkən qolları yanlardan yuxarı qaldır, nəfəs verərkən endir. Hərəkəti nəfəslə birləşdir, çiyinləri qulaqlardan uzaq saxla.": [
     "На вдохе поднимай руки через стороны вверх, на выдохе опускай. Соединяй движение с дыханием, плечи держи подальше от ушей.",
@@ -1643,6 +1723,10 @@
     "Аллергия на PPD: перед выбором краски для волос поговори с врачом и проверь, нет ли в составе п-фенилендиамина (PPD).",
     "PPD allergy: talk to your doctor before choosing a hair dye, and check the label for p-phenylenediamine (PPD)."
   ],
+  "Pantenol": [
+    "Пантенол",
+    "Panthenol"
+  ],
   "Parabensiz": [
     "Без парабенов",
     "Paraben-free"
@@ -1658,6 +1742,10 @@
   "Peptid — amin turşularının qısa zənciri. Dərinin elastik görünməsi üçün kremlərə əlavə edilir.": [
     "Пептид — короткая цепочка аминокислот. Добавляется для более упругого вида кожи.",
     "A peptide (short chain of amino acids) added to help skin look firmer."
+  ],
+  "Peptidlər": [
+    "Пептиды",
+    "Peptides"
   ],
   "Pilinq 2 həftədə bir.": [
     "Пилинг раз в 2 недели.",
@@ -1715,6 +1803,14 @@
     "Ляг на живот, ладони под плечами. На вдохе слегка приподними грудь, локти согнуты и прижаты к телу. Не зажимай поясницу, на выдохе опустись.",
     "Lie on your front with hands under your shoulders. Breathing in, lift your chest a little, elbows bent and close to your body. Don't squeeze your lower back; lower as you breathe out."
   ],
+  "Qarışıq (neytral)": [
+    "Смешанные (нейтральный)",
+    "Mixed (neutral)"
+  ],
+  "Qarışıq dəri. Alın, burun və çənədə (T-zona) yağ çox, yanaqlarda isə normal və ya azdır. Hər zonaya bir az fərqli yanaşmaq olar.": [
+    "Комбинированная кожа. На лбу, носу и подбородке (Т-зона) себума много, на щеках нормально или мало. К каждой зоне можно подходить немного по-разному.",
+    "Combination skin. Your forehead, nose and chin (the T-zone) make more oil, while your cheeks are normal or dry. Each zone can get slightly different care."
+  ],
   "Qasıq və ya diz ağrısında hərəkətin amplitudunu azalt.": [
     "При боли в паху или колене уменьши амплитуду.",
     "Reduce the range if your groin or knee hurts."
@@ -1743,6 +1839,10 @@
     "Консервант, который применяется и в пище; часто вместе с сорбатом калия.",
     "A preservative also used in food; often paired with potassium sorbate."
   ],
+  "Qliserin": [
+    "Глицерин",
+    "Glycerin"
+  ],
   "Qollarda/budlarda kobud düyünlər": [
     "Шершавые бугорки на руках/бёдрах",
     "Rough bumps on arms/thighs"
@@ -1766,6 +1866,10 @@
   "Quru bədən dərisi üçün əl və ayaq kremləri.": [
     "Кремы для рук и стоп при сухой коже.",
     "Hand and foot creams for dry body skin."
+  ],
+  "Quru dəri. Dərin az yağ ifraz edir, ona görə tez dartılır və qabıq verə bilər. Nəmi saxlayan, qidalandırıcı baxım ona rahatlıq verir.": [
+    "Сухая кожа. Кожа вырабатывает мало себума, поэтому быстро стягивается и может шелушиться. Ей комфортен питательный уход, который удерживает влагу.",
+    "Dry skin. Your skin makes little oil, so it feels tight quickly and can flake. Nourishing care that holds in moisture keeps it comfortable."
   ],
   "Quru dəridə səhər yalnız su ilə yaxalamaq da kifayət edə bilər.": [
     "Сухой коже утром может хватить умывания водой.",
@@ -2015,6 +2119,10 @@
     "Загуститель из целлюлозы.",
     "A thickener made from cellulose."
   ],
+  "Sentella": [
+    "Центелла",
+    "Centella"
+  ],
   "Sentelladan alınan aktiv maddə; baryeri və rahatlığı dəstəkləyir.": [
     "Активное вещество из центеллы; поддерживает барьер и комфорт.",
     "An active compound from centella; supports the barrier and comfort."
@@ -2026,6 +2134,10 @@
   "Seramidli bərpaedici krem": [
     "Восстанавливающий крем с церамидами",
     "Barrier repair cream (ceramides)"
+  ],
+  "Seramidlər": [
+    "Церамиды",
+    "Ceramides"
   ],
   "Silikon əsaslı tərkiblər olmasın. Bu, şəxsi seçimdir; silikonlar saç və dəri məhsullarında geniş istifadə olunur.": [
     "Без силиконов. Это личный выбор: силиконы широко используются в средствах для кожи и волос.",
@@ -2066,6 +2178,10 @@
   "Son vaxtlar bunlardan hər hansı birini görmüsən?": [
     "Замечала ли ты недавно что-то из этого?",
     "Have you recently noticed any of these?"
+  ],
+  "Soyuq alt ton. Dərində çəhrayı və mavimtıl çalar üstündür. Adətən gümüşü bəzək, soyuq çəhrayı, gavalı və mavi çalarlar yaraşır. Tonal krem seçəndə çəhrayı alt tonlu çalarlara bax.": [
+    "Холодный подтон. В коже преобладают розовые и голубоватые оттенки. Обычно идут серебро, холодный розовый, сливовый и синий. Тональный крем ищи с розовым подтоном.",
+    "Cool undertone. Pink and bluish hues lead in your skin. Silver jewellery, cool pinks, plum and blue usually suit you. Look for foundation shades with a pink undertone."
   ],
   "Soyuq havada çölə çıxanda, qab yuyanda və təmizlik işlərində əlcək gey.": [
     "Надевай перчатки на холоде, при мытье посуды и уборке.",
@@ -2319,6 +2435,10 @@
     "Упражнение «V»",
     "The V"
   ],
+  "Vakuum": [
+    "Вакуум живота",
+    "Stomach vacuum"
+  ],
   "Vazelin. Dərinin üstündə suyun buxarlanmasını azaldan ən güclü təbəqələrdən birini yaradır.": [
     "Вазелин. Создаёт один из самых эффективных слоёв против испарения воды с кожи.",
     "Petroleum jelly. Forms one of the most effective layers against water loss."
@@ -2443,6 +2563,10 @@
     "Жирная рыба (лосось, скумбрия, кутум) богата омега-3. Старайся есть рыбу 1–2 раза в неделю.",
     "Oily fish (salmon, mackerel, kutum) is rich in omega-3s. Try to eat fish 1–2 times a week."
   ],
+  "Yağlı dəri. Dərin bütün üzdə çox yağ ifraz edir, ona görə gün ərzində parlayır və məsamələr daha çox görünə bilər. Yüngül, balanslaşdıran baxım ona yaraşır.": [
+    "Жирная кожа. Кожа вырабатывает много себума по всему лицу, поэтому днём блестит, а поры могут быть заметнее. Ей подходит лёгкий, балансирующий уход.",
+    "Oily skin. Your skin makes plenty of oil all over, so it gets shiny during the day and pores can look more visible. Light, balancing care suits it."
+  ],
   "Yağlı spirt; kremin teksturasını və yumşaqlığını təmin edir.": [
     "Жирный спирт; отвечает за текстуру и мягкость крема.",
     "A fatty alcohol that gives cream its texture and softness."
@@ -2462,6 +2586,10 @@
   "Yağı alnından və gicgahlarından uzaq tut: orada səpgiyə səbəb ola bilər.": [
     "Держи масло подальше от лба и висков — там оно может вызвать высыпания.",
     "Keep oil away from your forehead and temples, where it can cause breakouts."
+  ],
+  "Yaşıl (isti)": [
+    "Зелёные (тёплый)",
+    "Green (warm)"
   ],
   "Yaşıl çay antioksidant olan katexinlər ehtiva edir. Şəkərsiz iç; kofeininə diqqət et.": [
     "Зелёный чай содержит катехины-антиоксиданты. Пей без сахара и помни о кофеине.",
@@ -2535,9 +2663,21 @@
     "Бережное расчёсывание",
     "Gentle detangling"
   ],
+  "Yumşaq gel təmizləyici, yüngül gel-krem; yanaqlar quruyanda onlara bir az daha qidalandırıcı krem.": [
+    "Мягкий очищающий гель, лёгкий гель-крем; если щёки сохнут — на них чуть более питательный крем.",
+    "A gentle gel cleanser, a light gel-cream; a slightly richer cream on your cheeks when they feel dry."
+  ],
+  "Yumşaq köpüklənən təmizləyici, yüngül gel və ya fluid, məsamələri tıxamayan (qeyri-komedogen) məhsullar.": [
+    "Мягкое пенящееся очищение, лёгкий гель или флюид, некомедогенные средства.",
+    "A gentle foaming cleanser, a light gel or fluid, non-comedogenic products."
+  ],
   "Yumşaq təmizləyici": [
     "Мягкое очищающее средство",
     "Gentle cleanser"
+  ],
+  "Yumşaq təmizləyici və yüngül krem və ya losyon. Yayda daha yüngül, qışda daha qidalandırıcı seçə bilərsən.": [
+    "Мягкое очищение и лёгкий крем или лосьон. Летом можно легче, зимой — питательнее.",
+    "A gentle cleanser and a light cream or lotion. Go lighter in summer and richer in winter."
   ],
   "Yumşaq, kremli köpük verən təmizləyici; sulfat deyil.": [
     "Мягкое ПАВ с кремовой пеной; не сульфат.",
@@ -2650,6 +2790,10 @@
     "На животе, руки вперёд. Поочерёдно приподнимай противоположные руку и ногу, дыхание ровное.",
     "Face down, arms forward. Lift the opposite arm and leg in small alternating moves, breathing evenly."
   ],
+  "Üzün tez qızarır. Çox isti su və sərt skrablar əvəzinə ılıq su və yumşaq toxunuş seç.": [
+    "Лицо быстро краснеет. Вместо горячей воды и жёстких скрабов выбирай тёплую воду и мягкие движения.",
+    "Your face flushes easily. Choose lukewarm water and a gentle touch instead of hot water and harsh scrubs."
+  ],
   "Üzünü gündə iki dəfədən çox yumaq baryeri zəiflədə bilər.": [
     "Умывание чаще двух раз в день может ослабить барьер.",
     "Washing more than twice a day can weaken the skin barrier."
@@ -2685,6 +2829,10 @@
   "İndi sənin üçün ən vacib olan məsələləri seç.": [
     "Выбери самые важные для тебя сейчас задачи.",
     "Pick what matters most to you right now."
+  ],
+  "İsti alt ton. Dərində sarı və qızılı çalar üstündür. Adətən qızılı bəzək, şaftalı, mərcan və terrakota çalarları yaraşır. Tonal krem seçəndə sarı və ya qızılı alt tonlu çalarlara bax.": [
+    "Тёплый подтон. В коже преобладают жёлтые и золотистые оттенки. Обычно идут золото, персиковый, коралловый и терракотовый. Тональный крем ищи с жёлтым или золотистым подтоном.",
+    "Warm undertone. Yellow and golden hues lead in your skin. Gold jewellery, peach, coral and terracotta usually suit you. Look for foundation shades with a yellow or golden undertone."
   ],
   "İstidə, isti içkidən, ədviyyatlı yeməkdən və ya həyəcandan sonra üzün tez qızarır və qızartı uzun qalır?": [
     "Краснеет ли лицо быстро и надолго от жары, горячих напитков, острой еды или волнения?",

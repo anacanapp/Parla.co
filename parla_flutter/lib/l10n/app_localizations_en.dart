@@ -2737,4 +2737,40 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get coachEnergyHigh => 'High';
+
+  @override
+  String get skinProfileTitle => 'Your skin profile';
+
+  @override
+  String get skinProfileSkinType => 'Skin type';
+
+  @override
+  String get skinProfileUndertone => 'Undertone (likely)';
+
+  @override
+  String get skinProfileSensitivity => 'Sensitivity';
+
+  @override
+  String get skinProfileSun => 'Sun';
+
+  @override
+  String get skinProfileTextures => 'Textures that suit you';
+
+  @override
+  String get skinProfileIngredients => 'Ingredients to look for';
+
+  @override
+  String get skinProfileIngredientsNote =>
+      'These are general examples. Try any new product on a small patch first.';
+
+  @override
+  String get skinProfileNote =>
+      'This is a guide based on your answers, not a medical examination. If something about your skin worries you, see a dermatologist.';
+
+  @override
+  String get skinProfileEmpty =>
+      'Answer the skin quiz first to see your skin profile.';
+
+  @override
+  String get skinProfileRetake => 'Take the quiz again';
 }

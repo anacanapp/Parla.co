@@ -799,5 +799,16 @@
   "coachEnergy": "Shu kunlarda energiyang qanday?",
   "coachEnergyLow": "Kam",
   "coachEnergyMedium": "Oʻrtacha",
-  "coachEnergyHigh": "Koʻp"
+  "coachEnergyHigh": "Koʻp",
+  "skinProfileTitle": "Teri profiling",
+  "skinProfileSkinType": "Teri turi",
+  "skinProfileUndertone": "Ost ton (taxminiy)",
+  "skinProfileSensitivity": "Sezgirlik",
+  "skinProfileSun": "Quyosh",
+  "skinProfileTextures": "Senga mos teksturalar",
+  "skinProfileIngredients": "Qidirsa bo'ladigan tarkibiy qismlar",
+  "skinProfileIngredientsNote": "Bular umumiy misollar. Yangi mahsulotni avval kichik joyda sinab ko'r.",
+  "skinProfileNote": "Bu javoblaringga asoslangan yo'riqnoma, tibbiy ko'rik emas. Teringdan xavotiring bo'lsa, dermatologga murojaat qil.",
+  "skinProfileEmpty": "Teri profilingni ko'rish uchun avval teri testiga javob ber.",
+  "skinProfileRetake": "Testni qayta topshirish"
 }

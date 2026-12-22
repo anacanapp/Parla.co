@@ -35,6 +35,8 @@ const textsKk = <String, String>{
       'Аллергиямен ең жиі байланыстырылатын консерванттар (мыс. метилизотиазолинон) белгіленеді.',
   'Aloe vera şirəsi; dərini nəmləndirir və sərinləşdirir.':
       'Алоэ вера шырыны; теріні ылғалдандырып, салқындатады.',
+  'Alt tonu yoxlamaq üçün gün işığında üzünün yanında ağ və krem rəngli parça tut: ağ daha çox yaraşırsa soyuq, krem daha çox yaraşırsa isti, ikisi də yaraşırsa neytral ola bilər.':
+      'Астыңғы реңкті тексеру үшін күндізгі жарықта бетіңнің жанына ақ және кремді түсті мата ұста: ақ көбірек жараса — суық, кремді көбірек жараса — жылы, екеуі де жараса — бейтарап болуы мүмкін.',
   'Alçaq hamla': 'Төмен лунж',
   'Alın hamarlama': 'Маңдайды тегістеу',
   'Alın, burun, çənə parlayır, yanaqlar normal və ya quru':
@@ -82,6 +84,8 @@ const textsKk = <String, String>{
   'Ayaq üstə önə əyilmə': 'Тік тұрып алға еңкею',
   'Ayaq üstə əyilmə': 'Тік тұрып иілу',
   'Ayaqla dairə': 'Аяқпен шеңбер',
+  'Ayaqlar omba genişliyində, dizlər yumşaq, əllər budlarda, bədən bir az önə əyilsin. Burnundan nəfəs al, ağzından tam ver, sonra göbəyini içəri və yuxarı, onurğaya doğru çək və saxla. Çiyinlər rahat, kürək düz. Buraxıb sakit nəfəs al.':
+      'Аяқтар жамбас енімен, тізелер сәл бүгілген, қолдар санда, дене сәл алға иілсін. Мұрныңмен дем ал, аузыңмен толық шығар, содан кейін кіндігіңді ішке және жоғары, омыртқаға қарай тартып ұста. Иықтар еркін, арқа түзу. Босатып, тыныш дем ал.',
   'Ayaqlar çiyin genişliyində. Ombanı arxaya ver, dizlər ayaq barmaqları istiqamətində. Dabanlardan itələyib qalx.':
       'Аяқтар иық енінде. Жамбасты артқа жібер, тізелер аяқ саусақтары бағытында. Өкшемен итеріп көтеріл.',
   'Ayaqları geniş aç, barmaqlar bir az çölə. Kürək düz, aşağı en və ombanı sıxaraq qalx.':
@@ -248,6 +252,7 @@ const textsKk = <String, String>{
       'Кейбір зерттеулерде сиыр сүті (майлы, аз майлы және майсыз) бөртпелермен байланыстырылған. Йогурт пен ірімшік үшін мұндай байланыс табылмаған; өзгерістерді дәрігермен талқыла.',
   'Bəzi məhsullarda': 'Кейбір өнімдерде',
   'Bəzən': 'Кейде',
+  'C vitamini': 'C дәрумені',
   'C vitamini ilə zəngin qidalar (bibər, kivi, sitrus) dərinin kollagen istehsalında rol oynayır.':
       'С дәруменіне бай тағамдар (бұрыш, киви, цитрус) терінің коллаген өндіруінде рөл атқарады.',
   'C vitamini serumu': 'С дәрумені сарысуы',
@@ -352,10 +357,14 @@ const textsKk = <String, String>{
       'Темір тапшылығы шаштың түсуімен байланыстырылады. Темірге бай тағамдарды (жасымық, саумалдық, қызыл ет) С дәрумені бар тағамдармен бірге же. Түсу жалғаса берсе, талдау үшін дәрігерге жүгін.',
   'Dəri baryerində təbii olan lipid; seramidlərlə birlikdə baryeri dəstəkləyir.':
       'Тері тосқауылында табиғи түрде болатын липид; керамидтермен бірге тосқауылды қолдайды.',
+  'Dəri profilində alt tonunu və sənə yaraşan çalarları buna görə yazırıq.':
+      'Тері профиліңде астыңғы реңкіңді және саған жарасатын түстерді осыған қарай жазамыз.',
   'Dəri qulluğu': 'Тері күтімі',
   'Dəri qulluğu, deodorant': 'Тері күтімі, дезодорант',
   'Dəri qulluğu, nəmlik saxlayıcı': 'Тері күтімі, ылғал ұстағыш',
   'Dəri qulluğu, sakitləşdirici': 'Тері күтімі, тыныштандырғыш',
+  'Dəri tipin hələ bəlli deyil. Üzünü yumşaq təmizləyici ilə yu və 1–2 saat heç nə sürtmə: dartılırsa quru, hər yeri parlayırsa yağlı, yalnız alın, burun və çənə parlayırsa qarışıq ola bilər.':
+      'Тері түрің әлі анық емес. Бетіңді жұмсақ тазартқышпен жуып, 1–2 сағат ештеңе жақпа: тартылса — құрғақ, барлық жері жылтыраса — майлы, тек маңдай, мұрын және иек жылтыраса — аралас болуы мүмкін.',
   'Dəri və saç qulluğu': 'Тері және шаш күтімі',
   'Dəri üçün başqa həb: antibiotik və ya hormonal':
       'Теріге арналған басқа таблетка: антибиотик немесе гормондық',
@@ -363,12 +372,24 @@ const textsKk = <String, String>{
       'Тері үшін таблетка ішіп жүргенде күшті белсенді заттарды кейінге қалдырамыз. Кейбір антибиотиктер теріні күнге сезімтал етеді: SPF-ті ұмытпа.',
   'Dəridə təbii olaraq olan maddə; suyu saxlayaraq dərini dolu və nəmli göstərir.':
       'Теріде табиғи түрде болатын зат; суды ұстап, теріні толық әрі ылғалды көрсетеді.',
+  'Dərin asan qaralır, amma günəş yenə də ona təsir edir. Hər gün geniş spektrli SPF 30 və ya daha yüksəyini sürt.':
+      'Терің оңай тотығады, бірақ күн оған бәрібір әсер етеді. Күн сайын кең спектрлі SPF 30 немесе одан жоғарысын жақ.',
+  'Dərin bəzən reaksiya verir. Yeni məhsulları bir-bir əlavə et ki, hansının yaraşmadığını görəsən.':
+      'Терің кейде реакция береді. Қайсысы саған жараспайтынын көру үшін жаңа өнімдерді бір-бірлеп қос.',
+  'Dərin demək olar ki, yanmır, amma günəş ləkə yarada bilər. Hər gün geniş spektrli SPF 30 və ya daha yüksəyini sürt.':
+      'Терің күнге күймейді дерлік, бірақ күн дақ қалдыруы мүмкін. Күн сайын кең спектрлі SPF 30 немесе одан жоғарысын жақ.',
+  'Dərin günəşdə tez yanır. Hər gün geniş spektrli SPF 50 sürt və uzun müddət çöldə olanda 2 saatdan bir yenilə.':
+      'Терің күн астында тез күйеді. Күн сайын кең спектрлі SPF 50 жақ және ұзақ уақыт далада болғанда әр 2 сағат сайын жаңарт.',
   'Dərin hələ bir az nəmkən noxud boyda kremi üzünə və boynuna yay.':
       'Терің әлі сәл ылғал кезде бұршақтай кремді бетіңе және мойныңа жақ.',
   'Dərin nəfəs alın. Nəfəs verərkən ağzı geniş açın, dili çənəyə doğru çıxarın, gözləri geniş açıb yuxarı baxın.':
       'Терең дем алыңыз. Дем шығарғанда аузыңызды кең ашып, тіліңізді иекке қарай шығарыңыз, көзіңізді кең ашып, жоғары қараңыз.',
+  'Dərin tez reaksiya verir. Ətirsiz, qısa tərkibli məhsullar seç və hər yeni məhsulu əvvəlcə kiçik sahədə sına.':
+      'Терің тез реакция береді. Хош иіссіз, құрамы қысқа өнімдерді таңда және әр жаңа өнімді алдымен кішкентай аймақта сынап көр.',
   'Dərin tez yanır: geniş spektrli SPF 50 seç və çöldə hər 2 saatdan bir təzələ.':
       'Терің тез күйеді: кең спектрлі SPF 50 таңда және далада әр 2 сағат сайын қайта жақ.',
+  'Dərin əvvəl yanır, sonra qaralır. Hər gün geniş spektrli SPF 50 sürt və uzun müddət çöldə olanda 2 saatdan bir yenilə.':
+      'Терің алдымен күйеді, содан кейін тотығады. Күн сайын кең спектрлі SPF 50 жақ және ұзақ уақыт далада болғанда әр 2 сағат сайын жаңарт.',
   'Dərin, ağrılı, çapıq qoyan sızanaqlar':
       'Тыртық қалдыратын терең, ауыратын безеулер',
   'Dərini dartmayın.': 'Теріні тартпаңыз.',
@@ -418,11 +439,14 @@ const textsKk = <String, String>{
   'Gicgah masajı': 'Самайды уқалау',
   'Göbələk və maya artmasının qarşısını alan yumşaq konservant.':
       'Саңырауқұлақ пен ашытқының өсуіне жол бермейтін жұмсақ консервант.',
+  'Göy, bənövşəyi (soyuq)': 'Көк, күлгін (суық)',
   'Göz almasına toxunmayın.': 'Көз алмасына тимеңіз.',
   'Güclü köpüklənən sulfatlı təmizləyicilər olmasın. Quru dəri və boyanmış saç üçün tez-tez seçilir.':
       'Қатты көпіретін сульфатты тазартқыштар болмасын. Құрғақ тері мен боялған шаш үшін жиі таңдалады.',
   'Güclü köpüklənən təmizləyici; uzun təmasda həssas dərini qıcıqlandıra bilər.':
       'Қатты көпіретін тазартқыш; ұзақ жанасқанда сезімтал теріні тітіркендіруі мүмкін.',
+  'Gün işığında biləyinin içindəki damarlar hansı rəngdə görünür?':
+      'Күндізгі жарықта білегіңнің ішкі жағындағы тамырлар қандай түсті болып көрінеді?',
   'Gün ərzində ehtiyac olduqca sürt. Gündüz SPF-li balzam seç.':
       'Күні бойы қажет болған сайын жақ. Күндіз SPF бар бальзам таңда.',
   'Gündə 100 dəfə daramaq faydalı deyil — bu mifdir, saç uclarını parçalayır.':
@@ -439,6 +463,8 @@ const textsKk = <String, String>{
       'Жүктілік кезінде шалқаңнан ұзақ жатпа; дәрігермен кеңес.',
   'Hamiləlikdə dizlərini geniş aç; diz zədəsində altına yastıq qoy.':
       'Жүктілік кезінде тізелеріңді кең аш; тізе жарақатында астына жастық қой.',
+  'Hamiləlikdə etmə. Doğuşdan sonra yalnız həkim və ya fizioterapevt icazəsi ilə et. Yüksək təzyiq, ürək problemi və ya yırtıq varsa etmə. Yeməkdən ən azı 2 saat sonra et; başın gicəllənsə və ya ağrı olsa dayan.':
+      'Жүктілік кезінде жасама. Босанғаннан кейін тек дәрігердің немесе физиотерапевтің рұқсатымен жаса. Қан қысымың жоғары болса, жүрек ауруы немесе грыжа болса, жасама. Тамақтан кейін кемінде 2 сағаттан соң жаса; басың айналса немесе ауырса, тоқта.',
   'Hamiləlikdə sol yanı üstə uzan.': 'Жүктілік кезінде сол бүйіріңмен жат.',
   'Hamiləlikdə və bel ağrısında etmə.':
       'Жүктілік кезінде және бел ауырғанда жасама.',
@@ -479,6 +505,7 @@ const textsKk = <String, String>{
       'Жануар текті құрамдас болмасын. INCI тізімі кейбір заттардың шығу тегін көрсетпейді, сондықтан бұл тексеру шамамен ғана.',
   'Heç biri': 'Ешқайсысы',
   'Heç vaxt': 'Ешқашан',
+  'Hialuron turşusu': 'Гиалурон қышқылы',
   'Hialuron turşusunun duz forması. Dərinin üst qatında suyu saxlayır. “Turşu” adına baxmayaraq pilinq etmir.':
       'Гиалурон қышқылының тұз түрі. Терінің үстіңгі қабатында суды ұстайды. «Қышқыл» деген атауына қарамастан, пилинг жасамайды.',
   'Həftədə 1 axşam təmiz quru dəriyə sürt, sonra krem. Həmin axşam retinoid istifadə etmə.':
@@ -545,6 +572,8 @@ const textsKk = <String, String>{
   'Kremdən əvvəl 2–3 damcı sürt. Səhər və ya axşam istifadə edə bilərsən.':
       'Кремнен бұрын 2–3 тамшы жақ. Таңертең немесе кешке қолдана аласың.',
   'Kremi qatılaşdırır və sabit saxlayır.': 'Кремді қоюлатып, тұрақты ұстайды.',
+  'Kremli və ya süd kimi yumşaq təmizləyici, qalın krem və ya balzam.':
+      'Кремді немесе сүт тәрізді жұмсақ тазартқыш, қою крем немесе бальзам.',
   'Körpü': 'Көпір',
   'Kürək və baş divarda. Qolları "W" şəklində divar boyu yuxarı-aşağı sürüşdür.':
       'Арқа мен бас қабырғада. Қолдарды «W» пішінінде қабырға бойымен жоғары-төмен сырғыт.',
@@ -583,6 +612,8 @@ const textsKk = <String, String>{
       'Лимон қышқылы. Әдетте аз мөлшерде, өнімнің pH деңгейін теріге сәйкестендіру үшін.',
   'Ləkə qalmağa meyilli dəriyə gündəlik SPF və yumşaq aktivlər seçirik.':
       'Дақ қалуға бейім теріге күнделікті SPF пен жұмсақ белсенді заттар таңдаймыз.',
+  'Ləkə qalmağa meyillisən, ona görə SPF xüsusilə vacibdir.':
+      'Сенде дақ қалуға бейімділік бар, сондықтан SPF ерекше маңызды.',
   'Ləkələr üçün səhər C vitamini, axşam azelain turşusu. SPF hər gün.':
       'Дақтарға таңертең С дәрумені, кешке азелаин қышқылы. SPF күн сайын.',
   'Ləkələr, qeyri-bərabər ton': 'Дақтар, біркелкі емес рең',
@@ -631,10 +662,15 @@ const textsKk = <String, String>{
       'Анар полифенолдарға бай. Дәндерін салатқа және йогуртқа қос.',
   'Narincı və tünd yaşıl tərəvəzlər (yerkökü, balqabaq, ispanaq) A vitamini mənbəyidir; A vitamini dəri hüceyrələrinin normal yenilənməsi üçün lazımdır.':
       'Қызғылт сары және қою жасыл көкөністер (сәбіз, асқабақ, саумалдық) А дәруменінің көзі; А дәрумені тері жасушаларының қалыпты жаңаруы үшін қажет.',
+  'Neytral alt ton. Dərində soyuq və isti çalarlar balanslıdır, ona görə həm gümüşü, həm qızılı yaraşa bilər. Tonal krem seçəndə neytral alt tonlu çalarlara bax.':
+      'Бейтарап астыңғы реңк. Теріңде суық және жылы реңктер теңгерімде, сондықтан саған күміс те, алтын да жарасуы мүмкін. Тональды крем таңдағанда бейтарап астыңғы реңкті түстерге қара.',
+  'Niasinamid': 'Ниацинамид',
   'Niasinamid serumu': 'Ниацинамид сарысуы',
   'Niasinamid yağ ifrazını balanslaşdırmağa kömək edir.':
       'Ниацинамид май бөлінуін теңестіруге көмектеседі.',
   'Normal': 'Қалыпты',
+  'Normal dəri. Yağ və nəm balansdadır: dərin nə dartılır, nə parlayır. Əsas məqsəd bu balansı qorumaqdır.':
+      'Қалыпты тері. Май мен ылғал теңгерімде: терің не тартылмайды, не жылтырамайды. Басты мақсат — осы теңгерімді сақтау.',
   'Nəfəs alarkən qolları yanlardan yuxarı qaldır, nəfəs verərkən endir. Hərəkəti nəfəslə birləşdir, çiyinləri qulaqlardan uzaq saxla.':
       'Дем алғанда қолдарды бүйірден жоғары көтер, дем шығарғанда түсір. Қозғалысты тыныспен ұштастыр, иықтарды құлақтан алшақ ұста.',
   'Nəfəsini saxlama; yüksək qan təzyiqin varsa, qısa müddət et.':
@@ -667,11 +703,13 @@ const textsKk = <String, String>{
       'PHA. Өте жұмсақ пилинг жасайтын және ылғалдандыратын қышқыл; сезімтал теріге жақсырақ жағады.',
   'PPD allergiyası: saç boyası seçməzdən əvvəl həkiminlə danış və tərkibdə p-fenilendiamin (PPD) olub-olmadığını yoxla.':
       'PPD аллергиясы: шаш бояуын таңдамас бұрын дәрігеріңмен сөйлес және құрамында п-фенилендиамин (PPD) бар-жоғын тексер.',
+  'Pantenol': 'Пантенол',
   'Parabensiz': 'Парабенсіз',
   'Parlaqlıq yoxdur': 'Жарқылы жоқ',
   'Parlaqlıq üçün həftəlik maska.': 'Жарқыл үшін апталық маска.',
   'Peptid — amin turşularının qısa zənciri. Dərinin elastik görünməsi üçün kremlərə əlavə edilir.':
       'Пептид — амин қышқылдарының қысқа тізбегі. Терінің серпімді көрінуі үшін кремдерге қосылады.',
+  'Peptidlər': 'Пептидтер',
   'Pilinq 2 həftədə bir.': 'Пилинг 2 аптада бір рет.',
   'Pilinq yumşaq və 2 həftədə bir: güclü pilinq də ləkə qoya bilər.':
       'Пилинг жұмсақ және 2 аптада бір рет болсын: күшті пилинг те дақ қалдыруы мүмкін.',
@@ -693,6 +731,9 @@ const textsKk = <String, String>{
   'Qara nöqtələr, tıxanmış məsamələr': 'Қара нүктелер, бітелген тері тесіктері',
   'Qarnı üstə uzan, əllər çiyinlərin altında. Nəfəs alarkən sinəni bir az qaldır, dirsəklər bükülü və bədənə yaxın qalsın. Belini sıxma, nəfəs verərkən en.':
       'Етпетіңнен жат, қолдар иықтың астында. Дем алғанда кеудеңді сәл көтер, шынтақтар бүгулі және денеге жақын қалсын. Беліңді қыспа, дем шығарғанда түс.',
+  'Qarışıq (neytral)': 'Аралас (бейтарап)',
+  'Qarışıq dəri. Alın, burun və çənədə (T-zona) yağ çox, yanaqlarda isə normal və ya azdır. Hər zonaya bir az fərqli yanaşmaq olar.':
+      'Аралас тері. Маңдай, мұрын және иекте (T-аймақ) май көп, ал ұрттарда қалыпты немесе аз. Әр аймаққа сәл басқаша күтім жасауға болады.',
   'Qasıq və ya diz ağrısında hərəkətin amplitudunu azalt.':
       'Шап немесе тізе ауырса, қозғалыс ауқымын азайт.',
   'Qatılaşdırıcı': 'Қоюлатқыш',
@@ -703,6 +744,7 @@ const textsKk = <String, String>{
   'Qaşınır, qızarır': 'Қышиды, қызарады',
   'Qidalarda da istifadə olunan konservant; adətən kalium sorbatla birlikdə gəlir.':
       'Тағамдарда да қолданылатын консервант; әдетте калий сорбатымен бірге келеді.',
+  'Qliserin': 'Глицерин',
   'Qollarda/budlarda kobud düyünlər': 'Қолдағы/сандағы кедір-бұдыр түйіршіктер',
   'Qolları yuxarı uzat. Bir dizi qaldırarkən qolları dizə doğru endir. Tərəfləri növbələ.':
       'Қолдарды жоғары соз. Бір тізені көтергенде қолдарды тізеге қарай түсір. Жақтарды кезектестір.',
@@ -712,6 +754,8 @@ const textsKk = <String, String>{
   'Quru': 'Құрғақ',
   'Quru bədən dərisi üçün əl və ayaq kremləri.':
       'Құрғақ дене терісіне арналған қол және аяқ кремдері.',
+  'Quru dəri. Dərin az yağ ifraz edir, ona görə tez dartılır və qabıq verə bilər. Nəmi saxlayan, qidalandırıcı baxım ona rahatlıq verir.':
+      'Құрғақ тері. Терің аз май шығарады, сондықтан тез тартылып, қабыршақтануы мүмкін. Ылғалды ұстайтын, қоректендіретін күтім оны жайлы етеді.',
   'Quru dəridə səhər yalnız su ilə yaxalamaq da kifayət edə bilər.':
       'Құрғақ теріде таңертең тек сумен шаю да жеткілікті болуы мүмкін.',
   'Quru dəriyə 3–4 damcı sürt, 1 dəqiqə gözlə, sonra kremə keç.':
@@ -812,11 +856,13 @@ const textsKk = <String, String>{
   'Seboreik dermatitdə kəpək əleyhinə şampun həftədə 2 dəfə; həkimin başqa vasitə yazıbsa, onu istifadə et.':
       'Себореялық дерматитте қайызғаққа қарсы сусабын аптасына 2 рет; дәрігер басқа құрал жазса, соны қолдан.',
   'Sellülozdan alınan qatılaşdırıcı.': 'Целлюлозадан алынатын қоюлатқыш.',
+  'Sentella': 'Центелла',
   'Sentelladan alınan aktiv maddə; baryeri və rahatlığı dəstəkləyir.':
       'Центелладан алынатын белсенді зат; тосқауыл мен жайлылықты қолдайды.',
   'Seramid — dəri baryerinin “təməl daşı” olan lipidlərdən biri. Nəmi saxlamağa kömək edir.':
       'Керамид — тері тосқауылының «іргетасы» болып табылатын липидтердің бірі. Ылғалды ұстауға көмектеседі.',
   'Seramidli bərpaedici krem': 'Керамиді бар қалпына келтіретін крем',
+  'Seramidlər': 'Керамидтер',
   'Silikon əsaslı tərkiblər olmasın. Bu, şəxsi seçimdir; silikonlar saç və dəri məhsullarında geniş istifadə olunur.':
       'Силикон негізді құрамдастар болмасын. Бұл — жеке таңдау; силикондар шаш пен тері өнімдерінде кең қолданылады.',
   'Silikon. Dəridə və saçda hamar, ipəkvəri təbəqə yaradır, nəm itkisini azaldır.':
@@ -835,6 +881,8 @@ const textsKk = <String, String>{
       'Скрабпен ысқылағаннан гөрі қышқылды пилинг жұмсағырақ.',
   'Son vaxtlar bunlardan hər hansı birini görmüsən?':
       'Соңғы кезде осылардың бірін байқадың ба?',
+  'Soyuq alt ton. Dərində çəhrayı və mavimtıl çalar üstündür. Adətən gümüşü bəzək, soyuq çəhrayı, gavalı və mavi çalarlar yaraşır. Tonal krem seçəndə çəhrayı alt tonlu çalarlara bax.':
+      'Суық астыңғы реңк. Теріңде қызғылт және көгілдір реңктер басым. Әдетте күміс әшекейлер, суық қызғылт, қара өрік және көк реңктер жарасады. Тональды крем таңдағанда қызғылт астыңғы реңкті түстерге қара.',
   'Soyuq havada çölə çıxanda, qab yuyanda və təmizlik işlərində əlcək gey.':
       'Суық күні далаға шыққанда, ыдыс жуғанда және тазалық жұмыстарында қолғап ки.',
   'Spirtli içkilər dərini susuzlaşdıra və qızartını artıra bilər. Nə qədər az olsa, bir o qədər yaxşıdır.':
@@ -939,6 +987,7 @@ const textsKk = <String, String>{
   'Uşaq duruşu': 'Бала қалпы',
   'Uşaq pozası': 'Бала қалпы',
   'V hərəkəti': 'V қозғалысы',
+  'Vakuum': 'Вакуум',
   'Vazelin. Dərinin üstündə suyun buxarlanmasını azaldan ən güclü təbəqələrdən birini yaradır.':
       'Вазелин. Тері бетінде судың булануын азайтатын ең күшті қабаттардың бірін түзеді.',
   'Vegan': 'Веган',
@@ -987,6 +1036,8 @@ const textsKk = <String, String>{
   'Yağlı': 'Майлы',
   'Yağlı balıq (somon, skumbriya, kütüm) omeqa-3 yağ turşuları ilə zəngindir. Həftədə 1–2 dəfə balıq yeməyə çalış.':
       'Майлы балық (лосось, скумбрия, каспий шабағы) омега-3 май қышқылдарына бай. Аптасына 1–2 рет балық жеуге тырыс.',
+  'Yağlı dəri. Dərin bütün üzdə çox yağ ifraz edir, ona görə gün ərzində parlayır və məsamələr daha çox görünə bilər. Yüngül, balanslaşdıran baxım ona yaraşır.':
+      'Майлы тері. Терің бүкіл бетте көп май шығарады, сондықтан күні бойы жылтырайды және кеуектер көбірек байқалуы мүмкін. Жеңіл, теңгерімдейтін күтім оған жарасады.',
   'Yağlı spirt; kremin teksturasını və yumşaqlığını təmin edir.':
       'Майлы спирт; кремнің құрылымы мен жұмсақтығын қамтамасыз етеді.',
   'Yağlı təmizləyici / misel su': 'Гидрофильді май / мицеллярлы су',
@@ -996,6 +1047,7 @@ const textsKk = <String, String>{
       'Майлы және бөртпеге бейім теріге арналған. Құрғақтық болса, жиілігін азайт.',
   'Yağı alnından və gicgahlarından uzaq tut: orada səpgiyə səbəb ola bilər.':
       'Майды маңдайыңнан және самайыңнан аулақ ұста: ол жерде бөртпе тудыруы мүмкін.',
+  'Yaşıl (isti)': 'Жасыл (жылы)',
   'Yaşıl çay antioksidant olan katexinlər ehtiva edir. Şəkərsiz iç; kofeininə diqqət et.':
       'Жасыл шайда антиоксидант катехиндер бар. Қантсыз іш; құрамындағы кофеинге назар аудар.',
   'Yaşıl çay ekstraktı; antioksidant və rahatladıcı komponent.':
@@ -1024,7 +1076,13 @@ const textsKk = <String, String>{
   'Yumşaldıcı, qoruyucu təbəqə': 'Жұмсартқыш, қорғаныш қабат',
   'Yumşaq bədən təmizləyicisi': 'Денеге арналған жұмсақ тазартқыш',
   'Yumşaq daranma': 'Жұмсақ тарау',
+  'Yumşaq gel təmizləyici, yüngül gel-krem; yanaqlar quruyanda onlara bir az daha qidalandırıcı krem.':
+      'Жұмсақ гель тазартқыш, жеңіл гель-крем; ұрттарың құрғағанда оларға сәл қоректендіретін крем.',
+  'Yumşaq köpüklənən təmizləyici, yüngül gel və ya fluid, məsamələri tıxamayan (qeyri-komedogen) məhsullar.':
+      'Жұмсақ көбіктенетін тазартқыш, жеңіл гель немесе флюид, кеуектерді бітемейтін (комедогенді емес) өнімдер.',
   'Yumşaq təmizləyici': 'Жұмсақ тазартқыш',
+  'Yumşaq təmizləyici və yüngül krem və ya losyon. Yayda daha yüngül, qışda daha qidalandırıcı seçə bilərsən.':
+      'Жұмсақ тазартқыш және жеңіл крем немесе лосьон. Жазда жеңілірек, қыста қоректендіретінін таңдай аласың.',
   'Yumşaq, kremli köpük verən təmizləyici; sulfat deyil.':
       'Жұмсақ, кремді көбік беретін тазартқыш; сульфат емес.',
   'Yüngül yan addımlarla irəli yumruq vur, qarnı sıx. Çiyinləri gərginləşdirmə.':
@@ -1080,6 +1138,8 @@ const textsKk = <String, String>{
       'Етпетіңнен жат. Қолдар мен аяқтарды еденнен сәл көтер, мойынды ұзын ұста. Баяу түс.',
   'Üzü üstə, qollar irəli. Əks qol və ayağı kiçik hərəkətlə növbə ilə qaldır, nəfəsi sabit saxla.':
       'Етпетіңнен, қолдар алға. Қарама-қарсы қол мен аяқты шағын қозғалыспен кезекпен көтер, тынысты тұрақты ұста.',
+  'Üzün tez qızarır. Çox isti su və sərt skrablar əvəzinə ılıq su və yumşaq toxunuş seç.':
+      'Бетің тез қызарады. Тым ыстық су мен қатты скрабтардың орнына жылы су мен жұмсақ жанасуды таңда.',
   'Üzünü gündə iki dəfədən çox yumaq baryeri zəiflədə bilər.':
       'Бетіңді күніне екі реттен көп жуу тосқауылды әлсіретуі мүмкін.',
   'Üzünü yumşaq təmizləyici ilə yuyandan 1–2 saat sonra, heç nə sürtmədən dərin necə olur?':
@@ -1095,6 +1155,8 @@ const textsKk = <String, String>{
       'Ұсақ әжімдерге ретиноид (жүктілік ережесі басым).',
   'İndi sənin üçün ən vacib olan məsələləri seç.':
       'Қазір сен үшін ең маңызды мәселелерді таңда.',
+  'İsti alt ton. Dərində sarı və qızılı çalar üstündür. Adətən qızılı bəzək, şaftalı, mərcan və terrakota çalarları yaraşır. Tonal krem seçəndə sarı və ya qızılı alt tonlu çalarlara bax.':
+      'Жылы астыңғы реңк. Теріңде сары және алтын реңктер басым. Әдетте алтын әшекейлер, шабдалы, маржан және терракота реңктері жарасады. Тональды крем таңдағанда сары немесе алтын астыңғы реңкті түстерге қара.',
   'İstidə, isti içkidən, ədviyyatlı yeməkdən və ya həyəcandan sonra üzün tez qızarır və qızartı uzun qalır?':
       'Ыстықта, ыстық сусыннан, ащы тағамнан немесе толқудан кейін бетің тез қызарып, қызару ұзақ қала ма?',
   'İstidən qoruyucu addımı buna görə əlavə edirik.':

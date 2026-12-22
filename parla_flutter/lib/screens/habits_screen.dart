@@ -129,6 +129,18 @@ class _HabitsBody extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 14),
+          if (answers != null && skinProfileOf(answers!).isNotEmpty) ...[
+            Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: _SmokyCapsule(
+                key: const ValueKey('habits-skin-profile'),
+                label: l10n.skinProfileTitle,
+                icon: ParlaIconName.scan,
+                onPressed: () => context.go(Routes.skinProfile),
+              ),
+            ),
+            const SizedBox(height: 14),
+          ],
           RoutinesSection(
             key: ValueKey('routines-${query['area']}-${query['slot']}'),
             initialArea: RoutineArea.values

@@ -2724,4 +2724,40 @@ class AppLocalizationsKy extends AppLocalizations {
 
   @override
   String get coachEnergyHigh => 'Көп';
+
+  @override
+  String get skinProfileTitle => 'Териңдин профили';
+
+  @override
+  String get skinProfileSkinType => 'Тери түрү';
+
+  @override
+  String get skinProfileUndertone => 'Астыңкы түс (болжол)';
+
+  @override
+  String get skinProfileSensitivity => 'Сезгичтик';
+
+  @override
+  String get skinProfileSun => 'Күн';
+
+  @override
+  String get skinProfileTextures => 'Сага ылайык текстуралар';
+
+  @override
+  String get skinProfileIngredients => 'Издей турган курамдар';
+
+  @override
+  String get skinProfileIngredientsNote =>
+      'Булар жалпы мисалдар. Жаңы каражатты адегенде кичинекей жерде сынап көр.';
+
+  @override
+  String get skinProfileNote =>
+      'Бул сенин жоопторуңа негизделген көрсөтмө, медициналык текшерүү эмес. Териңе байланыштуу тынчсыздануу болсо, дерматологго кайрыл.';
+
+  @override
+  String get skinProfileEmpty =>
+      'Тери профилиңди көрүү үчүн адегенде тери тестине жооп бер.';
+
+  @override
+  String get skinProfileRetake => 'Тестти кайра тапшыруу';
 }

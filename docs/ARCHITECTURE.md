@@ -156,8 +156,23 @@ and expert checks in `docs/RELEASE.md` are done.
   are kept, so stored answers keep working; `fragrance_pref` is no longer
   asked (`asked: false`) but older app builds may still save it and it
   still applies. The 3-concern limit (`maxChoices`) is enforced only in
-  the app, for the same reason. People who took the first set get a Home
-  card that asks only `quizQuestionsAddedInDerm1`. The sheet's age
+  the app, for the same reason. People who took an earlier set get a Home
+  card that asks only those of `quizQuestionsAddedLater` they have not
+  answered. `quiz-2026-12-tone1` (owner, 2026-12-21) adds `undertone`
+  (wrist veins in daylight: cool, warm, neutral, not sure; the same ids
+  as the "Sənə özəl" make-up question). It is not health data.
+- **Skin profile ("Dəri profilin", owner 2026-12-21).** `skinProfileOf`
+  (`skin_profile.dart`) turns the skin answers into plain texts: skin
+  type, undertone, sensitivity, sun, textures and up to four gentle
+  ingredient examples. It is shown on the result screen after the quiz
+  and on its own page from the routine screen. It is a guide, never a
+  diagnosis: it names no condition, shows no score, and says it is not a
+  medical examination. Acids and retinoids stay with the routine rules
+  (which know pregnancy and medications); vitamin C is left out for
+  reactive skin. Computed on the phone from the answers already stored,
+  so nothing new is stored. Draft texts, dermatologist review pending.
+  The skin-type cards can show AI photos (`docs/QUIZ_IMAGES.md`); until
+  one is added, a card keeps its colour blob. The sheet's age
   question is left out, because the birth year is already known and the
   app is 18+ only. Its under-18 rule is dropped for the same reason.
   Pregnancy, a doctor's diagnosis (eczema, rosacea, seborrhoeic
@@ -1434,6 +1449,7 @@ idempotent).
 | Trainer or physiotherapist review of the exercises, numbers and safety rules (`sport_rules.dart`, `exercise_text.dart`), including stomach vacuum: 20 s holds, kept after birth (diastasis), cautions for high blood pressure, heart conditions and hernia | — | Before launch |
 | Licensed exercise photos (shown by exercise id) | — | When the photos arrive |
 | Height, weight and body-fat estimate in the AI coach (phone only): lawyer check (is on-device processing outside our processing, privacy policy wording) and a doctor or dietitian check of the estimate, the 18.5 floor and the texts, given the eating-disorder risk | — | Before the public release |
+| Skin profile texts (`skin_profile.dart`: skin types, undertone, SPF advice, textures, ingredient examples) and the undertone question: dermatologist and make-up artist review; lawyer check that the "not a medical examination" wording is enough | — | Before the public release |
 | Optional on-device photo skin analysis (kept on branch `skin-photo`, not merged) | — | Postponed; needs lawyer approval and a DPIA, plus dermatologist review, before it returns |
 | Expert consent form to cover the profile photo; permission wording for people shown in content images | — | Lawyer, before publishing expert photos |
 | Restricted database role for the server (no DDL; triggers stay owned by an admin role) | AUD-2 | With the production database setup |

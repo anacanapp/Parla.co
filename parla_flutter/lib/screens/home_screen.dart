@@ -43,7 +43,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   /// The user closed the "new quiz questions" card.
   bool _newQuestionsDismissed = false;
-  static const _newQuestionsKey = 'parla.quiz.derm1.card_dismissed';
+  static const _newQuestionsKey = 'parla.quiz.tone1.card_dismissed';
 
   @override
   void didChangeDependencies() {
@@ -85,7 +85,7 @@ class _HomeScreenState extends State<HomeScreen> {
     if (a == null) return false;
     // Health answers come back only with the consent, so only the other
     // new questions decide.
-    return quizQuestionsAddedInDerm1
+    return quizQuestionsAddedLater
         .where((id) => !(quizQuestion(id)?.sensitive ?? true))
         .any((id) => !a.answered(id));
   }

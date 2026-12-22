@@ -65,7 +65,9 @@ Programme rules:
   "alsoTypes" fits those workout types too.
 - "focus" lists the areas the workout leans on.
 - "notes": 2-4 short coaching notes (technique, breathing, recovery, how to
-  progress), written in ${_language(language)}.
+  progress), written in ${_language(language)}. Name exercises by their
+  "name" from the catalogue, never by their id. No health effects: do not
+  say an exercise helps the heart, blood vessels, immunity or metabolism.
 $_house''';
 
   static Map<String, Object?> coachSchema(List<String> ids) => {

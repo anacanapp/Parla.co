@@ -10,6 +10,7 @@ import '../ui/brand.dart';
 import '../ui/warm.dart';
 import '../ui/common.dart';
 import '../ui/parla_icons.dart';
+import 'skin_profile_screen.dart';
 
 enum _Stage { loading, intro, question, healthGate, redFlag, result }
 
@@ -20,9 +21,9 @@ enum _Stage { loading, intro, question, healthGate, redFlag, result }
 /// Warning-sign answers stay on the device; they only decide whether the
 /// "see a doctor" screen (M-12) appears.
 ///
-/// With [onlyNew] it asks only the questions added in the current set
-/// ([quizQuestionsAddedInDerm1]) and goes back Home after saving: for
-/// people who took an earlier version of the quiz.
+/// With [onlyNew] it asks only the questions added since the first set
+/// ([quizQuestionsAddedLater]) that are not answered yet, and goes back
+/// Home after saving: for people who took an earlier version of the quiz.
 class QuizScreen extends StatefulWidget {
   const QuizScreen({super.key, this.onlyNew = false});
 
@@ -49,7 +50,7 @@ class _QuizScreenState extends State<QuizScreen> {
       ...group.where(
         (q) =>
             q.asked &&
-            (!widget.onlyNew || quizQuestionsAddedInDerm1.contains(q.id)),
+            (!widget.onlyNew || quizQuestionsAddedLater.contains(q.id)),
       ),
   ];
   int _index = 0;
@@ -74,10 +75,24 @@ class _QuizScreenState extends State<QuizScreen> {
     } on Object {
       consent = false;
     }
+    QuizAnswers? saved;
+    if (widget.onlyNew) {
+      try {
+        saved = await api.myQuizAnswers();
+      } on Object {
+        saved = null; // Asks all the added questions again.
+      }
+    }
     if (!mounted) return;
     setState(() {
       _healthConsent = consent;
       _stage = _Stage.intro;
+      if (saved != null) {
+        _questions = [
+          for (final q in _questions)
+            if (!saved.answered(q.id) && !saved.declined.contains(q.id)) q,
+        ];
+      }
     });
     if (widget.onlyNew) {
       _index = -1;
@@ -571,8 +586,10 @@ class _ResultView extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final text = Theme.of(context).textTheme;
     final routine = buildRoutine(answers);
+    // The skin answer is told by the skin profile below.
+    final hasProfile = skinProfileOf(answers).isNotEmpty;
     final rows = [
-      if (answers.answered('skin_type'))
+      if (answers.answered('skin_type') && !hasProfile)
         (l10n.resultSkin, _optionText('skin_type')),
       if (answers.answered('hair_type'))
         (l10n.resultHair, _optionText('hair_type')),
@@ -607,6 +624,10 @@ class _ResultView extends StatelessWidget {
               ],
             ),
           ),
+        if (hasProfile) ...[
+          const SizedBox(height: 12),
+          SkinProfileCard(answers: answers, language: language),
+        ],
         for (final note in notes) ...[
           const SizedBox(height: 12),
           Container(
@@ -682,12 +703,21 @@ class _SkinTypeGrid extends StatelessWidget {
     'normal': [Color(0xFFF4F0FB), Color(0xFFC9B8F2), Color(0xFFBFD8F2)],
   };
 
+  /// The skin types that have a photo in `assets/images/quiz/` (AI
+  /// images made for Parla, no real person; prompts in
+  /// `docs/QUIZ_IMAGES.md`). The others keep their colour blob.
+  static const _photos = <String>{};
+
+  static String? _photoOf(String id) =>
+      _photos.contains(id) ? 'assets/images/quiz/skin_$id.webp' : null;
+
   @override
   Widget build(BuildContext context) {
     Widget card(QuizOption option) => _SkinCard(
       key: ValueKey('option-skin_type-${option.id}'),
       label: ContentRules.pick(option.text, language),
       blob: _blobs[option.id],
+      image: _photoOf(option.id),
       selected: selection.contains(option.id),
       onTap: () => onToggle(option),
     );
@@ -721,12 +751,16 @@ class _SkinCard extends StatelessWidget {
     super.key,
     required this.label,
     required this.blob,
+    this.image,
     required this.selected,
     required this.onTap,
   });
 
   final String label;
   final List<Color>? blob;
+
+  /// A photo of the skin type, shown instead of [blob] when there is one.
+  final String? image;
   final bool selected;
   final VoidCallback onTap;
 
@@ -783,7 +817,21 @@ class _SkinCard extends StatelessWidget {
                   ),
                 ],
               ),
-              if (blob != null) ...[
+              if (image != null) ...[
+                const SizedBox(height: 10),
+                // Decorative: the label above says the same.
+                ExcludeSemantics(
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(16),
+                    child: Image.asset(
+                      image!,
+                      height: 110,
+                      fit: BoxFit.cover,
+                      errorBuilder: (_, _, _) => const SizedBox(height: 110),
+                    ),
+                  ),
+                ),
+              ] else if (blob != null) ...[
                 const SizedBox(height: 10),
                 ExcludeSemantics(
                   child: Container(

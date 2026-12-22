@@ -40,7 +40,12 @@ Map<String, Object?> _raw(List<Map<String, Object?>> items) => {
         'workouts': [for (var d = 0; d < 3; d++) _day(items)],
       },
   ],
-  'notes': ['Isın və yavaş başla.', 'Bu zərərli deyil.'],
+  'notes': [
+    'Isın və yavaş başla.',
+    'Bu zərərli deyil.',
+    'glute_bridge zamanı ombanı sıx.',
+    'made_up_move et.',
+  ],
 };
 
 void main() {
@@ -53,6 +58,37 @@ void main() {
       expect(AiText.clean('Your score is 8'), isNull);
       expect(AiText.clean(42), isNull);
       expect(AiText.clean('a' * 300, max: 10)!.length, 10);
+    });
+
+    test('drops health claims', () {
+      expect(
+        AiText.clean(
+          'Kardio günləri tonusu artırır və ürək-damar sağlamlığını dəstəkləyir.',
+        ),
+        isNull,
+      );
+      expect(
+        AiText.clean('Кардио укрепляет сердечно-сосудистую систему'),
+        isNull,
+      );
+      expect(AiText.clean('Cardio boosts your metabolism'), isNull);
+      expect(AiText.clean('It supports your immune system'), isNull);
+      expect(AiText.clean('Kardio günlərində nəfəsini bərpa et.'), isNotNull);
+    });
+
+    test('writes exercise ids as names', () {
+      expect(
+        AiText.withNames(
+          'Duruş üçün wall_angel və superman hərəkətlərini yavaş et.',
+          (id) => exerciseNameOf(id, 'az'),
+        ),
+        'Duruş üçün ${exerciseNameOf('wall_angel', 'az')} və superman '
+        'hərəkətlərini yavaş et.',
+      );
+      expect(exerciseNameOf('wall_angel', 'az'), isNot('wall_angel'));
+      // An unknown id-like word drops the note.
+      expect(AiText.withNames('Do made_up slowly', (_) => null), isNull);
+      expect(AiText.withNames('No ids here', (_) => null), 'No ids here');
     });
   });
 
@@ -79,7 +115,10 @@ void main() {
       final calf = plan.weeks.first.first.items[1];
       expect((calf.sets, calf.amount), (5, 30));
       expect(plan.weeks.first.first.focus, ['legs']);
-      expect(plan.notes, ['Isın və yavaş başla.']);
+      expect(plan.notes, [
+        'Isın və yavaş başla.',
+        '${exerciseNameOf('glute_bridge', 'az')} zamanı ombanı sıx.',
+      ]);
     });
 
     test('a stomach vacuum hold is cut to its 20 seconds', () {

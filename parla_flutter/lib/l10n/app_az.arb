@@ -799,5 +799,16 @@
   "coachEnergy": "Bu günlərdə enerjin necədir?",
   "coachEnergyLow": "Az",
   "coachEnergyMedium": "Orta",
-  "coachEnergyHigh": "Çox"
+  "coachEnergyHigh": "Çox",
+  "skinProfileTitle": "Dəri profilin",
+  "skinProfileSkinType": "Dəri tipi",
+  "skinProfileUndertone": "Alt ton (ehtimal)",
+  "skinProfileSensitivity": "Həssaslıq",
+  "skinProfileSun": "Günəş",
+  "skinProfileTextures": "Sənə uyğun teksturalar",
+  "skinProfileIngredients": "Axtara biləcəyin tərkiblər",
+  "skinProfileIngredientsNote": "Bunlar ümumi nümunələrdir. Yeni məhsulu əvvəlcə kiçik sahədə sına.",
+  "skinProfileNote": "Bu, cavablarına əsaslanan bələdçidir, tibbi müayinə deyil. Dərinlə bağlı narahatlığın varsa, dermatoloqa müraciət et.",
+  "skinProfileEmpty": "Dəri profilin üçün əvvəlcə dəri testinə cavab ver.",
+  "skinProfileRetake": "Testi yenidən keç"
 }
