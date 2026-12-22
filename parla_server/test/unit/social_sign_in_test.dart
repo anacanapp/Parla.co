@@ -15,7 +15,8 @@ void main() {
     'bundleId': 'com.atlasoon.parla',
     'teamId': 'TEAM123456',
     'keyId': 'KEY1234567',
-    'key': '-----BEGIN PRIVATE KEY-----\nnot-a-key\n-----END PRIVATE KEY-----',
+    // Not a key: the setting only has to be present.
+    'key': 'test-placeholder',
   };
 
   group('SocialSignIn.fromPassword', () {

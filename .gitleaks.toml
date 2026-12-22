@@ -7,6 +7,9 @@
 #   and it holds nothing but package names, versions, pub.dev URLs and public
 #   64-character sha256 content hashes, which can match token patterns by
 #   chance (the 'hooks' package hash starts with "eaac", like a Facebook token).
+# - Commit 9bafc72 (branch claude/social-sign-in): a test fixture shaped like
+#   a PEM private key with the body "not-a-key" (no key material); replaced
+#   by a plain placeholder in the next commit.
 title = "Parla gitleaks config"
 
 [extend]
@@ -16,3 +19,4 @@ useDefault = true
 description = "pub lockfile hashes; AWS documentation example key id"
 paths = ['''(^|/)pubspec\.lock$''']
 regexes = ['''^AKIAIOSFODNN7EXAMPLE$''']
+commits = ["9bafc72fb54e6ee0077bb82ef6d57bda00b525ac"]
