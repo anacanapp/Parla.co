@@ -42,6 +42,12 @@ void run(List<String> args) async {
       EmailIdpConfigFromPasswords(
         // 8 to 128 characters; staff need 12 (EmailIdpEndpoint.login).
         passwordValidationFunction: isAllowedPassword,
+        // Every emailed code has 6 digits (owner 2026-12-22; the package
+        // default is 8 for registration and reset). Each code allows 3
+        // attempts, so 6 digits are enough.
+        registrationVerificationCodeGenerator: sixDigitCode,
+        passwordResetVerificationCodeGenerator: sixDigitCode,
+        otpLoginVerificationCodeGenerator: sixDigitCode,
         sendOtpLoginVerificationCode:
             (
               session, {
@@ -221,3 +227,6 @@ Media mediaFor(String runMode, Map<String, String> env) {
   }
   return Media(UnconfiguredMediaStore());
 }
+
+/// A 6-digit emailed code (digits 1-9, from a secure random source).
+String sixDigitCode() => defaultVerificationCodeGenerator(length: 6);
