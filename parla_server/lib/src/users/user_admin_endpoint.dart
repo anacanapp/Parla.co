@@ -6,6 +6,7 @@ import '../audit/audit.dart';
 import '../consent/consent_endpoint.dart';
 import '../generated/protocol.dart';
 import '../staff/staff_guard.dart';
+import '../auth/social_sign_in.dart';
 
 /// Error codes of the users section.
 abstract final class UserAdminErrors {
@@ -28,20 +29,17 @@ class UserAdminEndpoint extends Endpoint {
     final staff = await requireStaff(session, roles: {StaffRole.admin});
     final clean = email.trim().toLowerCase();
     if (clean.isEmpty || clean.length > 254) return null;
-    final account = await EmailAccount.db.findFirstRow(
-      session,
-      where: (t) => t.email.equals(clean),
-    );
-    if (account == null) return null;
+    final userId = await userForSignInEmail(session, clean);
+    if (userId == null) return null;
     await writeAudit(
       session,
       actorId: staff.authUserId,
       actorRole: AuditActor.staff,
       action: 'user.viewed',
       objectType: 'account',
-      objectId: account.authUserId.toString(),
+      objectId: userId.toString(),
     );
-    return _view(session, account.authUserId, account.email);
+    return _view(session, userId, clean);
   }
 
   /// Blocks or unblocks sign-in. Blocking also ends the user's sessions;
@@ -108,12 +106,9 @@ class UserAdminEndpoint extends Endpoint {
   }
 
   Future<String> _email(Session session, UuidValue userId) async {
-    final account = await EmailAccount.db.findFirstRow(
-      session,
-      where: (t) => t.authUserId.equals(userId),
-    );
-    if (account == null) throw ParlaException(code: UserAdminErrors.notFound);
-    return account.email;
+    final email = (await signInEmailsOf(session, {userId}))[userId];
+    if (email == null) throw ParlaException(code: UserAdminErrors.notFound);
+    return email;
   }
 
   Future<void> _revokeTokens(Session session, UuidValue userId) async {

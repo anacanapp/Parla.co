@@ -1544,5 +1544,19 @@
   "skinProfileEmpty": "Answer the skin quiz first to see your skin profile.",
   "@skinProfileEmpty": {},
   "skinProfileRetake": "Take the quiz again",
-  "@skinProfileRetake": {}
+  "@skinProfileRetake": {},
+  "authContinueGoogle": "Continue with Google",
+  "@authContinueGoogle": {},
+  "authContinueApple": "Continue with Apple",
+  "@authContinueApple": {},
+  "authOrEmail": "or with email",
+  "@authOrEmail": {},
+  "error_auth_social_unavailable": "This sign-in option is not available yet. Sign in with email.",
+  "@error_auth_social_unavailable": {},
+  "error_auth_social_email_unverified": "This account’s email is not confirmed. Choose another account or sign in with email.",
+  "@error_auth_social_email_unverified": {},
+  "error_auth_staff_use_password": "Team members sign in with email and password only.",
+  "@error_auth_staff_use_password": {},
+  "error_auth_blocked": "Sign-in to this account is blocked. Contact support.",
+  "@error_auth_blocked": {}
 }

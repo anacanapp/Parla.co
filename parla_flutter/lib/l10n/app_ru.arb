@@ -810,5 +810,12 @@
   "skinProfileIngredientsNote": "Это общие примеры. Любое новое средство сначала попробуй на небольшом участке.",
   "skinProfileNote": "Это подсказка на основе твоих ответов, а не медицинский осмотр. Если что-то в коже беспокоит, обратись к дерматологу.",
   "skinProfileEmpty": "Сначала ответь на вопросы о коже, чтобы увидеть профиль.",
-  "skinProfileRetake": "Пройти тест заново"
+  "skinProfileRetake": "Пройти тест заново",
+  "authContinueGoogle": "Продолжить с Google",
+  "authContinueApple": "Продолжить с Apple",
+  "authOrEmail": "или по email",
+  "error_auth_social_unavailable": "Этот способ входа пока не работает. Войди по email.",
+  "error_auth_social_email_unverified": "Email этого аккаунта не подтверждён. Выбери другой аккаунт или войди по email.",
+  "error_auth_staff_use_password": "Участники команды входят только по email и паролю.",
+  "error_auth_blocked": "Вход в этот аккаунт закрыт. Напиши в поддержку."
 }

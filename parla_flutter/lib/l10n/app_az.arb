@@ -810,5 +810,12 @@
   "skinProfileIngredientsNote": "Bunlar ümumi nümunələrdir. Yeni məhsulu əvvəlcə kiçik sahədə sına.",
   "skinProfileNote": "Bu, cavablarına əsaslanan bələdçidir, tibbi müayinə deyil. Dərinlə bağlı narahatlığın varsa, dermatoloqa müraciət et.",
   "skinProfileEmpty": "Dəri profilin üçün əvvəlcə dəri testinə cavab ver.",
-  "skinProfileRetake": "Testi yenidən keç"
+  "skinProfileRetake": "Testi yenidən keç",
+  "authContinueGoogle": "Google ilə davam et",
+  "authContinueApple": "Apple ilə davam et",
+  "authOrEmail": "və ya e-poçtla",
+  "error_auth_social_unavailable": "Bu giriş üsulu hələ işləmir. E-poçtla daxil ol.",
+  "error_auth_social_email_unverified": "Bu hesabın e-poçtu təsdiqlənməyib. Başqa hesab seç və ya e-poçtla daxil ol.",
+  "error_auth_staff_use_password": "Komanda üzvləri yalnız e-poçt və parolla daxil olur.",
+  "error_auth_blocked": "Bu hesabla giriş bağlanıb. Dəstək xidmətinə yaz."
 }

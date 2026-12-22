@@ -9,10 +9,13 @@ import 'support/fake_reminders.dart';
 import 'support/sign_in_steps.dart';
 
 /// Opens the sign-in screen from "I already have an account".
-Future<FakeApi> _openSignIn(WidgetTester tester) async {
+Future<FakeApi> _openSignIn(
+  WidgetTester tester, {
+  ({bool google, bool apple}) social = (google: false, apple: false),
+}) async {
   SharedPreferences.setMockInitialValues({'language': 'en'});
   final settings = await AppSettings.load();
-  final api = FakeApi();
+  final api = FakeApi()..social = social;
   await tester.pumpWidget(
     ParlaApp(
       api: api,
@@ -135,5 +138,65 @@ void main() {
     api.authError = 'auth.too_many_attempts';
     await loginOnSignIn(tester);
     expect(_error(tester), 'Too many attempts. Try again in a few minutes.');
+  });
+
+  testWidgets('no Google or Apple buttons in a build without them', (
+    tester,
+  ) async {
+    await _openSignIn(tester);
+    expect(find.byKey(const ValueKey('auth-google')), findsNothing);
+    expect(find.byKey(const ValueKey('auth-apple')), findsNothing);
+    expect(find.text('or with email'), findsNothing);
+  });
+
+  testWidgets('Google sign-in: a new account goes to the age gate, with '
+      'the terms shown before', (tester) async {
+    final api = await _openSignIn(tester, social: (google: true, apple: false));
+    expect(find.byKey(const ValueKey('auth-apple')), findsNothing);
+    expect(find.text('or with email'), findsOneWidget);
+    // The account may be created here, so the terms are one tap away.
+    expect(
+      find.byKey(const ValueKey('sign-in-legal'), skipOffstage: false),
+      findsOneWidget,
+    );
+
+    await _tapKey(tester, 'auth-google');
+    expect(api.authCalls, ['google']);
+    expect(api.signedIn, isTrue);
+    expect(find.text('What year were you born?'), findsOneWidget);
+  });
+
+  testWidgets('Apple sign-in, and closing the sheet is not an error', (
+    tester,
+  ) async {
+    final api = await _openSignIn(tester, social: (google: true, apple: true));
+    api.authError = 'auth.cancelled';
+    await _tapKey(tester, 'auth-apple');
+    expect(find.byKey(const ValueKey('auth-error')), findsNothing);
+    expect(api.signedIn, isFalse);
+
+    api.authError = 'auth.staff_use_password';
+    await _tapKey(tester, 'auth-apple');
+    expect(
+      _error(tester),
+      'Team members sign in with email and password only.',
+    );
+
+    api.authError = null;
+    await _tapKey(tester, 'auth-apple');
+    expect(api.signedIn, isTrue);
+  });
+
+  testWidgets('the provider buttons are not shown while resetting a '
+      'password', (tester) async {
+    // A phone-sized screen, so the link is not under the bottom button.
+    tester.view.physicalSize = const Size(1170, 2532);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    await _openSignIn(tester, social: (google: true, apple: true));
+    await _tapKey(tester, 'auth-forgot');
+    expect(find.text('Reset your password'), findsOneWidget);
+    expect(find.byKey(const ValueKey('auth-google')), findsNothing);
+    expect(find.byKey(const ValueKey('auth-apple')), findsNothing);
   });
 }

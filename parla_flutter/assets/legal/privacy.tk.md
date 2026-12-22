@@ -77,6 +77,19 @@ synanyşykdan soň hasaby goramak üçin şol e-poçta bilen giriş birnäçe mi
 togtadylýar. Giriş sessiýasy we ony täzelemek üçin tokenler serwerde
 saklanýar; gysga möhletli giriş tokenleriniň möhleti öz-özünden gutarýar.
 
+**Google ýa-da Apple bilen giriş (islege görä).** E-poçta we
+parolyň ýerine Google ýa-da Apple hasabyňyz bilen hem girip bilersiňiz. Bu
+ýagdaýda Google ýa-da Apple salgyňyzy tassyklaýar, biz bolsa diňe şol
+hyzmatdaky hasap kesgitleýjiňizi we e-poçta salgyňyzy saklaýarys (Apple-da
+«E-poçtamy gizle» saýlansa, Apple-yň berýän çalşyryjy salgysyny). Adyňyzy
+we profil suratyňyzy saklamaýarys: Apple-dan olary asla soramaýarys, Google
+giriş tokeninde iberse-de, hasaba alynmaýar. Şol tassyklanan e-poçta bilen
+eýýäm hasabyňyz bar bolsa, giriş şol hasaba baglanýar. Apple bilen
+girişde baglanyşygy bes etmek üçin gerek bolan Apple tokeni serwerde
+saklanýar; hasabyňyzy pozanyňyzda Parla-nyň Apple ID-ňize elýeterliligi
+Apple-da hem ýatyrylýar. Google we Apple bu girişde öz gizlinlik
+syýasatlary bilen garaşsyz hereket edýär.
+
 ### 4.3. Razylyk ýazgylary
 
 Razylyk boýunça her bir kararyňyz (berilmegi ýa-da yzyna alynmagy) aýratyn
@@ -459,6 +472,8 @@ identifikatorlar bilen ýazylýar.
 
 **Işläp taýýarlaýjy bolmadyklar:**
 
+- **Google we Apple (giriş):** olar bilen girseňiz, girişi öz düzgünleri
+  bilen amala aşyrýarlar; biz diňe 4.2-de ýazylanlary alýarys.
 - **Cloudflare** diňe domen adyna (DNS) jogap berýär, trafigi görmeýär.
 - **Open Beauty Facts** biziň serwerimizden diňe gözleg tekstini alýar; siziň
   barada hiç zat almaýar.

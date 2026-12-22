@@ -82,6 +82,19 @@ kirish bir necha daqiqaga toʻxtatiladi. Kirish seansi va uni yangilash uchun
 tokenlar serverda saqlanadi; qisqa muddatli kirish tokenlarining amal qilish
 muddati oʻz-oʻzidan tugaydi.
 
+**Google yoki Apple orqali kirish (ixtiyoriy).** Email va parol
+oʻrniga Google yoki Apple hisobingiz bilan ham kirishingiz mumkin. Bunda
+Google yoki Apple manzilingizni tasdiqlaydi, biz esa faqat oʻsha xizmatdagi
+hisob identifikatoringiz va email manzilingizni saqlaymiz (Apple'da «Emailni
+yashirish» tanlansa, Apple bergan almashtiruvchi manzilni). Ismingiz va
+profil rasmingizni saqlamaymiz: Apple'dan ularni umuman soʻramaymiz, Google
+kirish tokenida yuborsa ham, hisobga olinmaydi. Xuddi shu tasdiqlangan email
+bilan hisobingiz boʻlsa, kirish oʻsha hisobga bogʻlanadi. Apple orqali
+kirishda bogʻlanishni tugatish uchun kerakli Apple tokeni serverda
+saqlanadi; hisobingizni oʻchirganingizda Parla'ning Apple ID'ingizga
+kirishi Apple'da ham bekor qilinadi. Google va Apple bu kirishda oʻz
+maxfiylik siyosatlari bilan mustaqil ishlaydi.
+
 ### 4.3. Rozilik yozuvlari
 
 Har bir rozilik qaroringiz (berilishi yoki qaytarib olinishi) alohida yozuv
@@ -481,6 +494,8 @@ audit jurnaliga faqat identifikatorlar bilan yoziladi.
 
 **Qayta ishlovchi boʻlmaganlar:**
 
+- **Google va Apple (kirish):** ular orqali kirsangiz, kirishni oʻz
+  qoidalari bilan amalga oshiradi; biz faqat 4.2-boʻlimda yozilganlarni olamiz.
 - **Cloudflare** faqat domen nomiga (DNS) javob beradi, trafikni koʻrmaydi.
 - **Open Beauty Facts** serverimizdan faqat qidiruv matnini oladi; siz
   haqingizda hech narsa olmaydi.

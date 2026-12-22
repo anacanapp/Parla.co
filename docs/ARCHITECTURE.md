@@ -70,6 +70,24 @@ and expert checks in `docs/RELEASE.md` are done.
   says so). The server keeps the one-time code sign-in for the admin panel
   only. Reset codes go to staff with the admin template, to everyone else
   with the app sign-in code message.
+  Every emailed code has 6 digits (owner 2026-12-22).
+- **Google and Apple sign-in (owner, 2026-12-22).** Optional, next to email
+  and password (`lib/src/auth/social_sign_in.dart`,
+  `social_idp_endpoints.dart`). Our endpoints replace Serverpod's login,
+  which would store the name and profile photo (do-not-collect list): they
+  verify the provider's token (Google: the ID token only, audience = our web
+  client; Apple: native iPhone sign-in, email scope only), keep the
+  provider's account id and the email, and issue Parla's tokens. No user
+  profile row is written. A provider-confirmed email that already signs in
+  (email, Google or Apple) joins that account; staff accounts are refused
+  (panel = password only); blocked users are refused. Deleting the account
+  revokes Parla's Apple access first (App Store 5.1.1(v)); the Google/Apple
+  rows cascade with the user. Export, profile email, support and the admin
+  lookup use `signInEmailsOf`/`userForSignInEmail`. Settings: Secrets
+  Manager `parla-prod/sign-in` (placeholder `unset` = off), stored with
+  `deploy/aws/put-prod-sign-in-secret.sh`; the app shows the buttons only
+  when its build has the client ids (`GOOGLE_SERVER_CLIENT_ID`,
+  `GOOGLE_IOS_CLIENT_ID`, `APPLE_SIGN_IN`). Setup: `docs/SOCIAL_SIGN_IN.md`.
 - **Email.** `VerificationCodeSender` is our own interface: development logs
   the code (without the email address), and staging/production send through
   SMTP and refuse to start without its settings.
@@ -1448,6 +1466,7 @@ idempotent).
 | Dietitian check of the imported recipes, their plate groups and allergens; dermatologist review of the 32 blog articles (especially retinoid-first-steps, glp1-skin, gel-manicure-safety, exosomes-pdrn, ai-skin-analysis), stylist review of the fashion ones | — | Before publishing them |
 | Trainer or physiotherapist review of the exercises, numbers and safety rules (`sport_rules.dart`, `exercise_text.dart`), including stomach vacuum: 20 s holds, kept after birth (diastasis), cautions for high blood pressure, heart conditions and hernia | — | Before launch |
 | Licensed exercise photos (shown by exercise id) | — | When the photos arrive |
+| Google and Apple sign-in: privacy policy paragraph (4.2, 13.2) in 9 languages; Google and Apple as independent controllers; whether existing users need a notice of the policy change and a new effective date | — | Lawyer, before turning the buttons on |
 | Height, weight and body-fat estimate in the AI coach (phone only): lawyer check (is on-device processing outside our processing, privacy policy wording) and a doctor or dietitian check of the estimate, the 18.5 floor and the texts, given the eating-disorder risk | — | Before the public release |
 | Skin profile texts (`skin_profile.dart`: skin types, undertone, SPF advice, textures, ingredient examples) and the undertone question: dermatologist and make-up artist review; lawyer check that the "not a medical examination" wording is enough | — | Before the public release |
 | Optional on-device photo skin analysis (kept on branch `skin-photo`, not merged) | — | Postponed; needs lawyer approval and a DPIA, plus dermatologist review, before it returns |

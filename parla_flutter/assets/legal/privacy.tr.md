@@ -76,6 +76,19 @@ e-postayla giriş birkaç dakikalığına durdurulur. Giriş oturumu ve oturumu
 yenilemek için kullanılan token'lar sunucuda saklanır; kısa süreli giriş
 token'larının süresi kendiliğinden sona erer.
 
+**Google veya Apple ile giriş (isteğe bağlı).** E-posta ve şifre
+yerine Google veya Apple hesabınızla da giriş yapabilirsiniz. Bu durumda
+Google veya Apple adresinizi doğrular ve biz yalnızca o hizmetteki hesap
+kimliğinizi ve e-posta adresinizi saklarız (Apple'da "E-postamı Gizle"
+seçerseniz Apple'ın verdiği yönlendirme adresini). Adınızı ve profil
+fotoğrafınızı saklamayız: Apple'dan bunları hiç istemeyiz, Google giriş
+belirtecinde gönderse bile dikkate alınmaz. Aynı doğrulanmış e-postayla
+zaten bir hesabınız varsa giriş o hesaba bağlanır. Apple ile girişte
+bağlantıyı sonlandırmak için gereken Apple belirteci sunucuda saklanır;
+hesabınızı sildiğinizde Parla'nın Apple Kimliğinize erişimi Apple'da da
+iptal edilir. Google ve Apple bu girişte kendi gizlilik politikalarıyla
+bağımsız olarak hareket eder.
+
 ### 4.3. Rıza kayıtları
 
 Her rıza kararınız (verilmesi veya geri alınması) ayrı bir kayıt olarak
@@ -452,6 +465,8 @@ kimliklerle yazılır.
 
 **Veri işleyen olmayanlar:**
 
+- **Google ve Apple (giriş):** onlarla giriş yaparsanız girişi kendi
+  kurallarıyla yürütürler; biz yalnızca 4.2'de yazılanları alırız.
 - **Cloudflare** yalnızca alan adını (DNS) yanıtlar, trafiği görmez.
 - **Open Beauty Facts** sunucumuzdan yalnızca arama metnini alır; sizin
   hakkınızda hiçbir şey almaz.

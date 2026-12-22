@@ -1,11 +1,11 @@
 import 'package:serverpod/serverpod.dart';
-import 'package:serverpod_auth_idp_server/core.dart';
 
 import '../audit/audit.dart';
 import '../generated/protocol.dart';
 import '../staff/staff_guard.dart';
 import '../push/push.dart';
 import 'support.dart';
+import '../auth/social_sign_in.dart';
 
 const _roles = {StaffRole.admin, StaffRole.support};
 
@@ -22,11 +22,9 @@ class SupportAdminEndpoint extends Endpoint {
       orderByList: (t) => [t.open.desc(), t.lastMessageAt.desc()],
       limit: 200,
     );
-    final emails = await EmailAccount.db.find(
-      session,
-      where: (t) => t.authUserId.inSet({for (final r in rows) r.authUserId}),
-    );
-    final byUser = {for (final e in emails) e.authUserId: e.email};
+    final byUser = await signInEmailsOf(session, {
+      for (final r in rows) r.authUserId,
+    });
     return [
       for (final r in rows)
         SupportThreadSummary(

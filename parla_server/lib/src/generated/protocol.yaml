@@ -30,6 +30,13 @@ emailIdp:
   - hasAccount:
 jwtRefresh:
   - refreshAccessToken:
+googleIdp:
+  - login:
+  - loginWithCode:
+  - hasAccount:
+appleIdp:
+  - login:
+  - hasAccount:
 consent:
   - current:
   - decide:

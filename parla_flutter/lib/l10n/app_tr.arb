@@ -810,5 +810,12 @@
   "skinProfileIngredientsNote": "Bunlar genel örneklerdir. Yeni bir ürünü önce küçük bir alanda dene.",
   "skinProfileNote": "Bu, cevaplarına dayanan bir rehberdir, tıbbi muayene değildir. Cildinle ilgili bir endişen varsa bir dermatoloğa başvur.",
   "skinProfileEmpty": "Cilt profilini görmek için önce cilt testini yanıtla.",
-  "skinProfileRetake": "Testi yeniden çöz"
+  "skinProfileRetake": "Testi yeniden çöz",
+  "authContinueGoogle": "Google ile devam et",
+  "authContinueApple": "Apple ile devam et",
+  "authOrEmail": "veya e-postayla",
+  "error_auth_social_unavailable": "Bu giriş yöntemi henüz çalışmıyor. E-postayla giriş yap.",
+  "error_auth_social_email_unverified": "Bu hesabın e-postası doğrulanmamış. Başka bir hesap seç veya e-postayla giriş yap.",
+  "error_auth_staff_use_password": "Ekip üyeleri yalnızca e-posta ve şifreyle giriş yapar.",
+  "error_auth_blocked": "Bu hesapla giriş kapatıldı. Destek ekibine yaz."
 }

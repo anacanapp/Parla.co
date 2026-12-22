@@ -574,6 +574,89 @@ class EndpointJwtRefresh extends _iacc.EndpointRefreshJwtTokens {
       );
 }
 
+/// Google sign-in from the app (an ID token from the phone). See
+/// [SocialSignIn] for what is kept and why Serverpod's own login is not
+/// used.
+/// {@category Endpoint}
+class EndpointGoogleIdp extends _iaic.EndpointGoogleIdpBase {
+  EndpointGoogleIdp(_isc.EndpointCaller caller) : super(caller);
+
+  @override
+  String get name => 'googleIdp';
+
+  @override
+  _ida.Future<_iacc.AuthSuccess> login({
+    required String idToken,
+    required String? accessToken,
+  }) => caller.callServerEndpoint<_iacc.AuthSuccess>(
+    'googleIdp',
+    'login',
+    {
+      'idToken': idToken,
+      'accessToken': accessToken,
+    },
+  );
+
+  /// The web code flow is not offered.
+  @override
+  _ida.Future<_iacc.AuthSuccess> loginWithCode({
+    required String code,
+    required String codeVerifier,
+    required String redirectUri,
+  }) => caller.callServerEndpoint<_iacc.AuthSuccess>(
+    'googleIdp',
+    'loginWithCode',
+    {
+      'code': code,
+      'codeVerifier': codeVerifier,
+      'redirectUri': redirectUri,
+    },
+  );
+
+  @override
+  _ida.Future<bool> hasAccount() => caller.callServerEndpoint<bool>(
+    'googleIdp',
+    'hasAccount',
+    {},
+  );
+}
+
+/// Sign in with Apple from the iPhone app. The name Apple may send on the
+/// first sign-in is ignored (do-not-collect list).
+/// {@category Endpoint}
+class EndpointAppleIdp extends _iaic.EndpointAppleIdpBase {
+  EndpointAppleIdp(_isc.EndpointCaller caller) : super(caller);
+
+  @override
+  String get name => 'appleIdp';
+
+  @override
+  _ida.Future<_iacc.AuthSuccess> login({
+    required String identityToken,
+    required String authorizationCode,
+    required bool isNativeApplePlatformSignIn,
+    String? firstName,
+    String? lastName,
+  }) => caller.callServerEndpoint<_iacc.AuthSuccess>(
+    'appleIdp',
+    'login',
+    {
+      'identityToken': identityToken,
+      'authorizationCode': authorizationCode,
+      'isNativeApplePlatformSignIn': isNativeApplePlatformSignIn,
+      'firstName': firstName,
+      'lastName': lastName,
+    },
+  );
+
+  @override
+  _ida.Future<bool> hasAccount() => caller.callServerEndpoint<bool>(
+    'appleIdp',
+    'hasAccount',
+    {},
+  );
+}
+
 /// Grants and withdraws the three consents (screens M-08, M-28).
 ///
 /// Every decision is a new [ConsentRecord] row; nothing is updated in place.
@@ -1673,6 +1756,8 @@ class Client extends _isc.ServerpodClientShared {
     auditAdmin = EndpointAuditAdmin(this);
     emailIdp = EndpointEmailIdp(this);
     jwtRefresh = EndpointJwtRefresh(this);
+    googleIdp = EndpointGoogleIdp(this);
+    appleIdp = EndpointAppleIdp(this);
     consent = EndpointConsent(this);
     contentAdmin = EndpointContentAdmin(this);
     content = EndpointContent(this);
@@ -1711,6 +1796,10 @@ class Client extends _isc.ServerpodClientShared {
   late final EndpointEmailIdp emailIdp;
 
   late final EndpointJwtRefresh jwtRefresh;
+
+  late final EndpointGoogleIdp googleIdp;
+
+  late final EndpointAppleIdp appleIdp;
 
   late final EndpointConsent consent;
 
@@ -1770,6 +1859,8 @@ class Client extends _isc.ServerpodClientShared {
     'auditAdmin': auditAdmin,
     'emailIdp': emailIdp,
     'jwtRefresh': jwtRefresh,
+    'googleIdp': googleIdp,
+    'appleIdp': appleIdp,
     'consent': consent,
     'contentAdmin': contentAdmin,
     'content': content,

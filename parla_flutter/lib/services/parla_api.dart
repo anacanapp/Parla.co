@@ -361,6 +361,19 @@ abstract interface class ParlaApi {
   /// Signs out on this device.
   Future<void> signOut();
 
+  /// Whether this build offers Google and Apple sign-in (their client ids
+  /// are set at build time; Apple only on iPhone and iPad).
+  ({bool google, bool apple}) get socialSignIn;
+
+  /// Signs in with Google, creating the account the first time. Only the
+  /// email address is used, never the name or photo. Throws [ApiError]
+  /// `auth.cancelled` when the user closes Google's sheet.
+  Future<void> signInWithGoogle();
+
+  /// Signs in with Apple (iPhone), like [signInWithGoogle]; only the email
+  /// address is asked for.
+  Future<void> signInWithApple();
+
   /// Signs in with email and password (screen M-05). Throws [ApiError]
   /// with `auth.invalid_credentials` (a wrong password and an unknown email
   /// look the same), `auth.too_many_attempts` or `auth.failed`.

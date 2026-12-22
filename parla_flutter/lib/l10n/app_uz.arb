@@ -810,5 +810,12 @@
   "skinProfileIngredientsNote": "Bular umumiy misollar. Yangi mahsulotni avval kichik joyda sinab ko'r.",
   "skinProfileNote": "Bu javoblaringga asoslangan yo'riqnoma, tibbiy ko'rik emas. Teringdan xavotiring bo'lsa, dermatologga murojaat qil.",
   "skinProfileEmpty": "Teri profilingni ko'rish uchun avval teri testiga javob ber.",
-  "skinProfileRetake": "Testni qayta topshirish"
+  "skinProfileRetake": "Testni qayta topshirish",
+  "authContinueGoogle": "Google orqali davom etish",
+  "authContinueApple": "Apple orqali davom etish",
+  "authOrEmail": "yoki email orqali",
+  "error_auth_social_unavailable": "Bu kirish usuli hali ishlamaydi. Email orqali kir.",
+  "error_auth_social_email_unverified": "Bu hisobning emaili tasdiqlanmagan. Boshqa hisobni tanla yoki email orqali kir.",
+  "error_auth_staff_use_password": "Jamoa a’zolari faqat email va parol bilan kiradi.",
+  "error_auth_blocked": "Bu hisobga kirish yopilgan. Qo‘llab-quvvatlash xizmatiga yoz."
 }

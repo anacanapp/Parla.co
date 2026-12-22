@@ -346,6 +346,27 @@ class FakeApi implements ParlaApi {
     if (authError != null) throw ApiError(authError!);
   }
 
+  /// What [socialSignIn] offers; both off by default, like a build without
+  /// client ids.
+  ({bool google, bool apple}) social = (google: false, apple: false);
+
+  @override
+  ({bool google, bool apple}) get socialSignIn => social;
+
+  @override
+  Future<void> signInWithGoogle() async {
+    authCalls.add('google');
+    _authFails();
+    signedIn = true;
+  }
+
+  @override
+  Future<void> signInWithApple() async {
+    authCalls.add('apple');
+    _authFails();
+    signedIn = true;
+  }
+
   @override
   Future<void> signInWithPassword(String email, String password) async {
     authCalls.add('login:${email.trim()}');
