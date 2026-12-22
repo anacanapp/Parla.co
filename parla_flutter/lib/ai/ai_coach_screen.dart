@@ -219,6 +219,14 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
     final kept = plan == book.coachPlan;
     final active = kept && book.coach != null;
     final week = plan.weekPlan(0);
+    // Plans saved before the AI was told to use names may hold ids.
+    final notes = [
+      for (final n in plan.notes)
+        ?AiText.withNames(n, (id) {
+          final (name, _) = exerciseText(id, plan.language);
+          return name == id ? null : name;
+        }),
+    ];
     return ParlaPage(
       eyebrow: l10n.aiBadge,
       title: l10n.coachPreviewTitle,
@@ -242,10 +250,10 @@ class _AiCoachScreenState extends State<AiCoachScreen> {
           ),
       ],
       children: [
-        if (plan.notes.isNotEmpty) ...[
+        if (notes.isNotEmpty) ...[
           Text(l10n.coachNotes, style: text.titleMedium),
           const SizedBox(height: 8),
-          for (final n in plan.notes)
+          for (final n in notes)
             Padding(
               padding: const EdgeInsets.only(bottom: 6),
               child: Text('• $n', style: text.bodyMedium),

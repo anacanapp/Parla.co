@@ -102,6 +102,7 @@ class AiEndpoint extends Endpoint {
             !e.avoid.any(a.injuries.contains))
           {
             'id': e.id,
+            'name': ?exerciseNameOf(e.id, lang),
             'type': e.type,
             'areas': e.areas.toList(),
             'mode': e.mode.name,
