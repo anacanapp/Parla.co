@@ -331,6 +331,8 @@ class _WorkoutScreenState extends State<WorkoutScreen> {
               w.type == 'yoga' ? 'yoga-safety' : 'face-yoga-safety',
             ),
             highlight: true,
+            // Several lines of text: corners, not a pill, so none is cut.
+            radius: 28,
             padding: const EdgeInsets.all(18),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,

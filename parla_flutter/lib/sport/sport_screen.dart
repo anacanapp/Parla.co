@@ -335,6 +335,8 @@ class _PlanView extends StatelessWidget {
           GlassRow(
             key: const ValueKey('sport-blocked'),
             highlight: true,
+            // Several lines of text: corners, not a pill, so none is cut.
+            radius: 28,
             padding: const EdgeInsets.all(18),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -448,6 +450,8 @@ class _PlanView extends StatelessWidget {
           GlassRow(
             key: const ValueKey('sport-gentle'),
             highlight: true,
+            // Several lines of text: corners, not a pill, so none is cut.
+            radius: 28,
             child: Text(
               l10n.sportGentleNote,
               style: TextStyle(
