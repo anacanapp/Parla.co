@@ -2569,6 +2569,156 @@ class AppLocalizationsTk extends AppLocalizations {
   String get sportReadyPlan => 'Taýýar meýilnama';
 
   @override
+  String get coachBodyTitle => 'Boýuň we agramyň (isleseň)';
+
+  @override
+  String get coachBodyIntro =>
+      'Bu sanlar diňe telefonyňda galýar: olary ne serwer, ne-de AI alýar. AI diňe seniň saýlan maksadyňy bilýär.';
+
+  @override
+  String get coachHeight => 'Boý (sm)';
+
+  @override
+  String get coachWeight => 'Agram (kg)';
+
+  @override
+  String get coachTarget => 'Maksat agram (kg, isleseň)';
+
+  @override
+  String coachBodyFat(String percent) {
+    return 'Takmynan beden ýagy: $percent%';
+  }
+
+  @override
+  String get coachBodyFatNote =>
+      'Boýuňa, agramyňa we ýaşyňa görä takmynan hasap (BMI formulasy). Ol myşsa massasyny hasaba almaýar we lukmançylyk ölçegi däl.';
+
+  @override
+  String get coachHeightInvalid => '140 bilen 210 sm aralygynda boý gir.';
+
+  @override
+  String get coachWeightInvalid => '35 bilen 200 kg aralygynda agram gir.';
+
+  @override
+  String coachTargetLow(String min) {
+    return 'Bu maksat sagdyn agramdan pes. Iň az $min kg saýla.';
+  }
+
+  @override
+  String get coachUnderweight =>
+      'Agramyň sagdyn aralygyň aşaky çäginde, şonuň üçin arryklamak maksadyny hödürlemeýäris. Bir zat aladalandyrsa, lukman bilen gürleş.';
+
+  @override
+  String get coachBodySkip => 'Geç';
+
+  @override
+  String get coachBodyDelete => 'Sanlarymy poz';
+
+  @override
+  String get coachBodyDeleted => 'Sanlaryň pozuldy.';
+
+  @override
+  String get coachAim => 'Esasy maksadyň näme?';
+
+  @override
+  String get coachAimFatLoss => 'Ýag ýakmak, ýeňilleşmek';
+
+  @override
+  String get coachAimMaintain => 'Görnüşimi saklamak';
+
+  @override
+  String get coachAimMuscle => 'Myşsa we güýç';
+
+  @override
+  String get coachAimTone => 'Tonus we berklik';
+
+  @override
+  String get coachAimSuggested => 'Sanlaryňa görä saýladyk, isleseň üýtget.';
+
+  @override
+  String get coachAimNote =>
+      'Ýagy diňe bir ýerden (gollar, bil) ýakyp bolmaýar. Maksatnama tutuş bedeniňi berkidýär we saýlan ýerleriň üçin tonus hereketlerini goşýar.';
+
+  @override
+  String get coachPlace => 'Nirede türgenleşýärsiň?';
+
+  @override
+  String get coachPlaceHome => 'Öýde';
+
+  @override
+  String get coachPlaceGym => 'Sport zalynda';
+
+  @override
+  String get coachPlaceOutdoor => 'Açyk howada';
+
+  @override
+  String get coachPlaceNote =>
+      'Häzirlikçe maksatnama öý hereketlerinden düzülýär. Zal hereketleri soňra goşular.';
+
+  @override
+  String get coachEqBand => 'Rezin lenta';
+
+  @override
+  String get coachEqKettlebell => 'Girýa';
+
+  @override
+  String get coachEqGym => 'Zal trenažýorlary';
+
+  @override
+  String get coachAvoid => 'Nämeden gaça durmak isleýärsiň?';
+
+  @override
+  String get coachAvoidJumping => 'Bökmek we ses (dyzlar, goňşular)';
+
+  @override
+  String get coachAvoidFloor => 'Ýerde ýatmak we dyza çökmek';
+
+  @override
+  String get coachAvoidNone => 'Tapawudy ýok';
+
+  @override
+  String get coachFeel => 'Bedeniňde näme duýmak isleýärsiň?';
+
+  @override
+  String get coachFeelStrong => 'Güýç';
+
+  @override
+  String get coachFeelLight => 'Ýeňillik';
+
+  @override
+  String get coachFeelEnergetic => 'Energiýa';
+
+  @override
+  String get coachFeelCalm => 'Rahatlyk';
+
+  @override
+  String get coachEvent => 'Öňde aýratyn gün barmy?';
+
+  @override
+  String get coachEventWedding => 'Toý';
+
+  @override
+  String get coachEventHoliday => 'Dynç alyş';
+
+  @override
+  String get coachEventOther => 'Başga gün';
+
+  @override
+  String get coachEventNone => 'Ýok';
+
+  @override
+  String get coachEnergy => 'Şu günler energiýaň nähili?';
+
+  @override
+  String get coachEnergyLow => 'Az';
+
+  @override
+  String get coachEnergyMedium => 'Orta';
+
+  @override
+  String get coachEnergyHigh => 'Köp';
+
+  @override
   String get skinProfileTitle => 'Deri profiliň';
 
   @override

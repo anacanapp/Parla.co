@@ -99,7 +99,8 @@ class AiEndpoint extends Endpoint {
             !hidden.contains(e.id) &&
             e.level <= a.levelIndex &&
             (!e.dumbbells || dumbbells) &&
-            !e.avoid.any(a.injuries.contains))
+            !e.avoid.any(a.injuries.contains) &&
+            request.allows(e))
           {
             'id': e.id,
             'name': ?exerciseNameOf(e.id, lang),
@@ -124,6 +125,12 @@ class AiEndpoint extends Endpoint {
       'days': a.days,
       'minutes': a.minutes,
       'injuries': a.injuries.toList(),
+      'aim': ?request.aim,
+      'place': ?request.place,
+      'leaveOut': request.avoid.where((x) => x != 'none').toList(),
+      'feel': ?request.feel,
+      'event': ?request.event,
+      'energy': ?request.energy,
       'catalogue': catalogue,
     });
     final raw = await gateway.json(

@@ -2596,6 +2596,156 @@ class AppLocalizationsRu extends AppLocalizations {
   String get sportReadyPlan => 'Готовый план';
 
   @override
+  String get coachBodyTitle => 'Рост и вес (по желанию)';
+
+  @override
+  String get coachBodyIntro =>
+      'Эти цифры остаются только в твоём телефоне: их не получает ни сервер, ни ИИ. ИИ узнаёт только выбранную цель.';
+
+  @override
+  String get coachHeight => 'Рост (см)';
+
+  @override
+  String get coachWeight => 'Вес (кг)';
+
+  @override
+  String get coachTarget => 'Желаемый вес (кг, по желанию)';
+
+  @override
+  String coachBodyFat(String percent) {
+    return 'Примерный процент жира: $percent%';
+  }
+
+  @override
+  String get coachBodyFatNote =>
+      'Это примерный расчёт по росту, весу и возрасту (формула ИМТ). Он не учитывает мышечную массу и не является медицинским измерением.';
+
+  @override
+  String get coachHeightInvalid => 'Укажи рост от 140 до 210 см.';
+
+  @override
+  String get coachWeightInvalid => 'Укажи вес от 35 до 200 кг.';
+
+  @override
+  String coachTargetLow(String min) {
+    return 'Эта цель ниже здорового веса. Выбери не меньше $min кг.';
+  }
+
+  @override
+  String get coachUnderweight =>
+      'Твой вес у нижней границы здорового диапазона, поэтому мы не предлагаем цель снижения веса. Если что-то беспокоит, поговори с врачом.';
+
+  @override
+  String get coachBodySkip => 'Пропустить';
+
+  @override
+  String get coachBodyDelete => 'Удалить мои цифры';
+
+  @override
+  String get coachBodyDeleted => 'Цифры удалены.';
+
+  @override
+  String get coachAim => 'Какая у тебя главная цель?';
+
+  @override
+  String get coachAimFatLoss => 'Сбросить жир, стать легче';
+
+  @override
+  String get coachAimMaintain => 'Сохранить форму';
+
+  @override
+  String get coachAimMuscle => 'Мышцы и сила';
+
+  @override
+  String get coachAimTone => 'Тонус и подтянутость';
+
+  @override
+  String get coachAimSuggested => 'Выбрали по твоим цифрам, можешь изменить.';
+
+  @override
+  String get coachAimNote =>
+      'Сбросить жир только в одной зоне (руки, талия) нельзя. Программа укрепляет всё тело, а для выбранных зон добавляет упражнения на тонус.';
+
+  @override
+  String get coachPlace => 'Где ты тренируешься?';
+
+  @override
+  String get coachPlaceHome => 'Дома';
+
+  @override
+  String get coachPlaceGym => 'В зале';
+
+  @override
+  String get coachPlaceOutdoor => 'На улице';
+
+  @override
+  String get coachPlaceNote =>
+      'Пока программа строится из домашних упражнений. Упражнения для зала добавим позже.';
+
+  @override
+  String get coachEqBand => 'Резиновая лента';
+
+  @override
+  String get coachEqKettlebell => 'Гиря';
+
+  @override
+  String get coachEqGym => 'Тренажёры в зале';
+
+  @override
+  String get coachAvoid => 'Чего хочешь избежать?';
+
+  @override
+  String get coachAvoidJumping => 'Прыжков и шума (колени, соседи)';
+
+  @override
+  String get coachAvoidFloor => 'Упражнений лёжа и на коленях';
+
+  @override
+  String get coachAvoidNone => 'Без разницы';
+
+  @override
+  String get coachFeel => 'Что хочешь чувствовать в теле?';
+
+  @override
+  String get coachFeelStrong => 'Силу';
+
+  @override
+  String get coachFeelLight => 'Лёгкость';
+
+  @override
+  String get coachFeelEnergetic => 'Энергию';
+
+  @override
+  String get coachFeelCalm => 'Спокойствие';
+
+  @override
+  String get coachEvent => 'Впереди особенный день?';
+
+  @override
+  String get coachEventWedding => 'Свадьба';
+
+  @override
+  String get coachEventHoliday => 'Отпуск';
+
+  @override
+  String get coachEventOther => 'Другой день';
+
+  @override
+  String get coachEventNone => 'Нет';
+
+  @override
+  String get coachEnergy => 'Сколько у тебя сейчас энергии?';
+
+  @override
+  String get coachEnergyLow => 'Мало';
+
+  @override
+  String get coachEnergyMedium => 'Средне';
+
+  @override
+  String get coachEnergyHigh => 'Много';
+
+  @override
   String get skinProfileTitle => 'Твой профиль кожи';
 
   @override

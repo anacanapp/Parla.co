@@ -37,6 +37,10 @@ and expert checks in `docs/RELEASE.md` are done.
 - **Minimisation.** Only the birth year is stored, never a full date. No
   name, phone, location or advertising id. `parla_server/test/unit/data_minimisation_test.dart`
   fails if a model declares a field from the do-not-collect list (RES-3).
+  Height, weight and target weight are the one exception the owner chose
+  (2026-12-21) for the AI coach: optional, **on the phone only**
+  (`BodyStore`, encrypted platform storage), never in a model, a server
+  document, a log or an AI request; see "AI coach" below.
 - **Age gate (US-02).** `checkAge` in `parla_shared` runs in the app (M-03)
   and again on the server when the profile is created. Someone who turns 18
   this year is asked whether the birthday has passed. Minors get no account
@@ -413,6 +417,28 @@ wording rules and open legal questions: `docs/INGREDIENTS.md`.
   `deviceSport`).
 
 ## AI coach and "Sənə özəl" (owner, 2026-12-13)
+
+- **More coach questions (owner, 2026-12-21).** Ten steps before the
+  plan: optional height, weight and target weight; aim (fat loss, keep
+  shape, muscle, tone); experience; activity; place (home, gym,
+  outdoors); equipment (plus band, kettlebell, gym machines, which have
+  no exercises yet: the plan stays home-based for now); what to leave out
+  (jumping and noise, floor work: those exercises are removed from the
+  catalogue the AI sees and from its answer); how she wants to feel; a
+  special day coming up; energy these days (asked instead of stress,
+  which could be health data). `CoachRequest.isValid` refuses any other
+  key, so a number can never be sent.
+- **Height and weight (owner's decision, 2026-12-21).** Phone only
+  (`parla_flutter/lib/sport/body_numbers.dart`), deleted with the account
+  or "Delete my numbers", included in the data export. They suggest the
+  aim; only the aim is sent. The app shows an estimated body fat
+  percentage (Deurenberg 1991 BMI formula for women, with the age from
+  the birth year) with a note that it ignores muscle and is not a
+  medical measurement. The owner chose to show the exact figure although
+  the app otherwise shows no body numbers or scores. Safeguards: the
+  questions can be skipped; a target below a BMI of 18.5 is refused;
+  someone already below it is offered no weight-loss aim and is pointed
+  to a doctor; the AI never mentions calories, kilograms or targets.
 
 Two features use a language model (Claude Sonnet 4.6) through the
 **Anacan AI gateway** (OpenAI-compatible, AWS Lambda in eu-central-1).
@@ -1422,6 +1448,7 @@ idempotent).
 | Dietitian check of the imported recipes, their plate groups and allergens; dermatologist review of the 32 blog articles (especially retinoid-first-steps, glp1-skin, gel-manicure-safety, exosomes-pdrn, ai-skin-analysis), stylist review of the fashion ones | — | Before publishing them |
 | Trainer or physiotherapist review of the exercises, numbers and safety rules (`sport_rules.dart`, `exercise_text.dart`), including stomach vacuum: 20 s holds, kept after birth (diastasis), cautions for high blood pressure, heart conditions and hernia | — | Before launch |
 | Licensed exercise photos (shown by exercise id) | — | When the photos arrive |
+| Height, weight and body-fat estimate in the AI coach (phone only): lawyer check (is on-device processing outside our processing, privacy policy wording) and a doctor or dietitian check of the estimate, the 18.5 floor and the texts, given the eating-disorder risk | — | Before the public release |
 | Skin profile texts (`skin_profile.dart`: skin types, undertone, SPF advice, textures, ingredient examples) and the undertone question: dermatologist and make-up artist review; lawyer check that the "not a medical examination" wording is enough | — | Before the public release |
 | Optional on-device photo skin analysis (kept on branch `skin-photo`, not merged) | — | Postponed; needs lawyer approval and a DPIA, plus dermatologist review, before it returns |
 | Expert consent form to cover the profile photo; permission wording for people shown in content images | — | Lawyer, before publishing expert photos |

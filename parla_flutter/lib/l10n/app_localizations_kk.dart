@@ -2566,6 +2566,156 @@ class AppLocalizationsKk extends AppLocalizations {
   String get sportReadyPlan => 'Дайын жоспар';
 
   @override
+  String get coachBodyTitle => 'Бойың мен салмағың (қаласаң)';
+
+  @override
+  String get coachBodyIntro =>
+      'Бұл сандар тек телефоныңда қалады: оларды сервер де, AI да алмайды. AI тек сен таңдаған мақсатты біледі.';
+
+  @override
+  String get coachHeight => 'Бой (см)';
+
+  @override
+  String get coachWeight => 'Салмақ (кг)';
+
+  @override
+  String get coachTarget => 'Мақсатты салмақ (кг, қаласаң)';
+
+  @override
+  String coachBodyFat(String percent) {
+    return 'Шамамен дене майы: $percent%';
+  }
+
+  @override
+  String get coachBodyFatNote =>
+      'Бойың, салмағың және жасың бойынша шамамен есеп (BMI формуласы). Ол бұлшықет массасын ескермейді және медициналық өлшем емес.';
+
+  @override
+  String get coachHeightInvalid => 'Бойыңды 140 пен 210 см аралығында енгіз.';
+
+  @override
+  String get coachWeightInvalid => 'Салмағыңды 35 пен 200 кг аралығында енгіз.';
+
+  @override
+  String coachTargetLow(String min) {
+    return 'Бұл мақсат сау салмақтан төмен. Кемінде $min кг таңда.';
+  }
+
+  @override
+  String get coachUnderweight =>
+      'Салмағың сау диапазонның төменгі шегінде, сондықтан салмақ тастау мақсатын ұсынбаймыз. Бір нәрсе мазаласа, дәрігермен сөйлес.';
+
+  @override
+  String get coachBodySkip => 'Өткізіп жіберу';
+
+  @override
+  String get coachBodyDelete => 'Сандарымды өшіру';
+
+  @override
+  String get coachBodyDeleted => 'Сандарың өшірілді.';
+
+  @override
+  String get coachAim => 'Басты мақсатың қандай?';
+
+  @override
+  String get coachAimFatLoss => 'Май азайту, жеңілдеу';
+
+  @override
+  String get coachAimMaintain => 'Пішінімді сақтау';
+
+  @override
+  String get coachAimMuscle => 'Бұлшықет пен күш';
+
+  @override
+  String get coachAimTone => 'Тонус пен сымбат';
+
+  @override
+  String get coachAimSuggested => 'Сандарың бойынша таңдадық, қаласаң өзгерт.';
+
+  @override
+  String get coachAimNote =>
+      'Майды тек бір жерден (қол, бел) азайту мүмкін емес. Бағдарлама бүкіл денеңді нығайтады және сен таңдаған аймақтарға тонус жаттығуларын қосады.';
+
+  @override
+  String get coachPlace => 'Қайда жаттығасың?';
+
+  @override
+  String get coachPlaceHome => 'Үйде';
+
+  @override
+  String get coachPlaceGym => 'Залда';
+
+  @override
+  String get coachPlaceOutdoor => 'Далада';
+
+  @override
+  String get coachPlaceNote =>
+      'Әзірге бағдарлама үй жаттығуларынан құралады. Зал жаттығулары кейінірек қосылады.';
+
+  @override
+  String get coachEqBand => 'Резеңке таспа';
+
+  @override
+  String get coachEqKettlebell => 'Гір';
+
+  @override
+  String get coachEqGym => 'Залдағы тренажерлер';
+
+  @override
+  String get coachAvoid => 'Неден аулақ болғың келеді?';
+
+  @override
+  String get coachAvoidJumping => 'Секіру мен шу (тізе, көршілер)';
+
+  @override
+  String get coachAvoidFloor => 'Еденде жату мен тізерлеу';
+
+  @override
+  String get coachAvoidNone => 'Маңызды емес';
+
+  @override
+  String get coachFeel => 'Денеңде не сезінгің келеді?';
+
+  @override
+  String get coachFeelStrong => 'Күш';
+
+  @override
+  String get coachFeelLight => 'Жеңілдік';
+
+  @override
+  String get coachFeelEnergetic => 'Қуат';
+
+  @override
+  String get coachFeelCalm => 'Тыныштық';
+
+  @override
+  String get coachEvent => 'Алда ерекше күн бар ма?';
+
+  @override
+  String get coachEventWedding => 'Той';
+
+  @override
+  String get coachEventHoliday => 'Демалыс';
+
+  @override
+  String get coachEventOther => 'Басқа күн';
+
+  @override
+  String get coachEventNone => 'Жоқ';
+
+  @override
+  String get coachEnergy => 'Осы күндері қуатың қалай?';
+
+  @override
+  String get coachEnergyLow => 'Аз';
+
+  @override
+  String get coachEnergyMedium => 'Орташа';
+
+  @override
+  String get coachEnergyHigh => 'Көп';
+
+  @override
   String get skinProfileTitle => 'Тері профилің';
 
   @override

@@ -20,6 +20,7 @@ import '../ui/warm.dart';
 import '../ui/parla_icons.dart';
 import '../ui/parla_ui.dart';
 import '../ui/common.dart';
+import '../sport/body_numbers.dart';
 import 'legal_docs.dart';
 
 /// M-25/M-27/M-28: profile and privacy centre. Every right is reachable in
@@ -580,6 +581,7 @@ Future<void> exportAndShare(
     data['deviceNutrition'] = scope.nutrition.exportJson();
     data['deviceJournal'] = scope.journal.exportJson();
     data['deviceSavedRecipes'] = scope.savedRecipes.exportJson();
+    data['deviceBody'] = (await BodyStore.read(scope.api.accountId))?.toJson();
     await scope.shareExport(
       const JsonEncoder.withIndent('  ').convert(data),
     );

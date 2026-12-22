@@ -45,6 +45,12 @@ class SecureHabitStore implements HabitStore {
     this._storage = const FlutterSecureStorage(),
   ]) : _kind = 'journal.';
 
+  /// Height, weight and target weight for the AI coach. Never sent
+  /// anywhere (see BodyStore).
+  const SecureHabitStore.body([
+    this._storage = const FlutterSecureStorage(),
+  ]) : _kind = 'body.';
+
   /// The last "Sənə özəl" advice of each area (AI results, device only).
   const SecureHabitStore.forYou([
     this._storage = const FlutterSecureStorage(),

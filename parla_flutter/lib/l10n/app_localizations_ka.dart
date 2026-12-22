@@ -2570,6 +2570,157 @@ class AppLocalizationsKa extends AppLocalizations {
   String get sportReadyPlan => 'მზა გეგმა';
 
   @override
+  String get coachBodyTitle => 'შენი სიმაღლე და წონა (სურვილისამებრ)';
+
+  @override
+  String get coachBodyIntro =>
+      'ეს რიცხვები მხოლოდ შენს ტელეფონში რჩება: მათ ვერც სერვერი იღებს და ვერც AI. AI მხოლოდ შენ მიერ არჩეულ მიზანს იგებს.';
+
+  @override
+  String get coachHeight => 'სიმაღლე (სმ)';
+
+  @override
+  String get coachWeight => 'წონა (კგ)';
+
+  @override
+  String get coachTarget => 'სასურველი წონა (კგ, სურვილისამებრ)';
+
+  @override
+  String coachBodyFat(String percent) {
+    return 'სავარაუდო ცხიმის წილი: $percent%';
+  }
+
+  @override
+  String get coachBodyFatNote =>
+      'სავარაუდო გათვლა შენი სიმაღლის, წონისა და ასაკის მიხედვით (BMI ფორმულა). ის კუნთის მასას არ ითვალისწინებს და სამედიცინო გაზომვა არ არის.';
+
+  @override
+  String get coachHeightInvalid => 'შეიყვანე სიმაღლე 140-დან 210 სმ-მდე.';
+
+  @override
+  String get coachWeightInvalid => 'შეიყვანე წონა 35-დან 200 კგ-მდე.';
+
+  @override
+  String coachTargetLow(String min) {
+    return 'ეს მიზანი ჯანსაღ წონაზე დაბალია. აირჩიე მინიმუმ $min კგ.';
+  }
+
+  @override
+  String get coachUnderweight =>
+      'შენი წონა ჯანსაღი დიაპაზონის ქვედა ზღვართანაა, ამიტომ წონის კლების მიზანს არ გთავაზობთ. თუ რამე გაწუხებს, ექიმს დაელაპარაკე.';
+
+  @override
+  String get coachBodySkip => 'გამოტოვება';
+
+  @override
+  String get coachBodyDelete => 'ჩემი რიცხვების წაშლა';
+
+  @override
+  String get coachBodyDeleted => 'შენი რიცხვები წაიშალა.';
+
+  @override
+  String get coachAim => 'რა არის შენი მთავარი მიზანი?';
+
+  @override
+  String get coachAimFatLoss => 'ცხიმის დაწვა, სიმსუბუქე';
+
+  @override
+  String get coachAimMaintain => 'ფორმის შენარჩუნება';
+
+  @override
+  String get coachAimMuscle => 'კუნთები და ძალა';
+
+  @override
+  String get coachAimTone => 'ტონუსი და სიმტკიცე';
+
+  @override
+  String get coachAimSuggested =>
+      'შენი რიცხვების მიხედვით ავირჩიეთ, თუ გინდა, შეცვალე.';
+
+  @override
+  String get coachAimNote =>
+      'ცხიმის დაწვა მხოლოდ ერთი ადგილიდან (ხელები, წელი) შეუძლებელია. პროგრამა მთელ სხეულს აძლიერებს და შენ მიერ არჩეული ზონებისთვის ტონუსის ვარჯიშებს ამატებს.';
+
+  @override
+  String get coachPlace => 'სად ვარჯიშობ?';
+
+  @override
+  String get coachPlaceHome => 'სახლში';
+
+  @override
+  String get coachPlaceGym => 'დარბაზში';
+
+  @override
+  String get coachPlaceOutdoor => 'გარეთ';
+
+  @override
+  String get coachPlaceNote =>
+      'ჯერჯერობით პროგრამა სახლის ვარჯიშებისგან შედგება. დარბაზის ვარჯიშები მოგვიანებით დაემატება.';
+
+  @override
+  String get coachEqBand => 'რეზინის ლენტი';
+
+  @override
+  String get coachEqKettlebell => 'გირა';
+
+  @override
+  String get coachEqGym => 'დარბაზის ტრენაჟორები';
+
+  @override
+  String get coachAvoid => 'რისი თავიდან აცილება გირჩევნია?';
+
+  @override
+  String get coachAvoidJumping => 'ხტომა და ხმაური (მუხლები, მეზობლები)';
+
+  @override
+  String get coachAvoidFloor => 'იატაკზე წოლა და მუხლებზე დგომა';
+
+  @override
+  String get coachAvoidNone => 'სულერთია';
+
+  @override
+  String get coachFeel => 'რისი შეგრძნება გინდა სხეულში?';
+
+  @override
+  String get coachFeelStrong => 'ძალის';
+
+  @override
+  String get coachFeelLight => 'სიმსუბუქის';
+
+  @override
+  String get coachFeelEnergetic => 'ენერგიის';
+
+  @override
+  String get coachFeelCalm => 'სიმშვიდის';
+
+  @override
+  String get coachEvent => 'რაიმე განსაკუთრებული დღე გელოდება?';
+
+  @override
+  String get coachEventWedding => 'ქორწილი';
+
+  @override
+  String get coachEventHoliday => 'შვებულება';
+
+  @override
+  String get coachEventOther => 'სხვა დღე';
+
+  @override
+  String get coachEventNone => 'არა';
+
+  @override
+  String get coachEnergy => 'როგორ გაქვს ენერგია ამ დღეებში?';
+
+  @override
+  String get coachEnergyLow => 'დაბალი';
+
+  @override
+  String get coachEnergyMedium => 'საშუალო';
+
+  @override
+  String get coachEnergyHigh => 'მაღალი';
+
+  @override
   String get skinProfileTitle => 'შენი კანის პროფილი';
 
   @override

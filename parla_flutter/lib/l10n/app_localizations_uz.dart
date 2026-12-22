@@ -2575,6 +2575,157 @@ class AppLocalizationsUz extends AppLocalizations {
   String get sportReadyPlan => 'Tayyor reja';
 
   @override
+  String get coachBodyTitle => 'Boying va vazning (ixtiyoriy)';
+
+  @override
+  String get coachBodyIntro =>
+      'Bu raqamlar faqat telefoningda qoladi: ularni na server, na AI oladi. AI faqat sen tanlagan maqsadni biladi.';
+
+  @override
+  String get coachHeight => 'Boy (sm)';
+
+  @override
+  String get coachWeight => 'Vazn (kg)';
+
+  @override
+  String get coachTarget => 'Maqsad vazn (kg, ixtiyoriy)';
+
+  @override
+  String coachBodyFat(String percent) {
+    return 'Taxminiy tana yogʻi: $percent%';
+  }
+
+  @override
+  String get coachBodyFatNote =>
+      'Boying, vazning va yoshing asosidagi taxminiy hisob (BMI formulasi). U mushak massasini hisobga olmaydi va tibbiy oʻlchov emas.';
+
+  @override
+  String get coachHeightInvalid => '140 dan 210 sm gacha boʻlgan boyni kirit.';
+
+  @override
+  String get coachWeightInvalid => '35 dan 200 kg gacha vazn kirit.';
+
+  @override
+  String coachTargetLow(String min) {
+    return 'Bu maqsad sogʻlom vazndan past. Kamida $min kg tanla.';
+  }
+
+  @override
+  String get coachUnderweight =>
+      'Vazning sogʻlom oraliqning quyi chegarasida, shuning uchun vazn tashlash maqsadini taklif qilmaymiz. Biror narsa xavotirga solsa, shifokor bilan gaplash.';
+
+  @override
+  String get coachBodySkip => 'Oʻtkazib yuborish';
+
+  @override
+  String get coachBodyDelete => 'Raqamlarimni oʻchirish';
+
+  @override
+  String get coachBodyDeleted => 'Raqamlaring oʻchirildi.';
+
+  @override
+  String get coachAim => 'Asosiy maqsading nima?';
+
+  @override
+  String get coachAimFatLoss => 'Yogʻ yoqish, yengillashish';
+
+  @override
+  String get coachAimMaintain => 'Shaklimni saqlash';
+
+  @override
+  String get coachAimMuscle => 'Mushak va kuch';
+
+  @override
+  String get coachAimTone => 'Tonus va tiklik';
+
+  @override
+  String get coachAimSuggested =>
+      'Raqamlaring asosida tanladik, xohlasang oʻzgartir.';
+
+  @override
+  String get coachAimNote =>
+      'Yogʻni faqat bitta joydan (qollar, bel) yoqib boʻlmaydi. Dastur butun tanangni mustahkamlaydi va sen tanlagan sohalar uchun tonus mashqlarini qoʻshadi.';
+
+  @override
+  String get coachPlace => 'Qayerda mashq qilasan?';
+
+  @override
+  String get coachPlaceHome => 'Uyda';
+
+  @override
+  String get coachPlaceGym => 'Sport zalida';
+
+  @override
+  String get coachPlaceOutdoor => 'Ochiq havoda';
+
+  @override
+  String get coachPlaceNote =>
+      'Hozircha dastur uy mashqlaridan tuziladi. Zal mashqlari keyinroq qoʻshiladi.';
+
+  @override
+  String get coachEqBand => 'Rezina lenta';
+
+  @override
+  String get coachEqKettlebell => 'Girya';
+
+  @override
+  String get coachEqGym => 'Zal trenajyorlari';
+
+  @override
+  String get coachAvoid => 'Nimadan qochishni xohlaysan?';
+
+  @override
+  String get coachAvoidJumping => 'Sakrash va shovqin (tizzalar, qoʻshnilar)';
+
+  @override
+  String get coachAvoidFloor => 'Polda yotish va tizzalab turish';
+
+  @override
+  String get coachAvoidNone => 'Farqi yoʻq';
+
+  @override
+  String get coachFeel => 'Tanangda nimani his qilishni xohlaysan?';
+
+  @override
+  String get coachFeelStrong => 'Kuch';
+
+  @override
+  String get coachFeelLight => 'Yengillik';
+
+  @override
+  String get coachFeelEnergetic => 'Energiya';
+
+  @override
+  String get coachFeelCalm => 'Xotirjamlik';
+
+  @override
+  String get coachEvent => 'Oldinda maxsus kun bormi?';
+
+  @override
+  String get coachEventWedding => 'Toʻy';
+
+  @override
+  String get coachEventHoliday => 'Taʼtil';
+
+  @override
+  String get coachEventOther => 'Boshqa kun';
+
+  @override
+  String get coachEventNone => 'Yoʻq';
+
+  @override
+  String get coachEnergy => 'Shu kunlarda energiyang qanday?';
+
+  @override
+  String get coachEnergyLow => 'Kam';
+
+  @override
+  String get coachEnergyMedium => 'Oʻrtacha';
+
+  @override
+  String get coachEnergyHigh => 'Koʻp';
+
+  @override
   String get skinProfileTitle => 'Teri profiling';
 
   @override

@@ -9,6 +9,7 @@ import 'package:parla/habits/habit_store.dart';
 import 'package:parla/home/widgets/parla_nav_bar.dart';
 import 'package:parla/services/parla_api.dart';
 import 'package:parla/state/app_settings.dart';
+import 'package:parla/sport/body_numbers.dart';
 import 'package:parla_shared/parla_shared.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -25,10 +26,15 @@ Future<(FakeApi, MemoryHabitStore)> _open(
   addTearDown(tester.view.reset);
   SharedPreferences.setMockInitialValues({'language': 'en'});
   ForYouStore.store = MemoryHabitStore();
+  BodyStore.store = MemoryHabitStore();
   final settings = await AppSettings.load();
   final api = FakeApi()
     ..signedIn = true
-    ..profile = const ProfileSummary(countryCode: 'AZ', language: 'en')
+    ..profile = const ProfileSummary(
+      countryCode: 'AZ',
+      language: 'en',
+      birthYear: 1996,
+    )
     ..healthConsent = true;
   api.published.addAll(published);
   final sport = MemoryHabitStore();
@@ -136,8 +142,35 @@ void main() {
     );
 
     await _tap(tester, find.byKey(const ValueKey('sport-coach')));
+    // Height and weight are optional and stay on the phone.
+    await tester.enterText(find.byKey(const ValueKey('coach-height')), '165');
+    await tester.enterText(find.byKey(const ValueKey('coach-weight')), '70');
+    await tester.enterText(find.byKey(const ValueKey('coach-target')), '45');
+    await tester.pump();
+    expect(find.byKey(const ValueKey('coach-body-fat')), findsOneWidget);
+    await _next(tester);
+    // 45 kg is below a healthy weight for 165 cm.
+    expect(find.byKey(const ValueKey('coach-body-problem')), findsOneWidget);
+    await tester.enterText(find.byKey(const ValueKey('coach-target')), '62');
+    await _next(tester);
+    expect(BodyStore.store, isA<MemoryHabitStore>());
+    expect((await BodyStore.read('user-1'))?.targetKg, 62);
+    // The numbers suggest the aim.
+    expect(
+      find.text('Picked from your numbers; change it if you like.'),
+      findsOneWidget,
+    );
+    await _next(tester); // aim: fat loss
     await _tap(tester, find.byKey(const ValueKey('coach-exp-under_6m')));
     await _next(tester);
+    await _next(tester); // activity
+    await _next(tester); // place
+    await _next(tester); // equipment
+    await _tap(tester, find.byKey(const ValueKey('coach-avoid-jumping')));
+    await _next(tester);
+    await _tap(tester, find.byKey(const ValueKey('coach-feel-strong')));
+    await _next(tester);
+    await _tap(tester, find.byKey(const ValueKey('coach-event-wedding')));
     await _next(tester);
     await _tap(tester, find.text('Build my AI plan'));
 
@@ -157,6 +190,16 @@ void main() {
     expect(sent, isNot(contains('user-1')));
     expect(sent, isNot(contains('@')));
     expect(jsonDecode(sent)['experience'], 'under_6m');
+    final request = jsonDecode(sent) as Map;
+    expect(request['aim'], 'fat_loss');
+    expect(request['avoid'], ['jumping']);
+    expect(request['feel'], 'strong');
+    expect(request['event'], 'wedding');
+    // No height, weight or target weight leaves the phone.
+    for (final number in ['165', '70', '62']) {
+      expect(sent, isNot(contains(number)));
+    }
+    expect(sent, isNot(contains('weight')));
 
     expect(find.text('Your AI plan'), findsOneWidget);
     expect(find.textContaining('Slow and steady.'), findsOneWidget);

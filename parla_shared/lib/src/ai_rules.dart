@@ -99,7 +99,60 @@ String? exerciseNameOf(String id, String language) {
 abstract final class CoachOptions {
   static const experience = ['none', 'under_6m', '6_24m', 'over_2y'];
   static const activity = ['low', 'some', 'active'];
-  static const equipment = ['mat', 'chair', 'wall', 'light_dumbbells'];
+  static const equipment = [
+    'mat',
+    'chair',
+    'wall',
+    'light_dumbbells',
+    'band',
+    'kettlebell',
+    'gym_machines',
+  ];
+
+  /// The main aim (owner, 2026-12-21). Weight and height never leave the
+  /// phone; the app may suggest the aim from them.
+  static const aims = ['fat_loss', 'maintain', 'muscle', 'tone'];
+  static const places = ['home', 'gym', 'outdoor'];
+
+  /// What she wants to leave out; `none` stands alone.
+  static const avoid = ['jumping', 'floor', 'none'];
+  static const feel = ['strong', 'light', 'energetic', 'calm'];
+  static const events = ['wedding', 'holiday', 'other', 'none'];
+
+  /// How much energy she has these days (instead of asking about stress,
+  /// which could be health data).
+  static const energy = ['low', 'medium', 'high'];
+
+  /// Exercises with jumps (impact on knees, noise for the neighbours).
+  static const jumpingExercises = {'jumping_jack', 'high_knees'};
+
+  /// Exercises done lying, sitting or kneeling on the floor.
+  static const floorExercises = {
+    'glute_bridge',
+    'donkey_kick',
+    'knee_pushup',
+    'pushup',
+    'plank',
+    'side_plank',
+    'dead_bug',
+    'superman',
+    'bicycle_crunch',
+    'pil_hundred',
+    'pil_single_leg_stretch',
+    'pil_criss_cross',
+    'pil_leg_circles',
+    'pil_swimming',
+    'pil_side_kick',
+    'pil_clam',
+    'pil_bird_dog',
+    'mountain_climber',
+    'wall_bridge',
+    'cat_cow',
+    'child_pose',
+    'hamstring_stretch',
+    'figure_four',
+    'hip_flexor_stretch',
+  };
 
   /// Exercise types a coach plan may use (the fixed yoga sessions stay
   /// separate).
@@ -119,6 +172,12 @@ class CoachRequest {
     required this.experience,
     required this.activity,
     this.equipment = const {},
+    this.aim,
+    this.place,
+    this.avoid = const {},
+    this.feel,
+    this.event,
+    this.energy,
   });
 
   factory CoachRequest.fromJson(Map<String, Object?> json) => CoachRequest(
@@ -128,12 +187,32 @@ class CoachRequest {
     experience: json['experience'] as String? ?? '',
     activity: json['activity'] as String? ?? '',
     equipment: {...(json['equipment'] as List? ?? const []).cast<String>()},
+    aim: json['aim'] as String?,
+    place: json['place'] as String?,
+    avoid: {...(json['avoid'] as List? ?? const []).cast<String>()},
+    feel: json['feel'] as String?,
+    event: json['event'] as String?,
+    energy: json['energy'] as String?,
   );
 
   final SportAnswers answers;
   final String experience;
   final String activity;
   final Set<String> equipment;
+
+  /// The extra answers (all optional, for older app builds).
+  final String? aim;
+  final String? place;
+  final Set<String> avoid;
+  final String? feel;
+  final String? event;
+  final String? energy;
+
+  /// Whether [e] may be in her plan, given what she wants to leave out.
+  bool allows(Exercise e) =>
+      !(avoid.contains('jumping') &&
+          CoachOptions.jumpingExercises.contains(e.id)) &&
+      !(avoid.contains('floor') && CoachOptions.floorExercises.contains(e.id));
 
   /// Whether the AI may be asked at all (no doctor's limit, not pregnant
   /// or after birth).
@@ -147,6 +226,16 @@ class CoachRequest {
       for (final e in CoachOptions.equipment)
         if (equipment.contains(e)) e,
     ],
+    'aim': ?aim,
+    'place': ?place,
+    if (avoid.isNotEmpty)
+      'avoid': [
+        for (final a in CoachOptions.avoid)
+          if (avoid.contains(a)) a,
+      ],
+    'feel': ?feel,
+    'event': ?event,
+    'energy': ?energy,
   };
 
   static bool isValid(String encoded) {
@@ -155,8 +244,36 @@ class CoachRequest {
       final json = jsonDecode(encoded);
       if (json is! Map<String, Object?>) return false;
       if (!json.keys.every(
-        {'answers', 'experience', 'activity', 'equipment'}.contains,
+        {
+          'answers',
+          'experience',
+          'activity',
+          'equipment',
+          'aim',
+          'place',
+          'avoid',
+          'feel',
+          'event',
+          'energy',
+        }.contains,
       )) {
+        return false;
+      }
+      bool oneOf(String key, List<String> ids) =>
+          json[key] == null || ids.contains(json[key]);
+      if (!oneOf('aim', CoachOptions.aims) ||
+          !oneOf('place', CoachOptions.places) ||
+          !oneOf('feel', CoachOptions.feel) ||
+          !oneOf('event', CoachOptions.events) ||
+          !oneOf('energy', CoachOptions.energy)) {
+        return false;
+      }
+      final avoid = json['avoid'] ?? const [];
+      if (avoid is! List ||
+          avoid.length > CoachOptions.avoid.length ||
+          !avoid.every(CoachOptions.avoid.contains) ||
+          avoid.toSet().length != avoid.length ||
+          (avoid.contains('none') && avoid.length > 1)) {
         return false;
       }
       final doc = jsonEncode({
@@ -357,6 +474,7 @@ class CoachPlan {
               e.level > level ||
               (e.dumbbells && !dumbbells) ||
               e.avoid.any(a.injuries.contains) ||
+              !request.allows(e) ||
               !seen.add(e.id)) {
             continue;
           }
